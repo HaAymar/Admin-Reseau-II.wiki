@@ -13,7 +13,7 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
-| **Analyse**  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  | <nom étudiant>  | Vincent(2*)  | Vincent(3*)  |
+| **Analyse**  | Hakizimana Aymar Davy(2*)  | <nom étudiant>  | <nom étudiant>  | Hakizimana Aymar Davy(3*)  | Vincent(2*)  | Vincent(3*)  |
 | **Configuration**  |   |   |   |   |   |   |
 | **Documentation**  |   |   |   |   |   |   |
 | **Sécurisation**  |   |   |   |   |   |   |
