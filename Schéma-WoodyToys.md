@@ -10,8 +10,28 @@ Nous avons décidé de séparer le réseaux en 3 partie distincte.
 * La DMZ 
 
 ### Justification DMZ 
-Etant donné que nous avons des services nécessitant la communication avec l'extérieur 
+Etant donné que nous avons des services nécessitant la communication avec l'extérieur nous avons décidé de faire une zone DMZ qui soit séparée des 2 autres zones et qui sera accessible depuis l'extérieur 
 
-### Justification Réseau Interne 
+Services dans la DMZ : 
+* Le serveur Web (port 443 en TCP)
+* Le SOA externe (port 53 en TCP/UDP)
+* Le serveur Voip (port 5060 en TCP/UDP)
+* Le serveur de mail (port 465 et 993 en TCP)
 
-### Justification Services Internes 
+### Justification Services Interne 
+Dans les services internes nous avons placé les services qui ne doivent pas être disponibles depuis l'extérieur du réseau
+
+Services dans la zone Services Internes 
+* Le file serveur (port 389 en TCP/UDP)
+* La DB (port 3306 en TCP)
+* Le résolveur DNS (port 53 en TCP/UDP)
+* Le SOA Interne (port 53 en TCP/UDP)
+
+### Justification Réseau Internes 
+Le réseau interne est la dernière zone. Elle comprend les 5 sous-réseaux que contiendra l'entreprise Woodytoys, qui sont : 
+
+* La direction
+* Le secrétariat 
+* L'atelier et le hangar 
+* Les commerciaux
+* La comptabilité 
