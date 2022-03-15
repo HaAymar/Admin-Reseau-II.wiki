@@ -9,6 +9,8 @@ Nous avons décidé de séparer le réseaux en 3 partie distincte.
 * Les services internes 
 * La DMZ 
 
+Toutes les zones seront isolée les unes des autre grâce a des pare-feu indépendant ce qui permettra de contrôler correctement le trafic.
+
 ### Justification DMZ 
 Etant donné que nous avons des services nécessitant la communication avec l'extérieur nous avons décidé de faire une zone DMZ qui soit séparée des 2 autres zones et qui sera accessible depuis l'extérieur 
 
@@ -28,10 +30,10 @@ Services dans la zone Services Internes
 * Le SOA Interne (port 53 en TCP/UDP)
 
 ### Justification Réseau Internes 
-Le réseau interne est la dernière zone. Elle comprend les 5 sous-réseaux que contiendra l'entreprise Woodytoys, qui sont : 
+Le réseau interne est la dernière zone. Elle comprend les 5 sous-réseaux que contiendra l'entreprise WoodyToys, qui sont : 
 
-* La direction
-* Le secrétariat 
-* L'atelier et le hangar 
-* Les commerciaux
-* La comptabilité 
+* La direction (Vlan 1)
+* Le secrétariat (Vlan 2)
+* L'atelier et le hangar (Vlan 3)
+* Les commerciaux (Vlan 4)
+* La comptabilité (Vlan 5)
