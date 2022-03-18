@@ -10,10 +10,10 @@ Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut u
 Par ex : 
 
 ## Descriptif des solutions possibles
-- A. Solution Google Cloud : 2To pour 100 euros / an
-- B. Solution Cloud X : x To pour xx euros/an
-- C. Disque dur 1To + système backup : x euros
-- D. NAS de 1To : x euros 
+- A. BIND9
+- B. PowerDNS
+- C. DNSmasq
+- D. Unbound
 
 
 ## Comparatif (non finalisé)
