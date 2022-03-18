@@ -2,9 +2,9 @@
 
 ## Les besoins techniques
 
-### Cahier des charges 
+### 1. Cahier des charges 
 
-### Les éléments techniques
+### 2. Les éléments techniques
 * Le SOA externe 
 
 ## Les solutions possibles
