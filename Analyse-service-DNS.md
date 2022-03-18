@@ -14,3 +14,8 @@
 * Unbound
 
 ## La comparaison 
+PowerDNS | BIND9 | DNSmasq | Unbound
+---------|-------|---------|--------
+
+## La solution choisie et ses détails
+Nous avons choisi BIND9 comme solution que nous allons implémenter 
