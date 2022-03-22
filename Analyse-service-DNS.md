@@ -1,19 +1,20 @@
 # Besoins techniques
+  DNS: Domain Name System <br>
+  Est un service informatique distribué utilisé qui traduit les noms de domaine Internet en adresse IP ou autre enregistrement
 
-Traduction du CdC en besoins techniques.  
-
-
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
 
 # Identification et comparaison des solutions possibles
 
-Par ex : 
+- <b>A. BIND9</b>: C'est un serveur DNS le plus utilisé sur Internet, spécialement sur les systèmes de type UNIX et est devenu de facto standard
+- <b>B. PowerDNS</b>: C'est un serveur libre DNS sous licence GNU GPL(General Public Licence.
+- <b>C. DNSmasq</b>: C'est un serveur léger conçu pour fournir les services DNS,DHCP Bootstrap Protocol et TFTP(Trivial File Transfert Protocol)pour un petit réseau, voire pour un poste de travail.
+- <b>D. Unbound</b>: C'est un résolveur DNS validateur, cache, récursif développé par NLnet Labs, VeriSign Inc.,Nominet, et Kirei, il est distribué sus licence BSD
 
+| BIND9 | PowerDNS | DNSmasq | Unbound |  
+| --- | --- | --- | ---	| --- |
+ 
 ## Descriptif des solutions possibles
-- A. BIND9
-- B. PowerDNS
-- C. DNSmasq
-- D. Unbound
+ 
 
 
 ## Comparatif (non finalisé)
