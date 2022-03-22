@@ -44,8 +44,6 @@ source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 
 ## Eléments de configuration
 
-Pour installer la solution, voici les étapes qu'il faudra suivre : 
-
 - [x] Installer Docker 
 - [x] Se connecter avec le compte Docker
 - [ ] Créer un container Docker 
@@ -53,6 +51,8 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - [ ] Traiter les fichiers de configuration <br><br>
       - Fichier de Zone <br>
       - Fichier de réserve <br>
+
+- [ ] Faire démarrer le serveur <br>
 
 Source: https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP.
 
