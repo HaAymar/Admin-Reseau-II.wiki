@@ -2,10 +2,7 @@
   <b>DNS:</b> Domain Name System <br>
   Est un service informatique distribué utilisé qui traduit les noms de 
   domaine Internet en adresse IP ou autre enregistrement. Le serveur DNS 
-  agit comme un annuaire que consulte un ordinateur au moment d'accéder à un autre ordinateur via un réseau
-  
- Le besoin du client est de s'assurer que chaque personnel de l'entreprise ai l'accès au réseau pour pouvoir communique avec les personnes connecté au 
- réseau externe  
+  agit comme un annuaire que consulte un ordinateur au moment d'accéder à un autre ordinateur via un réseau 
  
  Elément technique:<br>
  SOA externe: qui est une forme d'architecture de médiation et un modèle d'interaction applicative , il va nous permettre de mettre en œuvre des 
@@ -27,10 +24,10 @@
 ## Comparatif 
 | Propriétés | BIND9 | PowerDNS | DNSmasq | Unbound |  
 ------- | -------- | ------- | ------- | ------------
-Année de développement | |  |  |  |
-| |  |  |  |
-| |  |  |  |
-BIND peut agir comme un serveur de noms faisant autorité et récursif. Notification DNS | offre des performances de résolution de domaine très élevées. | Des sous-domaines spécifiés peuvent être dirigés vers leurs propres serveurs DNS en amont, ce qui facilite la configuration VPN. | Prise en charge de la fonctionnalité récursive uniquement |
+Année de développement | Il a été écrit dans les années 1980 | a été écrit en C+++ à la fin des années 1990 | C'est un logiciel gratuit qui a été publié pour la première fois en 2001 | développé en 2006
+| |  |  |  | un serveur de noms faisant autorité et récursif
+| |  IPv6, DNSSEC  |  |  |
+| |  |
 Extensions de sécurité DNS (DNSSEC) | Support: MySQL, PostgreSQL, Microsoft SQL Server, Oracle, and Sybase database. | Les noms de domaine internationalisés sont pris en charge. |
 
 ## Choix, descriptif précis et justification de la solution
