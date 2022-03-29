@@ -28,8 +28,8 @@
 | BIND9 | PowerDNS | DNSmasq | Unbound |  
 ------- | -------- | ------- | ------- |
  |  |  |  |
-Prend en charge la version 6 du protocole Internet (IPv6) | Peut répondre à la fois aux petits et aux grands besoins | Les plates-formes prises en charge incluent Linux (avec glibc et uclibc), Android, *BSD et Mac OS X | Multi plateforme |
-Fonction de limitation du taux de réponse (RRL) | Prend en charge IPv4 et IPv6, UDP/TCP | Résout les noms DNS locaux | Logiciel open source gratuit sous licence BSD |
+ |  |  |  |
+ |  |  |  |
 BIND peut agir comme un serveur de noms faisant autorité et récursif. Notification DNS | offre des performances de résolution de domaine très élevées. | Des sous-domaines spécifiés peuvent être dirigés vers leurs propres serveurs DNS en amont, ce qui facilite la configuration VPN. | Prise en charge de la fonctionnalité récursive uniquement |
 Extensions de sécurité DNS (DNSSEC) | Support: MySQL, PostgreSQL, Microsoft SQL Server, Oracle, and Sybase database. | Les noms de domaine internationalisés sont pris en charge. |
 
