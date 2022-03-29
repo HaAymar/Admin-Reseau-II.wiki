@@ -27,9 +27,9 @@
 ## Comparatif 
 | BIND9 | PowerDNS | DNSmasq | Unbound |  
 ------- | -------- | ------- | ------- |
- |  |  |  |
- |  |  |  |
- |  |  |  |
+|Année de développement |  |  |  |
+| |  |  |  |
+| |  |  |  |
 BIND peut agir comme un serveur de noms faisant autorité et récursif. Notification DNS | offre des performances de résolution de domaine très élevées. | Des sous-domaines spécifiés peuvent être dirigés vers leurs propres serveurs DNS en amont, ce qui facilite la configuration VPN. | Prise en charge de la fonctionnalité récursive uniquement |
 Extensions de sécurité DNS (DNSSEC) | Support: MySQL, PostgreSQL, Microsoft SQL Server, Oracle, and Sybase database. | Les noms de domaine internationalisés sont pris en charge. |
 
