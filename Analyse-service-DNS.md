@@ -25,8 +25,8 @@
 
 
 ## Comparatif 
-| BIND9 | PowerDNS | DNSmasq | Unbound |  
-------- | -------- | ------- | ------- |
+| Propriétés | BIND9 | PowerDNS | DNSmasq | Unbound |  
+------- | -------- | ------- | ------- | ------------
 Année de développement | |  |  |  |
 | |  |  |  |
 | |  |  |  |
