@@ -16,7 +16,7 @@ Ce wiki est un template qui vous est proposé afin de réaliser le wiki document
 |   | DNS  | Web  | Services internes  | Mail  | VoIP  | Prototype   |
 |---|---|---|---|---|---|---|
 | **Analyse**  | Hakizimana Aymar Davy(2*)  | Folly Serge KOUVAHE (3*)  | Folly Serge KOUVAHE(2*)  | Hakizimana Aymar Davy(3*)  | Vincent(2*)  | Vincent(3*)  |
-| **Configuration**  | Vincent  |   |   |   |   |   |
+| **Configuration**  | Vincent  | Aymar Davy |   |   |   |   |
 | **Documentation**  |   |   |   |   |   |   |
 | **Sécurisation**  |   |   |   |   |   |   |
 
