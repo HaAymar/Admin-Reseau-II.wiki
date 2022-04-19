@@ -14,4 +14,6 @@ Nous avons choisit de grouper les différents services comme nous l'avions fait 
 * Les services internes seront sur le VPS de Serge (176.96.231.162)
 * Le Réseau interne sera sur le VPS de Aymar (176.96.231.163)
 
-Chaque VPS sera protégé par un firewall et aura également Fail2ban afin de réduire les risques d'intrusion 
+Nous avons choisit cette répartition car elle nous permet de respecter les différents besoins d'isolement des services.
+
+Chaque VPS sera protégé par un firewall et aura également Fail2ban afin de réduire les risques d'intrusion.
