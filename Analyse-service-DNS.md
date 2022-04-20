@@ -33,8 +33,9 @@
 ## Choix, descriptif précis et justification de la solution
 BIND9:
 
-Suite à l'analyse, nous préconisons la solution du BIND9 parce qu'il est récursif c'est à dire interroger tour à tour les serveurs DNS nécessaire jusqu'à obtenir la réponse et la transmettre à leur client  et il a une énorme performance suppose 80% de DNS sont en BIND. Vue la popularité qu'il porte et le nombre d'utilisateurs c'est à dire qu'il est fiable.<br><br>
-Il peut être utilisé pour exécuter un serveur DNS de mise en cache ou un serveur de noms faisant autorité, et fournit des fonctionnalités telles que l'équilibrage de charge, la notification, la mise à jour dynamique, le DNS fractionné, DNSSEC, IPv6, etc.
+Suite à l'analyse des service DNS, dans notre groupe nous avons choisie d'utiliser la solution du BIND9 comme résolveur parce que c'est le DNS le plus utiliser dans le monde. Vue la popularité qu'il porte et le nombre d'utilisateurs c'est à dire qu'il est fiable.<br><br>
+
+En comparaison avec les autres DNS(PowerDNS, DNSmasq, Unbound), le BIND9 et le plus facile à utiliser. On l'a utilisé car le max d'étudiants l'ont choisi ce qui signifie qu'il est plus facile à trouvé des explications concernant ça configuration 
 
 source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 
