@@ -24,9 +24,9 @@
 ## Comparatif 
 | Propriétés | BIND9 | PowerDNS | DNSmasq | Unbound |  
 ------- | -------- | ------- | ------- | ------------
-Année de développement | Il a été écrit dans les années 1980 | a été écrit en C+++ à la fin des années 1990 | C'est un logiciel gratuit qui a été publié pour la première fois en 2001 | développé en 2006
-| |  |  |  | un serveur de noms faisant autorité et récursif
-| |  IPv6, DNSSEC  |  |  |
+| |  |  | 
+| |  |  |  | 
+| |  |  |  |
 | |  |
 Extensions de sécurité DNS (DNSSEC) | Support: MySQL, PostgreSQL, Microsoft SQL Server, Oracle, and Sybase database. | Les noms de domaine internationalisés sont pris en charge. |
 
