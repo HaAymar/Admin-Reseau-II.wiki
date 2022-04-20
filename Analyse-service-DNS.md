@@ -33,6 +33,9 @@
 1. BIND9, PowerDNS, DNSmasq, Unbound : https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/ <br>
 2. Unbound : https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html
 3. BIND9 : https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf
+4. DNSmasq: https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux
+5. PowerDNS: https://livingobjects.com/les-avantages-dune-bdd-pour-la-gestion-du-dns/
+
 
 ## Choix, descriptif précis et justification de la solution
 BIND9:
