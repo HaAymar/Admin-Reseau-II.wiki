@@ -34,7 +34,6 @@
 BIND9:
 
 Suite à l'analyse des service DNS, dans notre groupe nous avons choisie d'utiliser la solution du BIND9 comme résolveur parce que c'est le DNS le plus utiliser dans le monde. Vue la popularité qu'il porte et le nombre d'utilisateurs c'est à dire qu'il est fiable.<br><br>
-
 En comparaison avec les autres DNS(PowerDNS, DNSmasq, Unbound), le BIND9 et le plus facile à utiliser. On l'a utilisé car le max d'étudiants l'ont choisi ce qui signifie qu'il est plus facile à trouvé des explications concernant ça configuration 
 
 source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
