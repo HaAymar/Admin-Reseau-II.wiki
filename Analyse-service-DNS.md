@@ -28,7 +28,7 @@
 | |  |  |  | 
 | |  |  |  |
 | |  |
-Extensions de sécurité DNS (DNSSEC) | Support: MySQL, PostgreSQL, Microsoft SQL Server, Oracle, and Sybase database. | Les noms de domaine internationalisés sont pris en charge. |
+| |  |
 
 ## Choix, descriptif précis et justification de la solution
 BIND9:
