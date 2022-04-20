@@ -24,11 +24,11 @@
 ## Comparatif 
 | Propriétés | BIND9 | PowerDNS | DNSmasq | Unbound |  
 ------- | -------- | ------- | ------- | ------------
-| |  |  | 
-| |  |  |  | 
-| |  |  |  |
-| |  |
-| |  |
+|IPv6 | Oui | Oui  | Non | Oui |
+|Libre | Oui | Oui | Oui | Oui |
+|Récursive | Oui | Oui | Non | Oui |
+|Authoritative | Oui | Oui | Non | Non |
+|Facile à utilisé | Oui | Oui | Oui| Oui |
 
 ## Choix, descriptif précis et justification de la solution
 BIND9:
