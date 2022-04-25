@@ -55,6 +55,7 @@ source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
       - Fichier de réserve <br>
 
 - [x] Faire démarrer le serveur <br>
+- [ ] Sécuriser le container
 
 Source: https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP.
 
