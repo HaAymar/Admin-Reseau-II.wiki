@@ -48,13 +48,13 @@ source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 
 - [x] Installer Docker 
 - [x] Se connecter avec le compte Docker
-- [ ] Créer un container Docker 
-- [ ] Installer BIND9 et l'implémenter en SOA externe 
-- [ ] Traiter les fichiers de configuration <br><br>
+- [x] Créer un container Docker 
+- [x] Installer BIND9 et l'implémenter en SOA externe 
+- [x] Traiter les fichiers de configuration <br><br>
       - Fichier de Zone <br>
       - Fichier de réserve <br>
 
-- [ ] Faire démarrer le serveur <br>
+- [x] Faire démarrer le serveur <br>
 
 Source: https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP.
 
