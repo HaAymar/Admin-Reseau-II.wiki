@@ -4,10 +4,12 @@ Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des 
 
 Voici les fonctionnalités qui fonctionnent : 
 
-- Fonctionnalité 1
-- Fonctionnalité 2
-- ... 
+* le container docker est créé
+* le SOA est configuré 
+* le docker est fonctionnel
+* le SOA est fonctionnel
 
 Ne fonctionnent pas : 
 
-- Fonctionnalité X : Accès refusés aux clients internes.  Message de log : <..... >.  Pistes suivies : <........ >
+* Tous les records DNS ne sont pas encore fait
+* la sécurisation du container n'est pas encore faite
