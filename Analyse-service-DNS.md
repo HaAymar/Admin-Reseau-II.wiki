@@ -4,7 +4,7 @@
   domaine Internet en adresse IP ou autre enregistrement. Le serveur DNS 
   agit comme un annuaire que consulte un ordinateur au moment d'accéder à un autre ordinateur via un réseau 
 
-Le client souhaite que ses clients soient en mesure d'accéder à son site web http/www.woodytoysbe de sa société woodytoys.<br>
+Le client souhaite que ses clients soient en mesure d'accéder à son site web http://www.woodytoys.be de sa société woodytoys.<br>
 ### Elément technique:<br>
  SOA externe: qui est une forme d'architecture de médiation et un modèle d'interaction applicative , il va nous permettre de mettre en œuvre des 
  couplage externe
