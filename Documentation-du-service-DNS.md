@@ -43,6 +43,7 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 - Procédure de test 1 : Taper la commande "dig l1-4.ephec-ti.be" pour tester la joignabilité du service.  
    * Pas de retour : Le problème peut venir de la configuration du container ou bien de la configuration de bind9
    * NS trouvé mais sans IP : Le problème est une erreur dans le fichier zone 
+- Procédure de test 2 : Taper la commande "nslookup l1-4.ephec-ti.be"
 
 
 ## Erreurs fréquentes
