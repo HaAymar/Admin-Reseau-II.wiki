@@ -1,13 +1,15 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service A se trouvent [ici] (https://github.com/HaAymar/Admin-Reseau-II/tree/main/DNS/SOA). 
 
 Ils ont organisés de la manière suivante : 
 
-- Les utilisateurs sont définis dans le fichier xxx.cfg
-- Le service principal est configuré dans le fichier yyy.cfg
-- ... 
-- ... 
+- Le Dockerfile qui contient les paramètres et instructions a réaliser lors du 'run' du container
+- Un dossier config rassemblant tous les fichiers de configuration de bind9 en SOA
+> le fichier named.conf 
+> le fichier named.conf.local contenant la/les zone(s) à utiliser
+> le fichier named.conf.options contenant la paramétrisation du service SOA
+> le fichier l1-4.ephec-ti.be qui est le fichier de zone  
 
 # Maintenance
 
@@ -15,17 +17,10 @@ Ils ont organisés de la manière suivante :
 
 <Liste des commandes avec explication de chaque étape>
 
-## Procédure en cas d'ajout d'un nouvel utilisateur
+## Procédure en cas d'ajout d'une nouvelle zone
 
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas de départ d'un employé
-
-<Liste des commandes avec explication de chaque étape>
-
-## Procédure en cas d'ajout d'une nouvelle page web
-
-<Liste des commandes avec explication de chaque étape>
+* Editer le fichier named.conf.local (dans l'hote) pour y ajouter une nouvelle déclarations de zone en y respectant la notations déjà utilisée pour les précédentes zones
+* Relancer le container
 
 # Troubleshooting
 
@@ -33,15 +28,17 @@ Ils ont organisés de la manière suivante :
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-- Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+- Pour vérifier les logs du container docker il faut utiliser la commande suivante : docker logs <nom_du_container> (ici bind9)
+- Pour vérifier la syntaxe du fichier de zone (dans le container): named-checkzone l1-4.ephec-ti.be /etc/bind/l1-4.ephec-ti.be
+- Pour vérifier la syntaxe du fichier named.conf (dans le container): named-checkconf /etc/bind/named.conf (pas de retours = OK)
+- Procédure de test 1 : Taper la commande "dig l1-4.ephec-ti.be" pour tester la joignabilité du service.  
+> Pas de retour : Le problème peut venir de la configuration du container ou bien de la configuration de bind9
+> NS trouvé mais sans IP : Le problème est une erreur dans le fichier zone 
+
 
 ## Erreurs fréquentes
 
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
-- ... 
+- Il faut libérer le port 53 du VPS en décommentant la ligne "DNSStubListener=no" dans etc/systemd/resolved.conf
 
 
 
