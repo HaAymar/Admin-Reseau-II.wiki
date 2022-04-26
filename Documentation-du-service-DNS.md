@@ -11,6 +11,15 @@ Ils ont organisés de la manière suivante :
   * le fichier named.conf.options contenant la paramétrisation du service SOA
   * le fichier l1-4.ephec-ti.be qui est le fichier de zone  
 
+# Mise ne place du service 
+
+* Vérifier si un container utilisant déja le nom de bind9 existe
+   * Si oui : utiliser les commandes "docker stop bind9" et "docker rm bind9"
+* Depuis le répertoire /home/vincent/docker/bind 
+   * Lancer le build de l'image via la commande : "docker build -t bind9 ." (le point de la fin n'est pas une erreur)
+* Lancer l'exécution du container via la commande : "docker run --name=bind9 -d -p 53:53/udp 53:53/tcp 127.0.0.1:953:953/tcp bind9"
+* Renter dans le container via la commande : docker container exec -it bind9 bin/bash/ 
+
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
