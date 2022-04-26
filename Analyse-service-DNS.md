@@ -52,7 +52,10 @@ source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 - [x] Installer BIND9 et l'implémenter en SOA externe 
 - [x] Traiter les fichiers de configuration <br><br>
       - Fichier de Zone <br>
-      - Fichier de réserve <br>
+      - 3 fichiers de configuration :<br>
+            * named.conf
+            * named.conf.options
+            * named.conf.local
 
 - [x] Faire démarrer le serveur <br>
 - [ ] Sécuriser le container
