@@ -51,8 +51,8 @@ source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 - [x] Créer un container Docker 
 - [x] Installer BIND9 et l'implémenter en SOA externe 
 - [x] Traiter les fichiers de configuration <br>
-      * Fichier de Zone <br>
-      * 3 fichiers de configuration :<br>
+      - * Fichier de Zone <br>
+      - * 3 fichiers de configuration<br>
 - [x] Faire démarrer le serveur <br>
 - [ ] Sécuriser le container
 
