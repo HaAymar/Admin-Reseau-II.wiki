@@ -15,8 +15,7 @@ Ils ont organisés de la manière suivante :
 
 * Vérifier si un container utilisant déja le nom de bind9 existe
    * Si oui : utiliser les commandes "docker stop bind9" et "docker rm bind9"
-* Depuis le répertoire /home/vincent/docker/bind 
-   * Lancer le build de l'image via la commande : "docker build -t bind9 ." (le point de la fin n'est pas une erreur)
+* Lancer le build de l'image via la commande : "docker build -t bind9 ." (Depuis le répertoire /home/vincent/docker/bind et le point de la fin n'est pas une erreur)
 * Lancer l'exécution du container via la commande : "docker run --name=bind9 -d -p 53:53/udp 53:53/tcp 127.0.0.1:953:953/tcp bind9"
 * Renter dans le container via la commande : docker container exec -it bind9 bin/bash/ 
 
@@ -29,7 +28,8 @@ Ils ont organisés de la manière suivante :
 ## Procédure en cas d'ajout d'une nouvelle zone
 
 * Editer le fichier named.conf.local (dans l'hote) pour y ajouter une nouvelle déclarations de zone en y respectant la notations déjà utilisée pour les précédentes zones
-* Relancer le container
+* modifier le Dockerfile pour que docker ajoute le nouveau fichier de zone lors du build du container
+* Rebuild et relancer le container
 
 # Troubleshooting
 
