@@ -1,14 +1,12 @@
 # Besoins techniques
-  <b>DNS:</b> Domain Name System <br>
+  <b>Serveur DNS:</b> Domain Name System <br>
   Est un service informatique distribué utilisé qui traduit les noms de 
   domaine Internet en adresse IP ou autre enregistrement. Le serveur DNS 
   agit comme un annuaire que consulte un ordinateur au moment d'accéder à un autre ordinateur via un réseau 
 
 Le client souhaite que ses clients soient en mesure d'accéder à son site web http://www.woodytoys.be de sa société woodytoys.<br>
 ### Elément technique:<br>
- SOA externe: qui est une forme d'architecture de médiation et un modèle d'interaction applicative , il va nous permettre de mettre en œuvre des 
- couplage externe
-    
+ SOA externe: // Refaire bien les explications
 
 # Identification et comparaison des solutions possibles
 
@@ -28,13 +26,18 @@ Le client souhaite que ses clients soient en mesure d'accéder à son site web h
 |Authoritative | Oui | Oui | Non | Non |
 |Facile à utilisé | Oui | Oui | Oui| Oui |
 
-1. BIND9, PowerDNS, DNSmasq, Unbound : https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/ <br>
-2. Unbound : https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html
-3. BIND9 : https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf
-4. DNSmasq: https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux
-5. PowerDNS: https://livingobjects.com/les-avantages-dune-bdd-pour-la-gestion-du-dns/
+1. BIND9, PowerDNS, DNSmasq, Unbound  
+2. Unbound  
+3. BIND9 
+4. DNSmasq
+5. PowerDNS
 
-
+Source:<br>
+[1](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)<br>
+[2 (A)](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html)<br>
+[3 (B)](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf)<br>
+[4 (C)](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux)<br>
+[5 (D)](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux)<br>
 ## Choix, descriptif précis et justification de la solution
 BIND9:
 
@@ -42,6 +45,8 @@ Suite à l'analyse des service DNS, dans notre groupe nous avons choisie d'utili
 En comparaison avec les autres DNS(PowerDNS, DNSmasq, Unbound), le BIND9 et le plus facile à utiliser. On l'a utilisé car le max d'étudiants l'ont choisi ce qui signifie qu'il est plus facile à trouvé des explications concernant ça configuration 
 
 source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
+
+## Schéma réseau
 
 
 ## Eléments de configuration
