@@ -21,4 +21,5 @@ Ne fonctionnent pas :
 
 # Sources utilisée lors de la configuration du DNS
 * Slides du cours
+* [Vérification de la syntaxe des ficher](https://opensharing.fr/commandes-linux-named-checkconf) rédigé le 18 décembre 2016, consulté entre le 21 avril et le 2 mai 2022
 * [Record pour la Voip](https://www.nurango.ca/blog/using-sip-srv-records) rédigé le 1 février 2018, consulté le 2 mai 2022
