@@ -17,7 +17,7 @@ Ne fonctionnent pas :
 
 
 * la sécurisation du container n'est pas encore faite
-* Il manque le record TXT de la clé publique nécessaire pour le service mail
+* Il manque le record TXT de la clé publique nécessaire pour la sécurisation du service mail
 
 # Sources utilisée lors de la configuration du DNS
 * Slides du cours
