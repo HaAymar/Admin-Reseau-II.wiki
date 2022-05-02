@@ -45,6 +45,7 @@ Etant donné que le container
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
 - Pour vérifier les logs du container docker il faut utiliser la commande suivante : docker logs <nom_du_container> (ici bind9)
+- Pour vérifier les logs de bind (dans le container) ils se trouvent par défaut a l'emplacemennt : /var/log/syslog
 - Pour vérifier la syntaxe du fichier de zone (dans le container): named-checkzone l1-4.ephec-ti.be /etc/bind/l1-4.ephec-ti.be
 - Pour vérifier la syntaxe d'un fichier de configuration (dans le container): named-checkconf /etc/bind/<nom_du_ficher> (pas de retours = OK)
 
