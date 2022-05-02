@@ -33,7 +33,7 @@ Etant donné que le container
 * modifier le Dockerfile pour que docker ajoute le nouveau fichier de zone lors du build du container
 * Rebuild et relancer le container
 
-## Procédure en cas d'ajout d'un nouveau service
+## Procédure en cas d'ajout d'un nouveau service dans le fichier de zone
 
 * Editer le fichier l1-4.ephec-ti.be (dans l'hôte) pour y ajouter un nouveau RR dans la section adéquate (en respectant la syntaxe: <nom_du_service> IN <type_de_RR> <adresse_IP>)
 * Rebuild et relancer le container
