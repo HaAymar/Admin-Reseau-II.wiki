@@ -1,6 +1,6 @@
 # Etat de fonctionnement
 
-Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des tâches de l'analyse]). 
+Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des tâches de l'analyse](https://github.com/HaAymar/Admin-Reseau-II/wiki/Analyse-service-DNS)). 
 
 Voici les fonctionnalités qui fonctionnent : 
 
@@ -21,4 +21,4 @@ Ne fonctionnent pas :
 
 # Sources utilisée lors de la configuration du DNS
 * Slides du cours
-* Record pour la Voip [https://www.nurango.ca/blog/using-sip-srv-records] rédigé le 1 février 2018, consulté le 2 mai 2022
+* [Record pour la Voip](https://www.nurango.ca/blog/using-sip-srv-records) rédigé le 1 février 2018, consulté le 2 mai 2022
