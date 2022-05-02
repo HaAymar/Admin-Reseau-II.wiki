@@ -20,4 +20,5 @@ Ne fonctionnent pas :
 * Il manque le record TXT de la clé publique nécessaire pour le service mail
 
 # Sources utilisée lors de la configuration du DNS
-* Voip [https://www.nurango.ca/blog/using-sip-srv-records] rédigé le 1 février 2018, consulté le 2 mai 2022
+* Slides du cours
+* Record pour la Voip [https://www.nurango.ca/blog/using-sip-srv-records] rédigé le 1 février 2018, consulté le 2 mai 2022
