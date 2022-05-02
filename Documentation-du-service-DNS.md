@@ -4,7 +4,7 @@ Les fichiers de configuration du service DNS se trouvent [ici](https://github.co
 
 Ils ont organisés de la manière suivante : 
 
-- Le Dockerfile qui contient les paramètres et instructions a réaliser lors du 'run' du container
+- Le Dockerfile qui contient les paramètres et instructions à réaliser lors du 'run' du container
 - Un dossier config rassemblant tous les fichiers de configuration de bind9 en SOA
   * le fichier named.conf 
   * le fichier named.conf.local contenant la/les zone(s) à utiliser
@@ -23,13 +23,13 @@ Ils ont organisés de la manière suivante :
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 Etant donné que le container 
-* stoper le container: docker stop bind9
+* stopper le container: docker stop bind9
 * supprimer le container : docker rm bind9
 * rebuild et relancer le container (suivre les instruction de la mise en place du serveur)
 
 ## Procédure en cas d'ajout d'une nouvelle zone
 
-* Editer le fichier named.conf.local (dans l'hôte) pour y ajouter une nouvelle déclarations de zone en y respectant la notations déjà utilisée pour les précédentes zones
+* Editer le fichier named.conf.local (dans l'hôte) pour y ajouter une nouvelle déclaration de zone en y respectant la notations déjà utilisée pour les  zones précédentes
 * modifier le Dockerfile pour que docker ajoute le nouveau fichier de zone lors du build du container
 * Rebuild et relancer le container
 
