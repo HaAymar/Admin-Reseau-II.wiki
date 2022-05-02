@@ -10,12 +10,14 @@ Voici les fonctionnalités qui fonctionnent :
 * le SOA est fonctionnel
 * Les records nécessaire pour le fonctionnement des sites web 
 * Les records nécessaire pour le fonctionnement du mail 
+* Les records nécessaire pour le fonctionnement de la Voip
 
 
 Ne fonctionnent pas : 
 
-* Les records nécessaire pour le fonctionnement de la Voip
+
 * la sécurisation du container n'est pas encore faite
+* Il manque le record TXT de la clé publique nécessaire pour le service mail
 
 # Sources utilisée lors de la configuration du DNS
 * Voip [https://www.nurango.ca/blog/using-sip-srv-records] rédigé le 1 février 2018, consulté le 2 mai 2022
