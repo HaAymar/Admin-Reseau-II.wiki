@@ -30,18 +30,19 @@ Pour le site dynamique, le client aura besoin d'une base de donnée qui ne pourr
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
 
 
 ## Eléments de configuration
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
+- [ ] Créer la DB
+- [ ] Créer les 2 sites 
+- [ ] Créer les 2 container 
+- [ ] Configurer les 2 container
+- [ ] Configurer Apache et MySQL
+- [ ] Assurer la connectivité entre les 2 container
+- [ ] Assurer la connectivité entre le site B2B et la DB
 
 # Sources utilisées : 
 - https://www.tecmint.com/best-open-source-web-servers/ dernière mise a jours le 29 juillet 2020, consulté le 3 mai 2022
