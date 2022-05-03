@@ -55,18 +55,18 @@ source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 - [x] Créer un container Docker 
 - [x] Installer BIND9 et l'implémenter en SOA externe 
 - [x] Traiter les fichiers de configuration <br>
-      - * Fichier de Zone <br>
-      - * 3 fichiers de configuration<br>
+       * Fichier de Zone <br>
+       * 3 fichiers de configuration<br>
 - [x] Faire démarrer le serveur <br>
 - [ ] Sécuriser le container
 Source: https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP.
 
 ## Bibliographie
-| Numéros | Auteurs | Dates | Liens |
----|--------|-------|------------
-| I | Kibet John | September 22, 2021 | [Lien vers le site](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)|
-| II | Inconnu | Inconnu | [Lien vers le site](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html) |
-| III | BERNIER François | 2012-2013 | [Lien vers le site](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf) | 
-| IV | | | [Lien vers le site](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux) |
-| V | Wiki-corrector-bot| Dernier modification : Le 20/12/2021 | [Lien vers le site](https://doc.ubuntu-fr.org/unbound) |
+| Numéros | Nom | Auteurs | Dates | Liens |
+---|-----|-----|-------|------------
+| I | Comparatif | Kibet John | September 22, 2021 | [Lien vers le site](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)|
+| II | Unbound |Inconnu | Inconnu | [Lien vers le site](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html) |
+| III | BIND9 | BERNIER François | 2012-2013 | [Lien vers le site](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf) | 
+| IV | DNSmasq | Inconnu | Inconnu | [Lien vers le site](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux) |
+| V | PowerDNS | Stephane Arobase | Dernière modification: Le 21/03/2021 | [Lien vers le site](https://doc.ubuntu-fr.org/pdns) |
  
