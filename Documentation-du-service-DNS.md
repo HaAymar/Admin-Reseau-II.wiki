@@ -62,6 +62,7 @@ Procédures de test :
 - Il faut libérer le port 53 du VPS en décommentant la ligne "DNSStubListener=no" dans etc/systemd/resolved.conf
 - Vérifier que le container écoute bien le port 53
 - Vérifier la syntaxe des fichiers de zones et de configurations
+- Vérifier la directory spécifiée dans named.conf.options
 
 
 
