@@ -40,8 +40,8 @@ Sources:<br>
 ## Choix, descriptif précis et justification de la solution
 BIND9:
 
-Suite à l'analyse des service DNS, dans notre groupe nous avons choisie d'utiliser la solution du BIND9 car il est totalement complet pour les besoins du client le plus utiliser dans le monde. Vue la popularité qu'il porte et le nombre d'utilisateurs c'est à dire qu'il est fiable.<br><br>
-En comparaison avec les autres DNS(PowerDNS, DNSmasq, Unbound), le BIND9 et le plus facile à utiliser. On l'a utilisé car le max d'étudiants l'ont choisi ce qui signifie qu'il est plus facile à trouvé des explications concernant ça configuration 
+Suite à l'analyse des service DNS, dans notre groupe nous avons choisie d'utiliser la solution du BIND9 car il est totalement complet pour les besoins du client le plus, les systèmes d'opération supporter sont (Windows, Mac, Linux). 
+En comparaison avec les autres DNS(PowerDNS, DNSmasq, Unbound), le BIND9 est capable d'utiliser le SOA.  
 
 source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 
@@ -58,7 +58,7 @@ source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
        * Fichier de Zone <br>
        * 3 fichiers de configuration<br>
 - [x] Faire démarrer le serveur <br>
-- [ ] Sécuriser le container
+- [ ] Sécuriser le container<br>
 Source: https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP.
 
 ## Bibliographie
