@@ -2,14 +2,13 @@
 
 Traduction du CdC en besoins techniques.  
 
-Le client veux 2 sites web : 
+Le client a besoin 2 sites web publique: 
 - Un site de vitrine statique (HTML et CSS)
 - Un site b2b dynamique de vente en ligne lié à une base de donnée (PHP et MYSQL)
 
-Le code source des 2 sites étant déjà préexistant, le client ne nous demande pas de concevoir ces sites web.
+Le code source des 2 sites étant déjà préexistant, le client nous demande de concevoir le prototype avec des sites web simple.
+Pour le site dynamique, le client aura besoin d'une base de donnée qui ne pourra être accessible que depuis l'intérieur de l'entreprise.
 
-
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
 
 # Identification et comparaison des solutions possibles
 
@@ -21,12 +20,12 @@ Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut u
 
 ## Comparatif
 
-| Solution |Gratuit 	|HTTPS|  Hébergement virtuel  	|  IPV6 | FastCGI |
-|---   |---	|---	|---	|---	|---  |
-| Apache |   	|   	|   	|   	|     |
-| Nginx |   	|   	|   	|   	|     |
-| Node.js |   	|   	|   	|   	|     |
-| Lighttpd |   	|   	|   	|   	|     |
+| Solution |Gratuit 	|HTTPS|  Hébergement virtuel |  IPV6 | FastCGI | stack intégrant MYSQL et PHP |
+|---   |---	|---	|---	|---	|---  |---  |
+| Apache |  Oui |  Oui 	|  Non 	|  Oui 	|     |  Oui   |
+| Nginx |   Oui	|  Oui	|  Oui 	|  Oui	|     |  Oui   |
+| Node.js |  Oui |  Oui |  Oui	|  Oui 	|     |  Non   |
+| Lighttpd |  Oui | Oui |  Oui 	|  Oui	|     |  Non   |
 
 
 ## Choix, descriptif précis et justification de la solution
