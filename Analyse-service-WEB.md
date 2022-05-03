@@ -2,27 +2,31 @@
 
 Traduction du CdC en besoins techniques.  
 
+Le client veux 2 sites web : 
+- Un site de vitrine statique (HTML et CSS)
+- Un site b2b dynamique de vente en ligne lié à une base de donnée (PHP et MYSQL)
+
+Le code source des 2 sites étant déjà préexistant, le client ne nous demande pas de concevoir ces sites web.
+
 
 Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
 
 # Identification et comparaison des solutions possibles
 
-Par ex : 
-
 ## Descriptif des solutions possibles
-- A. ...
-- B. 
-- C. 
-- D. 
+- Apache 
+- Nginx
+- Node.js
+- Lighttpd 
 
-## Comparatif (non finalisé)
+## Comparatif
 
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
-|---   |---	|---	|---	|---	|
-| A     |   	|   	|   	|   	|
-| B  	|   	|   	|   	|   	|
-| C  	|   	|   	|   	|   	|
-| D  	|   	|   	|   	|   	|
+| Solution |Gratuit 	|HTTPS|  Hébergement virtuel  	|  IPV6 | FastCGI |
+|---   |---	|---	|---	|---	|---  |
+| Apache |   	|   	|   	|   	|     |
+| Nginx |   	|   	|   	|   	|     |
+| Node.js |   	|   	|   	|   	|     |
+| Lighttpd |   	|   	|   	|   	|     |
 
 
 ## Choix, descriptif précis et justification de la solution
@@ -40,3 +44,5 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - [ ] ... 
 - [ ] ... 
 
+# Sources utilisées : 
+- https://www.tecmint.com/best-open-source-web-servers/ dernière mise a jours le 29 juillet 2020, consulté le 3 mai 2022
