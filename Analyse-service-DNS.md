@@ -10,10 +10,10 @@ Le client souhaite que ses clients soient en mesure d'accéder à son site web h
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-- <b>A. BIND9</b>: C'est un serveur DNS le plus utilisé sur Internet, spécialement sur les systèmes de type UNIX et est devenu de facto standard
-- <b>B. PowerDNS</b>: C'est un serveur libre DNS sous licence GNU GPL(General Public Licence.
-- <b>C. DNSmasq</b>: C'est un serveur léger conçu pour fournir les services DNS,DHCP Bootstrap Protocol et TFTP(Trivial File Transfert Protocol)pour un petit réseau, voire pour un poste de travail.
-- <b>D. Unbound</b>: C'est un résolveur DNS validateur, cache, récursif développé par NLnet Labs, VeriSign Inc.,Nominet, et Kirei, il est distribué sus licence BSD
+* A. BIND9</b>: C'est un serveur DNS le plus utilisé sur Internet, spécialement sur les systèmes de type UNIX et est devenu de facto standard
+* B. PowerDNS</b>: C'est un serveur libre DNS sous licence GNU GPL(General Public Licence.
+* C. DNSmasq</b>: C'est un serveur léger conçu pour fournir les services DNS,DHCP Bootstrap Protocol et TFTP(Trivial File Transfert Protocol)pour un petit réseau, voire pour un poste de travail.
+* D. Unbound</b>: C'est un résolveur DNS validateur, cache, récursif développé par NLnet Labs, VeriSign Inc.,Nominet, et Kirei, il est distribué sus licence BSD
 
 
 ## Comparatif 
@@ -32,11 +32,11 @@ Le client souhaite que ses clients soient en mesure d'accéder à son site web h
 5. PowerDNS
 
 Source:<br>
-[1](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)<br>
-[2 (A)](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html)<br>
-[3 (B)](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf)<br>
-[4 (C)](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux)<br>
-[5 (D)](https://doc.ubuntu-fr.org/unbound)<br>
+* [1](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)<br>
+* [2 (A)](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html)<br>
+* [3 (B)](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf)<br>
+* [4 (C)](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux)<br>
+* [5 (D)](https://doc.ubuntu-fr.org/unbound)<br>
 ## Choix, descriptif précis et justification de la solution
 BIND9:
 
@@ -64,9 +64,9 @@ Source: https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20N
 ## Bibliographie
 | Numéro | Auteur | Date | Lien |
 ---|--------|-------|------------
-| I | | | [Lien vers le site](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)|
-| II | | | [Lien vers le site](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html) |
-| III | | | [Lien vers le site](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf) | 
+| I | Kibet John | September 22, 2021 | [Lien vers le site](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)|
+| II | Inconnu | Inconnu | [Lien vers le site](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html) |
+| III | BERNIER François | 2012-2013 | [Lien vers le site](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf) | 
 | IV | | | [Lien vers le site](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux) |
-| V | | | [Lien vers le site](https://doc.ubuntu-fr.org/unbound) |
+| V | Wiki-corrector-bot| Dernier modification : Le 20/12/2021 | [Lien vers le site](https://doc.ubuntu-fr.org/unbound) |
  
