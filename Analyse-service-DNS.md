@@ -5,7 +5,7 @@
   
 Le client souhaite que ses clients soient en mesure d'accéder à son site web http://www.woodytoys.be de sa société woodytoys.<br>
 ### Elément technique:<br>
- SOA (Service Oriented Architecture): C'est un système qui fournir les données de validation des noms de domaines existant dans le serveur DNS 
+ SOA (Service Oriented Architecture): C'est un modèle de structure qui fourni les ressources critiques de validation des noms de domaines existant dans le serveur DNS 
 
 # Identification et comparaison des solutions possibles
 
@@ -36,7 +36,7 @@ Source:<br>
 [2 (A)](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html)<br>
 [3 (B)](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf)<br>
 [4 (C)](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux)<br>
-[5 (D)](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux)<br>
+[5 (D)](https://doc.ubuntu-fr.org/unbound)<br>
 ## Choix, descriptif précis et justification de la solution
 BIND9:
 
@@ -59,6 +59,14 @@ source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
       - * 3 fichiers de configuration<br>
 - [x] Faire démarrer le serveur <br>
 - [ ] Sécuriser le container
-
 Source: https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP.
 
+## Bibliographie
+| Numéro | Auteur | Date | Lien |
+---|--------|-------|------------
+| I | | | [Lien vers le site](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)|
+| II | | | [Lien vers le site](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html) |
+| III | | | [Lien vers le site](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf) | 
+| IV | | | [Lien vers le site](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux) |
+| V | | | [Lien vers le site](https://doc.ubuntu-fr.org/unbound) |
+ 
