@@ -1,12 +1,11 @@
 # Besoins techniques
   <b>Serveur DNS:</b> Domain Name System <br>
-  Est un service informatique distribué utilisé qui traduit les noms de 
-  domaine Internet en adresse IP ou autre enregistrement. Le serveur DNS 
-  agit comme un annuaire que consulte un ordinateur au moment d'accéder à un autre ordinateur via un réseau 
-
+  Il s'agit d'un service qui va traduire un nom de domaine dans IP.<br>
+  Celui-ci permettra aux utilisateurs d'accéder au site sans avoir à saisir une adresse IP mais son nom de domaine.
+  
 Le client souhaite que ses clients soient en mesure d'accéder à son site web http://www.woodytoys.be de sa société woodytoys.<br>
 ### Elément technique:<br>
- SOA externe: // Refaire bien les explications
+ SOA (Service Oriented Architecture): C'est un système qui fournir les données de validation des noms de domaines existant dans le serveur DNS 
 
 # Identification et comparaison des solutions possibles
 
