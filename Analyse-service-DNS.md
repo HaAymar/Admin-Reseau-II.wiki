@@ -31,7 +31,7 @@ Le client souhaite que ses clients soient en mesure d'accéder à son site web h
 4. DNSmasq
 5. PowerDNS
 
-Source:<br>
+Sources:<br>
 * [1](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)<br>
 * [2 (A)](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html)<br>
 * [3 (B)](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf)<br>
@@ -40,7 +40,7 @@ Source:<br>
 ## Choix, descriptif précis et justification de la solution
 BIND9:
 
-Suite à l'analyse des service DNS, dans notre groupe nous avons choisie d'utiliser la solution du BIND9 comme résolveur parce que c'est le DNS le plus utiliser dans le monde. Vue la popularité qu'il porte et le nombre d'utilisateurs c'est à dire qu'il est fiable.<br><br>
+Suite à l'analyse des service DNS, dans notre groupe nous avons choisie d'utiliser la solution du BIND9 car il est totalement complet pour les besoins du client le plus utiliser dans le monde. Vue la popularité qu'il porte et le nombre d'utilisateurs c'est à dire qu'il est fiable.<br><br>
 En comparaison avec les autres DNS(PowerDNS, DNSmasq, Unbound), le BIND9 et le plus facile à utiliser. On l'a utilisé car le max d'étudiants l'ont choisi ce qui signifie qu'il est plus facile à trouvé des explications concernant ça configuration 
 
 source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
@@ -62,7 +62,7 @@ source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 Source: https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP.
 
 ## Bibliographie
-| Numéro | Auteur | Date | Lien |
+| Numéros | Auteurs | Dates | Liens |
 ---|--------|-------|------------
 | I | Kibet John | September 22, 2021 | [Lien vers le site](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)|
 | II | Inconnu | Inconnu | [Lien vers le site](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html) |
