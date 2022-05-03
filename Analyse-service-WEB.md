@@ -25,7 +25,7 @@ Pour le site dynamique, le client aura besoin d'une base de donnée qui ne pourr
 | Apache |  Oui |  Oui 	|  Non 	|  Oui 	|  Oui   |  Oui   | Non |
 | Nginx |   Oui	|  Oui	|  Oui 	|  Oui	|  Oui   |  Oui   | Oui |
 | Node.js |  Oui |  Oui |  Oui	|  Oui 	|  Oui   |  Non   | Non |
-| Lighttpd |  Oui | Oui |  Oui 	|  Oui	|  OUi   |  Non   | Non |
+| Lighttpd |  Oui | Oui |  Oui 	|  Oui	|  OUi   |  /   | Non |
 
 
 ## Choix, descriptif précis et justification de la solution
