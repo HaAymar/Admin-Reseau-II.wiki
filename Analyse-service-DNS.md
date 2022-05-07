@@ -64,7 +64,7 @@ Source: https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20N
 ## Bibliographie
 | Numéros | Nom | Auteurs | Dates | Liens |
 ---|-----|-----|-------|------------
-| I | Comparatif | Kibet John | September 22, 2021 | [Lien vers le site](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)|
+| I | Comparatif des 4 solutions| Kibet John | September 22, 2021 | [Lien vers le site](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)|
 | II | Unbound |Inconnu | Inconnu | [Lien vers le site](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html) |
 | III | BIND9 | BERNIER François | 2012-2013 | [Lien vers le site](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf) | 
 | IV | DNSmasq | Inconnu | Inconnu | [Lien vers le site](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux) |
