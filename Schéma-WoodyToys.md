@@ -1,6 +1,6 @@
 Cette section affiche le schéma WoodyToys global et présente les éléments globaux du schéma.  Les détails de chaque service seront repris dans les sections des services concernés (vous pouvez en indiquer les liens ici pour faciliter la navigation).  
 # Schémas réseau
-![schéma reseau](https://user-images.githubusercontent.com/56791491/158366234-a9579006-42f5-4f74-8bb3-d8f4f48647c6.png)
+![schéma reseau](<img width="1079" alt="Schema Reseai" src="https://user-images.githubusercontent.com/71372488/167289655-981803f3-fa77-4cd9-986b-1722ffeb57a8.png">)
 ## Justification : 
 
 Nous avons décidé de séparer le réseaux en 3 partie distincte.
@@ -8,7 +8,7 @@ Nous avons décidé de séparer le réseaux en 3 partie distincte.
 * Le réseau interne
 * Les services internes 
 * La DMZ 
-
+ 
 Toutes les zones seront isolée les unes des autre grâce a des pare-feu indépendant ce qui permettra de contrôler correctement le trafic.
 
 ### Justification DMZ 
