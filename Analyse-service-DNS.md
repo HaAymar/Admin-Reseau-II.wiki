@@ -23,8 +23,7 @@ Le client souhaite que ses clients soient en mesure d'accéder à son site web h
 |Libre | Oui | Oui | Oui | Oui |
 |Récursive | Oui | Oui | Non | Oui |
 |Authoritative | Oui | Oui | Non | Non |
-|Facile à utilisé | Oui | Oui | Oui| Oui |
-
+ 
 1. BIND9, PowerDNS, DNSmasq, Unbound [I](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)
 2. Unbound  [II](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html)
 3. BIND9    [III](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf)
