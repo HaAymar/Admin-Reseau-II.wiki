@@ -5,7 +5,7 @@
   
 Le client souhaite que ses clients soient en mesure d'accéder à son site web http://www.woodytoys.be de sa société woodytoys.<br>
 ### Elément technique:<br>
- SOA (Service Oriented Architecture): C'est un modèle de structure qui fourni les ressources critiques de validation des noms de domaines existant dans le serveur DNS 
+ SOA (Service Oriented Architecture): qui est un service de structure qui fourni les ressources critiques de validation des noms de domaines existant dans le serveur DNS 
 
 # Identification et comparaison des solutions possibles
 
