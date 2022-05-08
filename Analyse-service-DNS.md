@@ -25,11 +25,11 @@ Le client souhaite que ses clients soient en mesure d'accéder à son site web h
 |Authoritative | Oui | Oui | Non | Non |
 |Facile à utilisé | Oui | Oui | Oui| Oui |
 
-1. BIND9, PowerDNS, DNSmasq, Unbound  
-2. Unbound  
-3. BIND9 
-4. DNSmasq
-5. PowerDNS
+1. BIND9, PowerDNS, DNSmasq, Unbound [I]
+2. Unbound  [II]
+3. BIND9    [III]
+4. DNSmasq  [IV]
+5. PowerDNS [V]
 
 Sources:<br>
 * [1](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)<br>
@@ -39,9 +39,8 @@ Sources:<br>
 * [5 (D)](https://doc.ubuntu-fr.org/unbound)<br>
 ## Choix, descriptif précis et justification de la solution
 BIND9:
-
-Suite à l'analyse des service DNS, dans notre groupe nous avons choisie d'utiliser la solution du BIND9 car il est totalement complet pour les besoins du client le plus, les systèmes d'opération supporter sont (Windows, Mac, Linux). 
-En comparaison avec les autres DNS(PowerDNS, DNSmasq, Unbound), le BIND9 est capable d'utiliser le SOA.  
+Suite à l'analyse des services DNS, dans notre groupe nous avons choisie d'utiliser la solution du BIND9(Berkeley Internet Name Domain). Il est totalement complet pour les besoins du client car il est Open source et celui-ci livre plusieurs fonctionnalités comme le DNSSEC, TSIG, IPv6 etc. Aussi BIND est gratuit, supporte les systèmes d'opération comme (Windows, Mac, Linux) et offre les outils permettant la gestion d'un nom serveur comme: dig, host, nslookup  
+En comparaison avec les autres DNS(PowerDNS, DNSmasq, Unbound), le BIND9 est capable de faire le SOA et le Résolveur .  
 
 source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 
@@ -69,4 +68,5 @@ Source: https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20N
 | III | BIND9 | BERNIER François | 2012-2013 | [Lien vers le site](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf) | 
 | IV | DNSmasq | Inconnu | Inconnu | [Lien vers le site](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux) |
 | V | PowerDNS | Stephane Arobase | Dernière modification: Le 21/03/2021 | [Lien vers le site](https://doc.ubuntu-fr.org/pdns) |
+| VI | Configuration | Administration Ubuntu |  Le 01/05/2022 | [Lien vers le site](https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20Name,se%20souvenir%20des%20adresses%20IP) |
  
