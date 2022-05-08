@@ -25,18 +25,12 @@ Le client souhaite que ses clients soient en mesure d'accéder à son site web h
 |Authoritative | Oui | Oui | Non | Non |
 |Facile à utilisé | Oui | Oui | Oui| Oui |
 
-1. BIND9, PowerDNS, DNSmasq, Unbound [I]
-2. Unbound  [II]
-3. BIND9    [III]
-4. DNSmasq  [IV]
-5. PowerDNS [V]
+1. BIND9, PowerDNS, DNSmasq, Unbound [I](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)
+2. Unbound  [II](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html)
+3. BIND9    [III](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf)
+4. DNSmasq  [IV](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux)
+5. PowerDNS [V](https://doc.ubuntu-fr.org/pdns)
 
-Sources:<br>
-* [1](https://computingforgeeks.com/bind-vs-dnsmasq-vs-powerdns-vs-unbound/)<br>
-* [2 (A)](https://static.cinay.eu/htmldoc/Tutoriel%20DNS%20Unbound.html)<br>
-* [3 (B)](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf)<br>
-* [4 (C)](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux)<br>
-* [5 (D)](https://doc.ubuntu-fr.org/unbound)<br>
 ## Choix, descriptif précis et justification de la solution
 BIND9:
 Suite à l'analyse des services DNS, dans notre groupe nous avons choisie d'utiliser la solution du BIND9(Berkeley Internet Name Domain). Il est totalement complet pour les besoins du client car il est Open source et celui-ci livre plusieurs fonctionnalités comme le DNSSEC, TSIG, IPv6 etc. Aussi BIND est gratuit, supporte les systèmes d'opération comme (Windows, Mac, Linux) et offre les outils permettant la gestion d'un nom serveur comme: dig, host, nslookup  
