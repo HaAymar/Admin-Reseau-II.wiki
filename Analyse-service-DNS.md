@@ -39,7 +39,7 @@ En comparaison avec les autres DNS(PowerDNS, DNSmasq, Unbound), le BIND9 est cap
 source: https://ns1.com/resources/bind-dns-pros-cons-and-alternatives
 
 ## Schéma réseau
-[Schéma réseau]()
+[Schéma réseau](https://user-images.githubusercontent.com/71372488/167289655-981803f3-fa77-4cd9-986b-1722ffeb57a8.png)
 ## Eléments de configuration
 
 - [x] Installer Docker 
