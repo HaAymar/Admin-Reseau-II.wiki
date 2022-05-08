@@ -1,6 +1,6 @@
 Cette section affiche le schéma WoodyToys global et présente les éléments globaux du schéma.  Les détails de chaque service seront repris dans les sections des services concernés (vous pouvez en indiquer les liens ici pour faciliter la navigation).  
 # Schémas réseau
-![schéma reseau](<img width="1079" alt="Schema Reseai" src="https://user-images.githubusercontent.com/71372488/167289655-981803f3-fa77-4cd9-986b-1722ffeb57a8.png">)
+![schéma reseau](https://user-images.githubusercontent.com/71372488/167289655-981803f3-fa77-4cd9-986b-1722ffeb57a8.png")
 ## Justification : 
 
 Nous avons décidé de séparer le réseaux en 3 partie distincte.
