@@ -68,5 +68,5 @@ Source: https://doc.ubuntu-fr.org/bind9#:~:text=Le%20service%20DNS%20(Domain%20N
 | III | BIND9 | BERNIER François | 2012-2013 | [Lien vers le site](https://www.astronomie-astrophotographie.fr/COMPUTING/Administration-Ubuntu-Serveur-INSTALLATION-DNS-SERVEUR-BERNIER-FRANCOIS.pdf) | 
 | IV | DNSmasq | Inconnu | Inconnu | [Lien vers le site](https://www.linuxtricks.fr/wiki/dnsmasq-le-serveur-dns-et-dhcp-facile-sous-linux) |
 | V | PowerDNS | Stephane Arobase | Dernière modification: Le 21/03/2021 | [Lien vers le site](https://doc.ubuntu-fr.org/pdns) |
-| VI | Configuration | Administration Ubuntu |  Le 01/05/2022 | [Lien vers le site] |
+| VI | Configuration | Administration Ubuntu | Le 01/05/2022 | [Lien vers le site](https://doc.ubuntu-fr.org/bind9#:~:text=Le%20serveur%20BIND9%20est%20configur%C3%A9,conf.) | 
  
