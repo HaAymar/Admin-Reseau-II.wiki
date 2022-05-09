@@ -22,9 +22,11 @@ Ils ont organisés de la manière suivante :
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
-Etant donné que le container 
+Etant donné que docker utilise la dernière version de bind9 lors du build:
+
 * stopper le container: docker stop bind9
 * supprimer le container : docker rm bind9
+* supprimer l'image : docker image rm bind9 
 * rebuild et relancer le container (suivre les instruction de la mise en place du serveur)
 
 ## Procédure en cas d'ajout d'une nouvelle zone
