@@ -7,7 +7,7 @@ Ils ont organisés de la manière suivante :
 - Le Dockerfile qui contient les paramètres et instructions à réaliser lors du 'run' du container
 - Un dossier config rassemblant tous les fichiers de configuration de bind9 en SOA
   * le fichier named.conf 
-  * le fichier named.conf.local contenant la/les zone(s) à utiliser
+  * le fichier named.conf.local contenant la/les zone(s) à utiliser ainsi que la configuration des logs
   * le fichier named.conf.options contenant la paramétrisation du service SOA
   * le fichier l1-4.ephec-ti.be qui est le fichier de zone  
 
@@ -29,6 +29,8 @@ Etant donné que docker utilise la dernière version de bind9 lors du build:
 * supprimer l'image : docker image rm bind9 
 * rebuild et relancer le container (suivre les instruction de la mise en place du serveur)
 
+Si on veux mettre a jour bind9 depuis l'intérieur du container on utilisera la commande : apt-get update bind9
+
 ## Procédure en cas d'ajout d'une nouvelle zone
 
 * Editer le fichier named.conf.local (dans l'hôte) pour y ajouter une nouvelle déclaration de zone en y respectant la notations déjà utilisée pour les  zones précédentes
@@ -47,7 +49,7 @@ Etant donné que docker utilise la dernière version de bind9 lors du build:
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
 - Pour vérifier les logs du container docker il faut utiliser la commande suivante : docker logs <nom_du_container> (ici bind9)
-- Pour vérifier les logs de bind (dans le container) ils se trouvent par défaut a l'emplacemennt : /var/log/syslog
+- Pour vérifier les logs de bind (dans le container) ils se trouvent a l'emplacemennt : /var/log/named/named.log
 - Pour vérifier la syntaxe du fichier de zone (dans le container): named-checkzone l1-4.ephec-ti.be /etc/bind/l1-4.ephec-ti.be
 - Pour vérifier la syntaxe d'un fichier de configuration (dans le container): named-checkconf /etc/bind/<nom_du_ficher> (pas de retours = OK)
 
