@@ -2,7 +2,7 @@
 
 Traduction du CdC en besoins techniques.  
 
-Le client a besoin 2 sites webs publics: 
+Le client a besoin 2 sites webs publics qui seront tous 2 hébergé en virtual hosting sur le même serveur web: 
 - Un site de vitrine statique (HTML et CSS)
 - Un site b2b dynamique de vente en ligne lié à une base de données (PHP et MYSQL)
 
