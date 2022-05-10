@@ -29,7 +29,7 @@ Etant donné que docker utilise la dernière version de bind9 lors du build:
 * supprimer l'image : docker image rm bind9 
 * rebuild et relancer le container (suivre les instruction de la mise en place du serveur)
 
-Si on veux mettre a jour bind9 depuis l'intérieur du container on utilisera la commande : apt-get update bind9
+Si on veux mettre a jour bind9 depuis l'intérieur du container on utilisera la commande : apt-get upgrade bind9
 
 ## Procédure en cas d'ajout d'une nouvelle zone
 
