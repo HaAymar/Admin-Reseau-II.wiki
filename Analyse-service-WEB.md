@@ -13,10 +13,10 @@ Pour le site dynamique, le client aura besoin d'une base de données qui ne pour
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-- Apache 
-- Nginx
-- Node.js
-- Lighttpd 
+- Apache : Apache est un logiciel open source disponible depuis 1995. Il est l'un des serveur web le plus utilisé et peut prendre en charge de nombreux modules, ce qui permet d'y ajouter des fonctionnalité supplémentaire.
+- Nginx : Nginx est un logiciel libre de serveur web et peut être utilisé comme proxy inversé. Nginx a été développé en 2002 par un société Russe et est actuellement le 2eme serveur web le plus utilisé dans le monde
+- Node.js : Node.js est un serveur web libre utilisant javascript qui a été créé en 2009. Il est utilisé par de nombreuses sociétés telle que Netflix ou bien encore PayPal
+- Lighttpd : Lighttpd est un serveur web sécurisé, rapide et flexible écrit en C. Il est plus rapide que la magorité des web server grâce a son utilisation intéligente du CPU ainsi que sa faible utilisation de mémoire. Selon Netcraft, il a dépassé Nginx et est devenu le 4eme serveur web utilisé dans le monde en 2008.
 
 ## Comparatif
 
@@ -25,16 +25,19 @@ Pour le site dynamique, le client aura besoin d'une base de données qui ne pour
 | Apache |  Oui |  Oui 	|  Oui 	|  Oui 	|  Oui   |  Oui   | Non |
 | Nginx |   Oui	|  Oui	|  Oui 	|  Oui	|  Oui   |  Oui   | Oui |
 | Node.js |  Oui |  Oui |  Oui	|  Oui 	|  Oui   |  Non   | Non |
-| Lighttpd |  Oui | Oui |  Oui 	|  Oui	|  OUi   |  /   | Non |
+| Lighttpd |  Oui | Oui |  Oui 	|  Oui	|  Oui   |  Oui   | Non |
 
+Sources utilisées : Wikipédia
 
 ## Choix, descriptif précis et justification de la solution
 
-Apache et Nginx étant les solutions les plus utilisées dans le monde et étant tous les deux intégrés dans une solution full stack comprenant PHP et MYSQL, nous avons dans un premier temps décidé de réduire les possibilité et d'éliminer Nodes.JS et lighttpd de notre choix de serveur web.
+Apache et Nginx étant les solutions les plus utilisées dans le monde et étant tous les deux intégrés dans une solution full stack comprenant PHP et MYSQL, nous avons dans un premier temps décidé de réduire les possibilité et d'éliminer Nodes.JS de notre choix de serveur web.
 
-Ensuite, ayant déjà travaillé avec Apache dans le passé, nous avons décidé de choisir cette solution afin de nous faciliter la configuration du server web.
+Ensuite, concernant Lighttpd, la configuration de PHP est plus complexe car lighttpd ne possède pas de module prévu a cet effet. De plus il est moins stable que Apache et Nginx et comporte plus de bugs
 
-Apache est puissant et très polyvalent dans sa configuration et la documentation le concernant est très facilement trouvable sur internet car il possède une grande communauté, ce qui nous facilitera la tâche.
+Enfin, ayant déjà travaillé avec Apache dans le passé, nous avons décidé de choisir cette solution afin de nous faciliter la configuration du server web.
+
+Apache est puissant et très polyvalent dans sa configuration et la documentation le concernant est très facilement trouvable sur internet car il possède une grande communauté, ce qui nous facilitera la tâche. De plus, les configuration d'apache n'ayant pas changé depuis longtemps, nous pouvons utiliser des documentations datant de plus de 10 ans sans qu'elle soit obsolète. 
  
 Cependant, Nginx offre de nombreux avantages comme par exemple sa rapidité ou bien le nombres de connexion élevé qu'il permet. De plus, Nginx peux s'ajouter à une configuration d'Apache ( l'inverse n'est pas réalisable ) pour pouvoir avoir les avantages des 2 logiciels. Nous comptons donc, si nous en avons le temps, intégrer Nginx à notre serveur Apache pour fournir au client une solution optimale.
 
