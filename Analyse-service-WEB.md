@@ -31,7 +31,8 @@ Sources utilisées : Wikipédia
 
 ## Choix, descriptif précis et justification de la solution
 
-Ces 4 solutions sont dans les les solutions les plus utilisée dans le monde pour faire un serveur web, mais NodeJs n'est pas intégré dans une solution Full Stack comprenant PHP et MYSQL bien qu'il soit possible de l'utiliser pour héberger des sites en PHP. Les trois autres solutions permettant une configuration plus simple, nous avons dans un premier temps décidé d'éliminer Nodes.JS de notre choix de serveur web.
+Ces 4 solutions sont dans les les solutions les plus utilisée dans le monde pour faire un serveur web, mais NodeJs n'est pas intégré dans une solution Full Stack comprenant PHP et MYSQL bien qu'il soit possible de l'utiliser pour héberger des sites en PHP. 
+Les trois autres solutions nous permettant une configuration plus simple avec PHP et MYSQL, nous avons donc dans un premier temps décidé d'éliminer Nodes.JS de notre choix de serveur web.
 
 Ensuite, concernant Lighttpd, la configuration de PHP est plus complexe car lighttpd ne possède pas de module prévu a cet effet([1](https://www.difference.wiki/apache-vs-lighttpd/)). De plus il est moins stable que Apache et Nginx et comporte plus de bugs([2](https://blog.krybot.com/a?ID=00200-acb4db0e-3092-4607-818b-62ae278653e9)). Nous avons donc décidé de ne pas utiliser Lighttpd.
 
