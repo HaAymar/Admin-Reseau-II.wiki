@@ -29,7 +29,7 @@ L'entreprise étant engagé dans le rachat d'une autre entreprise, le client veu
 Sources : Wikipédia ([Astérisk](https://fr.wikipedia.org/wiki/Asterisk_(logiciel)), [3CX](https://en.wikipedia.org/wiki/3CX_Phone_System), [FreeSWITCH](https://en.wikipedia.org/wiki/FreeSWITCH)  ) 
 ## Comparatif (non finalisé)
 
-| Solution |Prix par an  	|logiciel libre |  plateforme pris en charge | fonctionnalités fournies |
+| Solution |Prix par an  	|Logiciel libre |  Plateforme prise en charge | Fonctionnalités fournies |
 |---   |---	|---	|---	|--- |
 | Asterisk |  Version gratuite 	|  OUI 	| Windows Mac Linux SaaS | |
 | 3CX 	|  Version gratuite pendant 1 an	|  NON 	| Windows Mac Linux SaaS iPhone iPad Android  	| |
