@@ -19,18 +19,18 @@ Le client a besoin d'un serveur VOIP lui permettant la communication interne dan
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
-- A. Asterisk
-- B. 3CX 
-- C. FreeSWITCH
+- A. Asterisk : Asterisk est un autocommutateur téléphonique privé (PABX) libre et propriétaire pour systèmes GNU/Linux. Il a été conçu en 1999 et comprend un nombre très élevé de fonctions permettant l'intégration complète pour répondre à la majorité des besoins en téléphonie
+- B. 3CX : 3CX est le système téléphonique basé sur logiciel d' autocommutateur privé (PBX) développé et commercialisé par la société 3CX . Le système téléphonique 3CX est basé sur la norme SIP. Publié gratuitement en 2006, le produit était destiné à fournir une solution VoIP à utiliser dans un environnement Microsoft Windows .
+- C. FreeSWITCH : FreeSWITCH est un serveur d'applications gratuit et open-source pour la communication en temps réel , le WebRTC , les télécommunications , la vidéo et la voix sur protocole Internet ( VoIP ). La première version officielle date de 2008.
 
 
 ## Comparatif (non finalisé)
 
-| Solution |Prix par an  	|logiciel libre |  plateforme pris en charge |   Autre	|
-|---   |---	|---	|---	|---	|
-| A     |  Version gratuite 	|  OUI 	| Windows Mac Linux SaaS |   	|
-| B  	|  Version gratuite 	|  NON 	| Windows Mac Linux SaaS iPhone iPad Android  	|   	|
-| C  	|   Gratuit   	|  OUI 	| Windows Mac Linux  	| |
+| Solution |Prix par an  	|logiciel libre |  plateforme pris en charge |
+|---   |---	|---	|---	|
+| A     |  Version gratuite 	|  OUI 	| Windows Mac Linux SaaS |
+| B  	|  Version gratuite 	|  NON 	| Windows Mac Linux SaaS iPhone iPad Android  	|
+| C  	|   Gratuit   	|  OUI 	| Windows Mac Linux  	|
 
 Windows Mac Linux SaaS iPhone iPad Android
 ## Choix, descriptif précis et justification de la solution
