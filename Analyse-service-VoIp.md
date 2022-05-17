@@ -27,7 +27,7 @@ L'entreprise étant engagé dans le rachat d'une autre entreprise, le client veu
 - C. FreeSWITCH : FreeSWITCH est un serveur d'applications gratuit et open-source pour la communication en temps réel , le WebRTC , les télécommunications , la vidéo et la voix sur protocole Internet ( VoIP ). La première version officielle date de 2008.
 
 Sources : Wikipédia ([Astérisk](https://fr.wikipedia.org/wiki/Asterisk_(logiciel)), [3CX](https://en.wikipedia.org/wiki/3CX_Phone_System), [FreeSWITCH](https://en.wikipedia.org/wiki/FreeSWITCH)  ) 
-## Comparatif (non finalisé)
+## Comparatif
 
 | Solution |Prix par an  	|Logiciel libre |  Plateforme prise en charge | Fonctionnalités principales fournies |
 |---   |---	|---	|---	|--- |
