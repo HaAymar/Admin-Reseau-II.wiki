@@ -26,13 +26,13 @@ Le client a besoin d'un serveur VOIP lui permettant la communication interne dan
 
 ## Comparatif (non finalisé)
 
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
+| Solution |Prix par an  	|logiciel libre |  plateforme pris en charge |   Autre	|
 |---   |---	|---	|---	|---	|
-| A     |   	|   	|   	|   	|
-| B  	|   	|   	|   	|   	|
-| C  	|   	|   	|   	|   	|
+| A     |  Version gratuite 	|  OUI 	| Windows Mac Linux SaaS |   	|
+| B  	|  Version gratuite 	|  NON 	| Windows Mac Linux SaaS iPhone iPad Android  	|   	|
+| C  	|   Gratuit   	|  OUI 	| Windows Mac Linux  	| |
 
-
+Windows Mac Linux SaaS iPhone iPad Android
 ## Choix, descriptif précis et justification de la solution
 
 
@@ -42,5 +42,5 @@ Le client a besoin d'un serveur VOIP lui permettant la communication interne dan
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-
-
+https://fr.wikipedia.org/wiki/Liste_de_logiciels_de_voix_sur_IP
+https://sourceforge.net/software/compare/Asterisk-vs-FreeSWITCH-vs-3CX/
