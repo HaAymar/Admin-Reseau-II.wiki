@@ -15,6 +15,9 @@ Le client a besoin d'un serveur VOIP lui permettant la communication interne dan
 - Les commerciaux doivent pouvoir utiliser la solution VOIP depuis leur smartphones
 - Tous les employés doivent avoir une boite vocale
 
+L'entreprise étant engagé dans le rachat d'une autre entreprise, le client veux :
+- Un plan d'adressage pouvant être fusionné avec le minimum de changement
+- Le serveur doit être configuré pour pouvoir contacter le serveur de l'autre entreprise
 
 # Identification et comparaison des solutions possibles
 
@@ -26,13 +29,12 @@ Le client a besoin d'un serveur VOIP lui permettant la communication interne dan
 
 ## Comparatif (non finalisé)
 
-| Solution |Prix par an  	|logiciel libre |  plateforme pris en charge |
-|---   |---	|---	|---	|
-| A     |  Version gratuite 	|  OUI 	| Windows Mac Linux SaaS |
-| B  	|  Version gratuite 	|  NON 	| Windows Mac Linux SaaS iPhone iPad Android  	|
-| C  	|   Gratuit   	|  OUI 	| Windows Mac Linux  	|
+| Solution |Prix par an  	|logiciel libre |  plateforme pris en charge | fonctionnalités fournies |
+|---   |---	|---	|---	|--- |
+| A     |  Version gratuite 	|  OUI 	| Windows Mac Linux SaaS | |
+| B  	|  Version gratuite 	|  NON 	| Windows Mac Linux SaaS iPhone iPad Android  	| |
+| C  	|   Gratuit   	|  OUI 	| Windows Mac Linux  	| | 
 
-Windows Mac Linux SaaS iPhone iPad Android
 ## Choix, descriptif précis et justification de la solution
 
 
