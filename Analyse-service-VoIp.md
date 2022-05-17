@@ -29,11 +29,11 @@ L'entreprise étant engagé dans le rachat d'une autre entreprise, le client veu
 Sources : Wikipédia ([Astérisk](https://fr.wikipedia.org/wiki/Asterisk_(logiciel)), [3CX](https://en.wikipedia.org/wiki/3CX_Phone_System), [FreeSWITCH](https://en.wikipedia.org/wiki/FreeSWITCH)  ) 
 ## Comparatif (non finalisé)
 
-| Solution |Prix par an  	|Logiciel libre |  Plateforme prise en charge | Fonctionnalités fournies |
+| Solution |Prix par an  	|Logiciel libre |  Plateforme prise en charge | Fonctionnalités principales fournies |
 |---   |---	|---	|---	|--- |
-| Asterisk |  Version gratuite 	|  OUI 	| Windows Mac Linux SaaS | |
-| 3CX 	|  Version gratuite pendant 1 an	|  NON 	| Windows Mac Linux SaaS iPhone iPad Android  	| |
-| FreeSWITCH |   Gratuit   	|  OUI 	| Windows Mac Linux  	| | 
+| Asterisk |  Version gratuite 	|  OUI 	| Windows Mac Linux SaaS | Conférences, Mise en attente des appels (avec musique d’attente), File d’attente, Groupement d’appel, Messagerie, Transfert d’appel, Transcodage entre différents codecs, Notification mail en cas de message, IVR, Synthèse vocale, Chiffrement des appels, Ne pas déranger, Parking d’appel, Failover [sources](https://www.networklab.fr/presentation-dasterisk/) |
+| 3CX 	|  Version gratuite pendant 1 an	|  NON 	| Windows Mac Linux SaaS iPhone iPad Android  	| Serveur vocal interactif, Administration et usage via une interface web, Gestion des enregistrements, Mobilité et flexibilité, Messages vocaux par email, Intégration CRM, Messagerie instantanée d’entreprise, Chat live pour vos visiteurs web, web conférence [sources](https://www.3cx.fr/blog/meilleures-fonctionnalites-voip/) |
+| FreeSWITCH |   Gratuit   	|  OUI 	| Windows Mac Linux  	| audioconférences, Contrôle XML-RPC des appels en direct, IVR, synthèse vocale et reconnaissance vocale, interface avec le réseau téléphonique général pour les circuits analogiques et numériques [Sources](https://fra.wiki/wiki/FreeSWITCH) | 
 
 ## Choix, descriptif précis et justification de la solution
 
@@ -46,3 +46,4 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 
 https://fr.wikipedia.org/wiki/Liste_de_logiciels_de_voix_sur_IP
 https://sourceforge.net/software/compare/Asterisk-vs-FreeSWITCH-vs-3CX/
+https://www.g2.com/compare/3cx-vs-asterisk-vs-freeswitch-voip-platform-64bit
