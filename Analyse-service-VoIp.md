@@ -31,9 +31,9 @@ L'entreprise étant engagé dans le rachat d'une autre entreprise, le client veu
 
 | Solution |Prix par an  	|logiciel libre |  plateforme pris en charge | fonctionnalités fournies |
 |---   |---	|---	|---	|--- |
-| A     |  Version gratuite 	|  OUI 	| Windows Mac Linux SaaS | |
-| B  	|  Version gratuite 	|  NON 	| Windows Mac Linux SaaS iPhone iPad Android  	| |
-| C  	|   Gratuit   	|  OUI 	| Windows Mac Linux  	| | 
+| Asterisk |  Version gratuite 	|  OUI 	| Windows Mac Linux SaaS | |
+| 3CX 	|  Version gratuite pendant 1 an	|  NON 	| Windows Mac Linux SaaS iPhone iPad Android  	| |
+| FreeSWITCH |   Gratuit   	|  OUI 	| Windows Mac Linux  	| | 
 
 ## Choix, descriptif précis et justification de la solution
 
