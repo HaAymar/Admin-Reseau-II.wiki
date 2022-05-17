@@ -26,7 +26,7 @@ L'entreprise étant engagé dans le rachat d'une autre entreprise, le client veu
 - B. 3CX : 3CX est le système téléphonique basé sur logiciel d' autocommutateur privé (PBX) développé et commercialisé par la société 3CX . Le système téléphonique 3CX est basé sur la norme SIP. Publié gratuitement en 2006, le produit était destiné à fournir une solution VoIP à utiliser dans un environnement Microsoft Windows .
 - C. FreeSWITCH : FreeSWITCH est un serveur d'applications gratuit et open-source pour la communication en temps réel , le WebRTC , les télécommunications , la vidéo et la voix sur protocole Internet ( VoIP ). La première version officielle date de 2008.
 
-
+Sources : Wikipédia ([Astérisk](https://fr.wikipedia.org/wiki/Asterisk_(logiciel)), [3CX](https://en.wikipedia.org/wiki/3CX_Phone_System), [FreeSWITCH](https://en.wikipedia.org/wiki/FreeSWITCH)  ) 
 ## Comparatif (non finalisé)
 
 | Solution |Prix par an  	|logiciel libre |  plateforme pris en charge | fonctionnalités fournies |
