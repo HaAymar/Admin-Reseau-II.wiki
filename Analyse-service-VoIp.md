@@ -2,18 +2,27 @@
 
 Traduction du CdC en besoins techniques.  
 
+Le client a besoin d'un serveur VOIP lui permettant la communication interne dans l'entreprise et avec l'extérieur. Ces communication seront soumise a un ensemble de règles fixée par le client :
+- Les clients de l'entreprise doivent pouvoir contacter l'entreprise sur internet a l'addresse contact@woodytoys.be
+- Tous les appels entrant sur l'adresse  contact@woodytoys.be doivent aboutir sur le poste de la secrétaire.
+- La direction doit pouvoir contacter tous les poste de l'entreprise et l'extérieur, mais tous les appels entrant sur ce poste doivent être redirigé vers  la secrétaire.
+- La secrétaire doit pouvoir contacter tous les employer et l'extérieur via son softphone. 
+- Les ouvriers doivent pouvoir contacter tous les département de l'entreprise depuis un seul poste fixe.
+- Le service comptable doit pouvoir contacter l'extérieur ainsi que l'ensemble de l'entreprise.
+- Le service comptable doit posséder un numéro unique part bureau ainsi que un numéro pour le service.
+- Le numéro du service comptable doit joindre le premier comptable disponible.
+- Les commerciaux doivent pouvoir pouvoir contacter l'extérieur ainsi que l'ensemble de l'entreprise.
+- Les commerciaux doivent pouvoir utiliser la solution VOIP depuis leur smartphones
+- Tous les employés doivent avoir une boite vocale
 
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
 
 # Identification et comparaison des solutions possibles
 
-Par ex : 
-
 ## Descriptif des solutions possibles
-- A. ...
-- B. 
-- C. 
-- D. 
+- A. Asterisk
+- B. 3CX 
+- C. FreeSWITCH
+
 
 ## Comparatif (non finalisé)
 
@@ -22,21 +31,16 @@ Par ex :
 | A     |   	|   	|   	|   	|
 | B  	|   	|   	|   	|   	|
 | C  	|   	|   	|   	|   	|
-| D  	|   	|   	|   	|   	|
 
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+
 
 
 ## Eléments de configuration
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
+
 
