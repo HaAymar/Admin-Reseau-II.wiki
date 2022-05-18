@@ -50,10 +50,11 @@ Nous avons donc décidé d'utiliser Asterisk pour élaborer le serveur VOIP de l
 ## Eléments de configuration
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
--
--
--
--
+- Installer les dépendance requises
+- Installer Asterisk
+- Configurer Asterisk pour prendre en charge les modules souhaité
+- Créer les user Astérisk selon les besoins identifiés
+- Tester la configuration de Asterisk
 
 [Sources](https://linuxhostsupport.com/blog/how-to-install-asterisk-on-ubuntu-20-04/)
 ## plan d'adressage 
@@ -76,7 +77,14 @@ Tous les postes ont un numéro unique et les différents services on une portée
 
 Dans le cas d'un ajout de poste téléphonique dans un des services, on incrémente le numéro de 1 comme illustré dans le tableau pour le service comptabilité.
 
-
+# Sources utilisées
 https://fr.wikipedia.org/wiki/Liste_de_logiciels_de_voix_sur_IP
 https://sourceforge.net/software/compare/Asterisk-vs-FreeSWITCH-vs-3CX/
 https://www.g2.com/compare/3cx-vs-asterisk-vs-freeswitch-voip-platform-64bit
+https://linuxhostsupport.com/blog/how-to-install-asterisk-on-ubuntu-20-04/
+https://www.networklab.fr/presentation-dasterisk/
+https://www.3cx.fr/blog/meilleures-fonctionnalites-voip/
+https://fra.wiki/wiki/FreeSWITCH
+https://fr.wikipedia.org/wiki/Asterisk_(logiciel)
+https://en.wikipedia.org/wiki/3CX_Phone_System
+(https://en.wikipedia.org/wiki/FreeSWITCH
