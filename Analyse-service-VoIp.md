@@ -37,12 +37,45 @@ Sources : Wikipédia ([Astérisk](https://fr.wikipedia.org/wiki/Asterisk_(logici
 
 ## Choix, descriptif précis et justification de la solution
 
+Au début, nous étions intéressé par le solution de 3CX. Mais d'après nos recherche, la version gratuite ne dure qu'un an et donc engendra des couts pour l'entreprise woddytoys de plus ce n'est pas un logiciel libre. Ces deux éléments nous ont poussé à écarter la solution de 3CX de notre réflexion.
 
+Ensuite, FreeSwitch ayant été conçu sur base d'Asterisk pour supprimer certain problème de ce dernier([1](https://info.teledynamics.com/blog/all-about-freeswitch)), ils disposent de fonctionnalité fort semblable dans l'ensemble. Les deux solution peuvent donc tout à fait répondre au besoin de notre client et nous ne pouvons donc pas éliminer une de ces deux solution sur base de ce critère.
+
+Enfin, lors de nos recherche nous avons remarqué que la documentation et la communauté étais plus importante pour Astérisk que 
+pour freeSWITCH. Ce qui n'est pas un élément que nous pouvons négliger face à la complexité de mettre en place un serveur VOIP.
+
+Nous avons donc décidé d'utiliser Asterisk pour élaborer le serveur VOIP de l'entreprise Woodytoys.
 
 
 ## Eléments de configuration
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
+-
+-
+-
+-
+
+[Sources](https://linuxhostsupport.com/blog/how-to-install-asterisk-on-ubuntu-20-04/)
+## plan d'adressage 
+
+|Service| numéro |
+|---|---|
+|Direction|100|
+|Secrétaire|110|
+|Atelier|120|
+|Hangar|130|
+|Commerciaux|140|
+|Comptabilité poste commun|170|
+|Comptabilité bureau 1|171|
+|Comptabilité bureau 2|172|
+
+### Justification plan d'adressage
+Nous avons conçu le plan d'adressage en réfléchissant a la future fusion de woddytoys avec une autre entreprise. Tous les numéro de woddytoys sont entre 100 et 199 et les numéros de l'entreprise impliquée dans la fusion seront entre 200 et 299, ce qui permettra d'identifier facilement les 2 implantations.
+
+Tous les postes ont un numéro unique et les différents services on une portée de 9 ou 29 postes possible. Nous avons étendu les plage de numéro a 29 pour le service comptabilité et les commerciaux car ce sont les 2 services qui pourront potentiellement dépasser le nombre de 9 poste. 
+
+Dans le cas d'un ajout de poste téléphonique dans un des services, on incrémente le numéro de 1 comme illustré dans le tableau pour le service comptabilité.
+
 
 https://fr.wikipedia.org/wiki/Liste_de_logiciels_de_voix_sur_IP
 https://sourceforge.net/software/compare/Asterisk-vs-FreeSWITCH-vs-3CX/
