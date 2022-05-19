@@ -17,7 +17,7 @@ Etant donné que nous avons des services nécessitant la communication avec l'ex
 Services dans la DMZ : 
 * Le serveur Web (port 443 en TCP)
 * Le SOA externe (port 53 en TCP/UDP)
-* Le serveur Voip (port 5060 en TCP/UDP)
+* Le serveur Voip (port 5060 en TCP/UDP pour SIP et 5004 en UDP pour RTP)
 * Le serveur de mail (port 465 et 993 en TCP)
 
 ### Justification Services Interne 
