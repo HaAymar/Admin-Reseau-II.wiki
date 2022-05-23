@@ -54,11 +54,11 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - [ ] Assurer les interaction avec le contenu de la DB depuis le site B2B
 
 # Sources utilisées : 
-- https://www.tecmint.com/best-open-source-web-servers/ écrit par James Kiarie, dernière mise à jours le 29 juillet 2020, consulté le 3 mai 2022
+- https://www.tecmint.com/best-open-source-web-servers/ écrit par James Kiarie, mis à jours le 29 juillet 2020, consulté le 3 mai 2022
 - https://www.atlantic.net/vps-hosting/lamp-vs-lemp-choosing-apache-or-nginx-web-server/ écrit le 13 octobre 2015 par l'équipe éditoriale de Atlantic.net, consulté le 4 mai 2022
-- https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:~:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread. Ecrit par Jacques Tremblay, mis à jour le 5 mai 2022, consulté le 7 mai 2022
+- https://www.tophebergeur.com/blog/comparatif-apache-vs-nginx/#:~:text=La%20principale%20diff%C3%A9rence%20entre%20Apache,requ%C3%AAtes%20pour%20un%20seul%20thread. écrit par Jacques Tremblay, mis à jour le 5 mai 2022, consulté le 7 mai 2022
 - https://www.digitalocean.com/community/tutorials/comment-installer-la-pile-linux-apache-mysql-php-lamp-sur-un-serveur-ubuntu-18-04-fr écrit le 15 mars 2019 par Erika Heidi et Marck Drake, consulté le 7 mai 2022
-- https://www.linuxtricks.fr/wiki/apache-les-virtual-hosts rédigé par Adrien D, dernière mise à jour le 14 décembre 2020 ,consulté le 7 mai 2022
+- https://www.linuxtricks.fr/wiki/apache-les-virtual-hosts rédigé par Adrien D, mis à jour le 14 décembre 2020 ,consulté le 7 mai 2022
 - https://blog.krybot.com/a?ID=00200-acb4db0e-3092-4607-818b-62ae278653e9 retranscription en Anglais d'un article rédigé en Chinois par Canye le 21 mei 2012 ([Article originel](https://www.cnblogs.com/oubo/archive/2012/05/21/2511726.html)), consulté le 16 mai 2022
-- https://www.difference.wiki/apache-vs-lighttpd/ rédigé par Harlon Moss, dernière mise à jour le 29 avril 2022, consulté le 16 mai 2022
-- https://w3techs.com/technologies/comparison/ws-apache,ws-nginx,ws-nodejs auteur inconnu, dernière mise a jour le 16 mai 2022, consulté le 16 mai 2022
+- https://www.difference.wiki/apache-vs-lighttpd/ rédigé par Harlon Moss, mis à jour le 29 avril 2022, consulté le 16 mai 2022
+- https://w3techs.com/technologies/comparison/ws-apache,ws-nginx,ws-nodejs auteur inconnu, mis à jour le 16 mai 2022, consulté le 16 mai 2022
