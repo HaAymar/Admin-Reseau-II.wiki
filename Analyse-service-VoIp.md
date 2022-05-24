@@ -78,13 +78,13 @@ Tous les postes ont un numéro unique et les différents services ont une porté
 Dans le cas d'un ajout de poste téléphonique dans un des services, on incrémente le numéro de 1 comme illustré dans le tableau pour le service comptabilité.
 
 # Sources utilisées    rédigé par le , consulté le
-https://fr.wikipedia.org/wiki/Liste_de_logiciels_de_voix_sur_IP auteur inconnu, mis à jour le 9 juin 2020, consulté le 16 mai 2022
-https://fr.wikipedia.org/wiki/Asterisk_(logiciel) auteur inconnu, mis à jour le 5 mai 2021, consulté le 16 mai 2022
-https://en.wikipedia.org/wiki/3CX_Phone_System auteur inconnu, mis à jour le 30 mars 2022, consulté le 16 mai 2022
-https://en.wikipedia.org/wiki/FreeSWITCH auteur inconnu, mis à jour le 20 janvier 2022, consulté le 16 mai 2022
-https://sourceforge.net/software/compare/Asterisk-vs-FreeSWITCH-vs-3CX/ auteur inconnu, dernière mise à jour inconnue, consulté le 16 mai 2022
-https://www.g2.com/compare/3cx-vs-asterisk-vs-freeswitch-voip-platform-64bit auteur inconnu, dernière mise à jour inconnue, consulté le 16 mai 2022
-https://linuxhostsupport.com/blog/how-to-install-asterisk-on-ubuntu-20-04/ auteur inconnu, mis à jour le 30 juin 2021, consulté le 16 mai 2022
-https://www.networklab.fr/presentation-dasterisk/ rédigé par Valentin Weber le 25 février 2014, consulté le 16 mai 2022
-https://www.3cx.fr/blog/meilleures-fonctionnalites-voip/ rédigé par Kristel Aszody le 24 avril 2019, consulté le 16 mai 2022
-https://fra.wiki/wiki/FreeSWITCH auteur inconnu, dernière mise à jour inconnue, consulté le 16 mai 2022
+- https://fr.wikipedia.org/wiki/Liste_de_logiciels_de_voix_sur_IP auteur inconnu, mis à jour le 9 juin 2020, consulté le 16 mai 2022
+- https://fr.wikipedia.org/wiki/Asterisk_(logiciel) auteur inconnu, mis à jour le 5 mai 2021, consulté le 16 mai 2022
+- https://en.wikipedia.org/wiki/3CX_Phone_System auteur inconnu, mis à jour le 30 mars 2022, consulté le 16 mai 2022
+- https://en.wikipedia.org/wiki/FreeSWITCH auteur inconnu, mis à jour le 20 janvier 2022, consulté le 16 mai 2022
+- https://sourceforge.net/software/compare/Asterisk-vs-FreeSWITCH-vs-3CX/ auteur inconnu, dernière mise à jour inconnue, consulté le 16 mai 2022
+- https://www.g2.com/compare/3cx-vs-asterisk-vs-freeswitch-voip-platform-64bit auteur inconnu, dernière mise à jour inconnue, consulté le 16 mai 2022
+- https://linuxhostsupport.com/blog/how-to-install-asterisk-on-ubuntu-20-04/ auteur inconnu, mis à jour le 30 juin 2021, consulté le 16 mai 2022
+- https://www.networklab.fr/presentation-dasterisk/ rédigé par Valentin Weber le 25 février 2014, consulté le 16 mai 2022
+- https://www.3cx.fr/blog/meilleures-fonctionnalites-voip/ rédigé par Kristel Aszody le 24 avril 2019, consulté le 16 mai 2022
+- https://fra.wiki/wiki/FreeSWITCH auteur inconnu, dernière mise à jour inconnue, consulté le 16 mai 2022
