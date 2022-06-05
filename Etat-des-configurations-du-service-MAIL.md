@@ -1,6 +1,6 @@
 # Etat de fonctionnement
 
-Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des tâches de l'analyse]). 
+Toutes les fonctionnalités ont été configurées . 
 
 Voici les fonctionnalités qui fonctionnent : 
 
