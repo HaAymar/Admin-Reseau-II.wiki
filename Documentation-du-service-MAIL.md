@@ -45,14 +45,19 @@ Ils sont répartit dans 4 dossier comportant chaqu'un le nom du service concern�
 
 Mettre à jour Postfix
 * sudo apt-get upgrade postfix postfix-mysql
+
 Mettre à jour Dovecot
 * sudo apt-get upgrade dovecot-core dovecot-imapd dovecot-mysql dovecot-sieve dovecot-managesieved
+
 Mettre à jour Mariadb
 * sudo apt-get upgrade mariadb-server
+
 Mettre à jour Spamassassin 
 * sudo apt-get upgrade spamassassin spamc
 
-Ensuite redémarer les différents services 
+Ensuite redémarrer les différents services mis à jours
+
+Note : Si par exemple on ne veux mettre à jour que dovecot-imapd -> sudo apt-get upgrade dovecot-imapd
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
