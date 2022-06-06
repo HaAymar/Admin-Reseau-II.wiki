@@ -43,10 +43,16 @@ Ils sont répartit dans 4 dossier comportant chaqu'un le nom du service concern�
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
-sudo apt-get upgrade postfix postfix-mysql
-sudo apt-get upgrade dovecot-core dovecot-imapd dovecot-mysql dovecot-sieve dovecot-managesieved
-sudo apt-get upgrade mariadb-server
-sudo apt-get upgrade spamassassin spamc
+Mettre à jour Postfix
+* sudo apt-get upgrade postfix postfix-mysql
+Mettre à jour Dovecot
+* sudo apt-get upgrade dovecot-core dovecot-imapd dovecot-mysql dovecot-sieve dovecot-managesieved
+Mettre à jour Mariadb
+* sudo apt-get upgrade mariadb-server
+Mettre à jour Spamassassin 
+* sudo apt-get upgrade spamassassin spamc
+
+Ensuite redémarer les différents services 
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
