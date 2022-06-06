@@ -1,19 +1,52 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service Mail se trouvent [ici](lien vers le répertoire github correspondant).
+ 
+Ils sont répartit dans 4 dossier comportant chaqu'un le nom du service concerné. Ces 4 dossiers sont contenu dans le dossier "config"
 
-Ils ont organisés de la manière suivante : 
 
 - Les utilisateurs sont définis dans le fichier xxx.cfg
 - Le service principal est configuré dans le fichier yyy.cfg
 - ... 
 - ... 
 
+## Postfix:
+* main.cf
+* master.cf
+* generic
+* vmailbox
+* mysql-virtual-mailbox-domains.cf
+* mysql-virtual-mailbox-maps.cf
+
+## Dovecot:
+* 10-auth.conf 
+* 10-mail.conf
+* 10-ssl.conf
+* 20-lmtp.conf
+* 10-master.conf
+* 10-logging.conf
+* auth-sql.conf.ext
+* default.sieve
+* dovecot.conf
+* dovecot-sql.conf.ext
+
+
+## SQL:
+* create-db.sql
+* create-user.sql
+
+## Spamassassin:
+* local.cf
+* spamassassin
+
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
-<Liste des commandes avec explication de chaque étape>
+sudo apt-get upgrade postfix postfix-mysql
+sudo apt-get upgrade dovecot-core dovecot-imapd dovecot-mysql dovecot-sieve dovecot-managesieved
+sudo apt-get upgrade mariadb-server
+sudo apt-get upgrade spamassassin spamc
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
