@@ -102,10 +102,23 @@ Delete FROM `virtual_users` WHERE email='[nom.prenom]@l1-4.ephec-ti.be';
 rm -r var/mail/vhost/l1-4.ephec-ti.be/[nom.prénom]
 ```
 5. Modifier le fichier create_table.sql afin que l'adresse ne soit pas recréé en cas de recréation de la DB/table
-6. Modifier etc/postfix/vmailbox et retirer la ligne correpondant à l'employé
+6. Modifier etc/postfix/vmailbox et retirer la ligne correspondant à l'employé
 
 Note : les valeurs entre les crochet sont à remplacer par des valeurs adéquate
 
+## Procédure en cas de modification d'une adresse mail
+
+1. Connection à mysql : `mysql -u mailUser -p`
+2. Entrer le password de l'utilisateur mailUser
+3. utiliser les commandes : 
+```
+UPDATE `virtual_users` SET email='[nouveau nom d'utilisateur]@l1-4.ephec-ti.be' WHERE email='[ancien nom d'utilisateur]@l1-4.ephec-ti.be';
+```
+```
+UPDATE `virtual_users` SET maildir='l1-4.ephec-ti.be/[nouveau nom d'utilisateur]' WHERE email='[nouveau nom d'utilisateur]@l1-4.ephec-ti.be';
+```
+4. Modifier le fichier create_table.sql afin que l'adresse ne soit pas recréé avec l'ancien nom d'utilisateur en cas de recréation de la DB/table
+5. Modifier etc/postfix/vmailbox et modifier la ligne correspondant à l'employé
 
 ## Procédures pour obtenir un certificat SSL délivré par une autorité de certification(letsencrypt)
 Note : il faut utiliser une adresse mail appartenant au domaine l1-4.ephec-ti.be
