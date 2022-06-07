@@ -5,12 +5,12 @@ Les fichiers de configuration du service Mail se trouvent [ici](https://github.c
 Ils sont répartit dans 4 dossier comportant chaqu'un le nom du service concerné. Ces 4 dossiers sont contenu dans le dossier "config"
 
 ## Postfix:
-* main.cf
-* master.cf
-* generic
-* vmailbox
-* mysql-virtual-mailbox-domains.cf
-* mysql-virtual-mailbox-maps.cf
+* main.cf : ficher de configuration principal de Postfix
+* master.cf : ficher de configuration des processus utilisé par Postfix
+* generic : fichier de configuration de l'adresse mail que prendra le serveur lorsqu'il enverra lui même des email(no-reply@l1-4.ephec-ti.be)
+* vmailbox : fichier indiquant les chemin pour les mailbox des différentes adresse
+* mysql-virtual-mailbox-domains.cf fichier contenant les informations de connection a la DB et la requête SQL pour le récupérer le domaine virtuel utilisé
+* mysql-virtual-mailbox-maps.cf fichier contenant les information de connection a la db et la requête SLQ pour récupérer la maildir correspondant à une adresse spécifique
 
 ## Dovecot:
 * 10-auth.conf 
@@ -20,9 +20,9 @@ Ils sont répartit dans 4 dossier comportant chaqu'un le nom du service concern�
 * 10-master.conf
 * 10-logging.conf
 * auth-sql.conf.ext
-* default.sieve
 * dovecot.conf
 * dovecot-sql.conf.ext
+* default.sieve
 
 
 ## SQL:
@@ -94,6 +94,7 @@ Delete FROM `virtual_users` WHERE email='[nom.prenom]@l1-4.ephec-ti.be';
 rm -r var/mail/vhost/l1-4.ephec-ti.be/[nom.prénom]
 ```
 5. Modifier le fichier create_table.sql afin que l'adresse ne soit pas recréé en cas de recréation de la DB/table
+6. Modifier etc/postfix/vmailbox et retirer la ligne correpondant à l'employé
 
 Note : les valeurs entre les crochet sont à remplacer par des valeurs adéquate
 
