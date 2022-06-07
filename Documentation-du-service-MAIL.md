@@ -5,33 +5,41 @@ Les fichiers de configuration du service Mail se trouvent [ici](https://github.c
 Ils sont répartit dans 4 dossier comportant chaqu'un le nom du service concerné. Ces 4 dossiers sont contenu dans le dossier "config"
 
 ## Postfix:
-* main.cf : ficher de configuration principal de Postfix
-* master.cf : ficher de configuration des processus utilisé par Postfix
-* generic : fichier de configuration de l'adresse mail que prendra le serveur lorsqu'il enverra lui même des email(no-reply@l1-4.ephec-ti.be)
-* vmailbox : fichier indiquant les chemin pour les mailbox des différentes adresse
-* mysql-virtual-mailbox-domains.cf fichier contenant les informations de connection a la DB et la requête SQL pour le récupérer le domaine virtuel utilisé
-* mysql-virtual-mailbox-maps.cf fichier contenant les information de connection a la db et la requête SLQ pour récupérer la maildir correspondant à une adresse spécifique
+|  nom du fichier | Description du fichier  |
+|---|---|
+| main.cf | ficher de configuration principal de Postfix|
+| master.cf | ficher de configuration des processus utilisé par Postfix|
+| generic | fichier de configuration de l'adresse mail que prendra le serveur lorsqu'il enverra lui même des email(no-reply@l1-4.ephec-ti.be)|
+| vmailbox | fichier indiquant les chemin pour les mailbox des différentes adresse|
+| mysql-virtual-mailbox-domains.cf | fichier contenant les informations de connection a la DB et la requête SQL pour le récupérer le domaine virtuel utilisé|
+| mysql-virtual-mailbox-maps.cf | fichier contenant les information de connection a la db et la requête SLQ pour récupérer la maildir correspondant à une adresse spécifique|
 
 ## Dovecot:
-* 10-auth.conf 
-* 10-mail.conf
-* 10-ssl.conf
-* 20-lmtp.conf
-* 10-master.conf
-* 10-logging.conf
-* auth-sql.conf.ext
-* dovecot.conf
-* dovecot-sql.conf.ext
-* default.sieve
+|  nom du fichier | Description du fichier  |
+|---|---|
+| 10-auth.conf | fichier de configuration de l'authentification|
+| 10-mail.conf | fichier de configuration des mailbox|
+| 10-ssl.conf | fichier de configuration de ssl contenant les chemins de la clé et du certificat|
+| 20-lmtp.conf | fichier d'activation du plugin Sieve dans Dovecot|
+| 10-master.conf | fichier de configuration des protocoles utiliser et lien avec postfix pour l'authentification SMTP |
+| 10-logging.conf | ficher de configuration des logs |
+| auth-sql.conf.ext | fichier permettant a Dovecot de savoir comment utiliser la DB|
+| dovecot.conf | fichier de configuration principale de Dovecot|
+| dovecot-sql.conf.ext | fichier contenant les informations de connexion a la DB ainsi que la requête pour vérifier les password lors de l'authentification |
+| default.sieve | fichier de configuration de Sieve|
 
 
 ## SQL:
-* create-db.sql script permettant de créer la DB et les tables
-* create-table.sql script permettant de remplir les tables de la DB
+|  nom du fichier | Description du fichier  |
+|---|---|
+| create-db.sql | script permettant de créer la DB et les tables|
+| create-table.sql | script permettant de remplir les tables de la DB|
 
 ## Spamassassin:
-* spamassassin : fichier de configuration principal de spamassassin lui permettant d'être actif
-* local.cf : ficher permettant de configurer le niveau de filtre
+|  nom du fichier | Description du fichier  |
+|---|---|
+| spamassassin | fichier de configuration principal de spamassassin lui permettant d'être actif|
+| local.cf | ficher permettant de configurer le niveau de filtre|
 
 
 ***
@@ -97,6 +105,18 @@ rm -r var/mail/vhost/l1-4.ephec-ti.be/[nom.prénom]
 6. Modifier etc/postfix/vmailbox et retirer la ligne correpondant à l'employé
 
 Note : les valeurs entre les crochet sont à remplacer par des valeurs adéquate
+
+
+## Procédures pour obtenir un certificat SSL délivré par une autorité de certification(letsencrypt)
+Note : il faut utiliser une adresse mail appartenant au domaine l1-4.ephec-ti.be
+### Dovecot
+1. Obtention du certificat pour Dovecot
+`sudo certbot certonly --standalone -d mail.l1-4.ephec-ti.be`
+2. Modifier le fichier /etc/dovecot/conf.d/10-ssl.conf
+### Postfix
+1. Obtention du certificat pour Postfix
+`sudo certbot certonly --standalone -d smtp.l1-4.ephec-ti.be`
+2. Modifier le fichier /etc/postfix/main.cf
 
 ***
 
