@@ -1,14 +1,9 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service Mail se trouvent [ici](lien vers le répertoire github correspondant).
+Les fichiers de configuration du service Mail se trouvent [ici](https://github.com/HaAymar/Admin-Reseau-II/tree/main/Mail).
  
 Ils sont répartit dans 4 dossier comportant chaqu'un le nom du service concerné. Ces 4 dossiers sont contenu dans le dossier "config"
 
-
-- Les utilisateurs sont définis dans le fichier xxx.cfg
-- Le service principal est configuré dans le fichier yyy.cfg
-- ... 
-- ... 
 
 ## Postfix:
 * main.cf
@@ -83,10 +78,11 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 
 ## Erreurs fréquentes
 
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
-- ... 
-
+- Les fichier de Dovecot se mettent à l'emplacement /etc/dovecot/**conf.d** et non à l'emplacement etc/dovecot
+- Il faut modifier les fichier main.cf(postfix) et  10-ssl.conf pour utiliser le bon certificat (letsencrypt et pas openssl)
+- Il faut activer spamassassin dans le fichier master.cf (postfix) pour qu'il soit pris en compte.
+- Il faut obtenir un certificat qui n'est pas auto-signé pou pouvoir contacter une adresse extérieure au domaine 
+- Il faut vérifier si l'adresse IP utilisée n'est pas dans une blacklist (par exemple avec MXtoolbox) aussi non les serveur SMTP d'autre domaines rejette automatiquement les email envoyé.
 
 
 
