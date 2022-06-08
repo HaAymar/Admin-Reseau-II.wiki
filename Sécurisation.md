@@ -19,34 +19,34 @@
 ## Choix des contre-mesures mises en place et justification. 
 ### Utilisation de failles de sécurité du système
 
-Afin de limiter les risque d'utilisation des potentielle failles de sécurité d'Ubuntu, nous avons fait les mises à jour disponibles.
+Afin de limiter les risque d'utilisation des potentielles failles de sécurité d'Ubuntu, nous avons fait les mises à jour disponibles.
 
 Commandes utilisées : `apt-get update` et `apt-get upgrade`
 
 ### Connexion en root par une personne malveillante 
 
-Nous avons désactivé la connexion en SSH a l'utilisateur root de nos VPS.
+Nous avons désactivé la connexion en SSH à l'utilisateur root de nos VPS.
 
-Pour ce faire nous avons modifier le fichier `/etc/ssh/sshd_config`. Dans ce fichier nous avons modifier la valeur la variable `PermiRootLogin`.
+Pour ce faire nous avons modifié le fichier `/etc/ssh/sshd_config`. Dans ce fichier, nous avons modifié la valeur de la variable `PermiRootLogin`.
 
 ![image](https://user-images.githubusercontent.com/56791491/172586549-b3d6ad00-543f-41c6-a7ca-81cee506e16f.png)
 
-Cependant le mot de passe est toujours demandé lorsque quelqu'un tente de se connecter en root. Ne disposant pas du mot de passe root nous ne pouvont pas déterminer si la connexion en root est bien refusée.
+Cependant le mot de passe est toujours demandé lorsque quelqu'un tente de se connecter en root. Ne disposant pas du mot de passe root nous ne pouvons pas déterminer si la connexion en root est bien refusée.
 
 ![image](https://user-images.githubusercontent.com/56791491/172704371-57fd79b6-30a8-4c7b-8e69-2cf774083563.png)
 
 
 ### Utilisation de la méthode "Brute Force" avec le protocole SSH afin de trouver un mot de passe permettant une connexion au VPS
-1. Nous avons mis en place Fail2Ban afin de limiter le nombre de tentative qu'un attaquant peut faire. 
-Le fonctionnement de Fail2Ban consiste a placer les adresse IP de machine ayant entré trop de fois un mauvais password dans des blacklist appelé des "jail". Une adresse IP mise dans la jail pourra retenter de faire une authentification ssh lorsque un délai, définis dans la configuration de Fail2Ban, sera arrivé à son terme.
+1. Nous avons mis en place Fail2Ban afin de limiter le nombre de tentatives qu'un attaquant peut faire. 
+Le fonctionnement de Fail2Ban consiste à placer les adresses IP de machine ayant entré trop de fois un mauvais password dans des blacklists appelées des "jails". Une adresse IP mise dans la jail pourra retenter de faire une authentification ssh lorsque un délai, défini dans la configuration de Fail2Ban, sera arrivé à son terme.
 
->Nous avons décidé de modifier la valeur bantime qui était fixée par défaut a 10 minutes et de la fixer a un jours ce qui limitera les tentative de Brut Force
+>Nous avons décidé de modifier la valeur bantime qui était fixée par défaut à 10 minutes et de la fixer à un jour, ce qui limitera les tentatives de Brut Force
 
 ![image](https://user-images.githubusercontent.com/56791491/172610253-aa48dcda-7fa9-408d-a9ee-15d4577c12a9.png)
 
 
 
->Nous avons ensuite activer Fail2Ban pour le service sshd et redémarrer le service Fail2ban afin de prendre en compte les modification.
+>Nous avons ensuite activé Fail2Ban pour le service sshd et redémarré le service Fail2ban afin de prendre en compte les modifications.
 
 ![image](https://user-images.githubusercontent.com/56791491/172610155-6a3d8657-a41a-4cd3-873b-afdbd53830d6.png)
 
@@ -57,9 +57,9 @@ Le fonctionnement de Fail2Ban consiste a placer les adresse IP de machine ayant 
 
 
 
-2. Nous avons modifier le numéro de port utilisé par défaut pour les connexion SSH 
-La majorité des tentative de connexion venant de bot utilise le port 22 qui est le port par défaut. Nous avons donc modifié le port utilisé par SSH en   
-modifiant la variable `Port` du fichier `/etc/ssh/sshd_config`. Ensuite nous avons redémarré le service afin que les modifications soit prise en compte
+2. Nous avons modifié le numéro de port utilisé par défaut pour les connexions SSH 
+La majorité des tentatives de connexion venant de bot utilisent le port 22 qui est le port par défaut. Nous avons donc modifié le port utilisé par SSH en   
+modifiant la variable `Port` du fichier `/etc/ssh/sshd_config`. Ensuite nous avons redémarré le service afin que les modifications soit prises en compte
 
 ![image](https://user-images.githubusercontent.com/56791491/172589335-f939562a-f5be-45fb-b3c7-1d32fd1abadc.png)
 
@@ -68,11 +68,11 @@ modifiant la variable `Port` du fichier `/etc/ssh/sshd_config`. Ensuite nous avo
 
 ### Stockage des mots de passe sur GitHub
 
-Nous avons supprimé tous les mots de passes présent dans les fichier commité sur GitHub. Ils ont tous été remplacé par la valeur [password]. Il faudra à présent directement demander à l'administrateur du service pour connaitre un mot de passe
+Nous avons supprimé tous les mots de passe présents dans les fichiers commités sur GitHub. Ils ont tous été remplacés par la valeur [password]. Il faudra à présent directement demander à l'administrateur du service pour connaitre un mot de passe.
 
 ### Fermeture de port non nécessaire au fonctionnement des services
 
-Nous avons vérifier grâce à nmap que seul les port nécessaire a nos services était ouvert 
+Nous avons vérifié grâce à nmap que seuls les ports nécessaires à nos services étaient ouverts. 
 
 ![image](https://user-images.githubusercontent.com/56791491/172651533-3b952328-ff47-4564-9ed7-0000493813f6.png)
 
@@ -83,6 +83,6 @@ Nous avons vérifier grâce à nmap que seul les port nécessaire a nos services
 ### Configuration d'un firewall
 
 ## Identification des risques résiduels (non-couverts par des contre-mesures)
-- Les attaque de Brute Force ne peuvent pas être évitée mais nous en avons grandement réduit le nombre.
-- L'utilisateur root est toujours accessible par une personne étant connecté en ssh au serveur par un autre utilisateur
-- De nouvelles failles de sécurités peuvent être découverte a tous moment, il faudra donc faire attention à faire régulièrement les mise à jours
+- Les attaques de Brute Force ne peuvent pas être évitées mais nous en avons grandement réduit le nombre.
+- L'utilisateur root est toujours accessible par une personne étant connectée en ssh au serveur par un autre utilisateur
+- De nouvelles failles de sécurités peuvent être découvertes à tout moment, il faudra donc faire attention à faire régulièrement les mises à jour
