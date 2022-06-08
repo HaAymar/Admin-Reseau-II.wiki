@@ -20,6 +20,7 @@
 ### Utilisation de failles de sécurité du système
 
 Afin de limiter les risque d'utilisation des potentielle failles de sécurité d'Ubuntu, nous avons fait les mises à jour disponibles.
+
 Commandes utilisées : `apt-get update` et `apt-get upgrade`
 
 ### Connection en root par une personne malveillante 
@@ -35,15 +36,21 @@ Pour ce faire nous avons modifier le fichier `/etc/ssh/sshd_config`. Dans ce fic
 1. Nous avons mis en place Fail2Ban afin de limiter le nombre de tentative qu'un attaquant peut faire. 
 Le fonctionnement de Fail2Ban consiste a placer les adresse IP de machine ayant entré trop de fois un mauvais password dans des blacklist appelé des "jail". Une adresse IP mise dans la jail pourra retenter de faire une authentification ssh lorsque un délai, définis dans la configuration de Fail2Ban, sera arrivé à son terme.
 
+>Nous avons décidé de modifier la valeur bantime qui était fixée par défaut a 10 minutes et de la fixer a un jours ce qui limitera les tentative de Brut Force
+
 ![image](https://user-images.githubusercontent.com/56791491/172610253-aa48dcda-7fa9-408d-a9ee-15d4577c12a9.png)
 
-Nous avons décidé de modifier la valeur bantime qui était fixée par défaut a 10 minutes et de la fixer a un jours ce qui limitera les tentative de Brut Force
+
+
+>Nous avons ensuite activer Fail2Ban pour le service sshd et redémarrer le service Fail2ban afin de prendre en compte les modification.
 
 ![image](https://user-images.githubusercontent.com/56791491/172610155-6a3d8657-a41a-4cd3-873b-afdbd53830d6.png)
 
-Nous avons ensuite activer Fail2Ban pour le service sshd et redémarrer le service Fail2ban afin de prendre en compte les modification.
 
 ![image](https://user-images.githubusercontent.com/56791491/172611565-cc52fc00-92ec-4676-b8d0-f2c45e427a13.png)
+
+![image](https://user-images.githubusercontent.com/56791491/172653710-322faa08-b78b-4749-8342-befc1405364d.png)
+
 
 
 2. Nous avons modifier le numéro de port utilisé par défaut pour les connexion SSH 
@@ -55,15 +62,24 @@ modifiant la variable `Port` du fichier `/etc/ssh/sshd_config`. Ensuite nous avo
 
 ### Stockage des mots de passe sur GitHub
 
-Nous avons supprimé tous les mots de passes présent dans les fichier commité sur GitHub. Ils ont tous été remplacé par la valeur [password]
+Nous avons supprimé tous les mots de passes présent dans les fichier commité sur GitHub. Ils ont tous été remplacé par la valeur [password]. Il faudra à présent directement demander à l'administrateur du service pour connaitre un mot de passe
 
-### Ouverture de port non nécessaire au fonctionnement des services
+### Fermeture de port non nécessaire au fonctionnement des services
+
+Nous avons vérifier grâce à nmap que seul les port nécessaire a nos services était ouvert 
+
+![image](https://user-images.githubusercontent.com/56791491/172651533-3b952328-ff47-4564-9ed7-0000493813f6.png)
+
+- Sur 176.96.231.164 il y a le DNS externe (53) et le serveur mail (25, 143, 587, 993)
+- Sur 176.96.231.163 il y a le service web(80) dont l'implémentation n'est pas finie
+- Sur 176.96.231.162 il n'y a aucun service
 
 ### Configuration d'un firewall
 
 ## Identification des risques résiduels (non-couverts par des contre-mesures)
 - Les attaque de Brute Force ne peuvent pas être évitée mais nous en avons grandement réduit le nombre.
-- L'utilisateur root est toujours accessible par une personne étant connecté en ssh au serveur
+- L'utilisateur root est toujours accessible par une personne étant connecté en ssh au serveur par un autre utilisateur
+- De nouvelles failles de sécurités peuvent être découverte a tous moment, il faudra donc faire attention à faire régulièrement les mise à jours
 
 # Contre-mesures mises en place
 
