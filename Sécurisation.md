@@ -23,13 +23,17 @@ Afin de limiter les risque d'utilisation des potentielle failles de sécurité d
 
 Commandes utilisées : `apt-get update` et `apt-get upgrade`
 
-### Connection en root par une personne malveillante 
+### Connexion en root par une personne malveillante 
 
 Nous avons désactivé la connexion en SSH a l'utilisateur root de nos VPS.
 
 Pour ce faire nous avons modifier le fichier `/etc/ssh/sshd_config`. Dans ce fichier nous avons modifier la valeur la variable `PermiRootLogin`.
 
 ![image](https://user-images.githubusercontent.com/56791491/172586549-b3d6ad00-543f-41c6-a7ca-81cee506e16f.png)
+
+Cependant le mot de passe est toujours demandé lorsque quelqu'un tente de se connecter en root. Ne disposant pas du mot de passe root nous ne pouvont pas déterminer si la connexion en root est bien refusée.
+
+![image](https://user-images.githubusercontent.com/56791491/172704371-57fd79b6-30a8-4c7b-8e69-2cf774083563.png)
 
 
 ### Utilisation de la méthode "Brute Force" avec le protocole SSH afin de trouver un mot de passe permettant une connexion au VPS
@@ -58,6 +62,8 @@ La majorité des tentative de connexion venant de bot utilise le port 22 qui est
 modifiant la variable `Port` du fichier `/etc/ssh/sshd_config`. Ensuite nous avons redémarré le service afin que les modifications soit prise en compte
 
 ![image](https://user-images.githubusercontent.com/56791491/172589335-f939562a-f5be-45fb-b3c7-1d32fd1abadc.png)
+
+![image](https://user-images.githubusercontent.com/56791491/172703731-4c525e23-3b1c-4435-910e-2a83c067a4b3.png)
 
 
 ### Stockage des mots de passe sur GitHub
