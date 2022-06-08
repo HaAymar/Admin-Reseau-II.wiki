@@ -2,17 +2,17 @@
 
 Les fichiers de configuration du service Mail se trouvent [ici](https://github.com/HaAymar/Admin-Reseau-II/tree/main/Mail).
  
-Ils sont répartit dans 4 dossier comportant chaqu'un le nom du service concerné. Ces 4 dossiers sont contenu dans le dossier "config"
+Ils sont répartis dans 4 dossiers comportant chacun le nom du service concerné. Ces 4 dossiers sont contenus dans le dossier "config"
 
 ## Postfix:
 |  nom du fichier | Description du fichier  |
 |---|---|
 | main.cf | ficher de configuration principal de Postfix|
-| master.cf | ficher de configuration des processus utilisé par Postfix|
-| generic | fichier de configuration de l'adresse mail que prendra le serveur lorsqu'il enverra lui même des email(no-reply@l1-4.ephec-ti.be)|
-| vmailbox | fichier indiquant les chemin pour les mailbox des différentes adresse|
-| mysql-virtual-mailbox-domains.cf | fichier contenant les informations de connection a la DB et la requête SQL pour le récupérer le domaine virtuel utilisé|
-| mysql-virtual-mailbox-maps.cf | fichier contenant les information de connection a la db et la requête SLQ pour récupérer la maildir correspondant à une adresse spécifique|
+| master.cf | ficher de configuration des processus utilisés par Postfix|
+| generic | fichier de configuration de l'adresse mail que prendra le serveur lorsqu'il enverra lui-même des emails(no-reply@l1-4.ephec-ti.be)|
+| vmailbox | fichier indiquant les chemins pour les mailbox des différentes adresses|
+| mysql-virtual-mailbox-domains.cf | fichier contenant les informations de connexion à la DB et la requête SQL pour récupérer le domaine virtuel utilisé|
+| mysql-virtual-mailbox-maps.cf | fichier contenant les informations de connexion à la db et la requête SLQ pour récupérer la maildir correspondant à une adresse spécifique|
 
 ## Dovecot:
 |  nom du fichier | Description du fichier  |
@@ -21,11 +21,11 @@ Ils sont répartit dans 4 dossier comportant chaqu'un le nom du service concern�
 | 10-mail.conf | fichier de configuration des mailbox|
 | 10-ssl.conf | fichier de configuration de ssl contenant les chemins de la clé et du certificat|
 | 20-lmtp.conf | fichier d'activation du plugin Sieve dans Dovecot|
-| 10-master.conf | fichier de configuration des protocoles utiliser et lien avec postfix pour l'authentification SMTP |
+| 10-master.conf | fichier de configuration des protocoles utilisés et lien avec postfix pour l'authentification SMTP |
 | 10-logging.conf | ficher de configuration des logs |
-| auth-sql.conf.ext | fichier permettant a Dovecot de savoir comment utiliser la DB|
+| auth-sql.conf.ext | fichier permettant à Dovecot de savoir comment utiliser la DB|
 | dovecot.conf | fichier de configuration principale de Dovecot|
-| dovecot-sql.conf.ext | fichier contenant les informations de connexion a la DB ainsi que la requête pour vérifier les password lors de l'authentification |
+| dovecot-sql.conf.ext | fichier contenant les informations de connexion à la DB ainsi que la requête pour vérifier les passwords lors de l'authentification |
 | default.sieve | fichier de configuration de Sieve|
 
 
@@ -46,7 +46,7 @@ Ils sont répartit dans 4 dossier comportant chaqu'un le nom du service concern�
 
 # Maintenance
 
-## Procédure pour mettre à jour le(s) logiciel(s) serveur
+## Procédure pour mettre à jour le(s) logiciel(s) serveur(s)
 
 1. Stopper le service en question
 `service XXX stop`
@@ -64,10 +64,10 @@ Ils sont répartit dans 4 dossier comportant chaqu'un le nom du service concern�
 > Mettre à jour Spamassassin :
 >`sudo apt-get upgrade spamassassin spamc`
 
-3. redémarrer les différents services mis à jours
+3. redémarrer les différents services mis à jour
 `service XXX start`
 
-Note : Si par exemple on ne veux mettre à jour que dovecot-imapd -> `sudo apt-get upgrade dovecot-imapd`
+Note : Si par exemple on ne veut mettre à jour que dovecot-imapd -> `sudo apt-get upgrade dovecot-imapd`
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
@@ -87,7 +87,7 @@ INSERT INTO `mail`.`virtual_users`
 VALUES
 ('[id]', '[domaine]', ENCRYPT('[password]', CONCAT('$6$', SUBSTRING(SHA(RAND()), -16))), '[nom.prénom]@l1-4.ephec-ti.be', 'l1-4.ephec-ti.be/[nom.prénom]/');
 ```
-Note : les valeurs entre les crochet sont à remplacer par des valeurs adéquate
+Note : les valeurs entre les crochets sont à remplacer par des valeurs adéquates
 
 ## Procédure en cas de départ d'un employé
 
@@ -101,10 +101,10 @@ Delete FROM `virtual_users` WHERE email='[nom.prenom]@l1-4.ephec-ti.be';
 ```
 rm -r var/mail/vhost/l1-4.ephec-ti.be/[nom.prénom]
 ```
-5. Modifier le fichier create_table.sql afin que l'adresse ne soit pas recréé en cas de recréation de la DB/table
+5. Modifier le fichier create_table.sql afin que l'adresse ne soit pas recréée en cas de recréation de la DB/table
 6. Modifier etc/postfix/vmailbox et retirer la ligne correspondant à l'employé
 
-Note : les valeurs entre les crochet sont à remplacer par des valeurs adéquate
+Note : les valeurs entre les crochets sont à remplacer par des valeurs adéquates
 
 ## Procédure en cas de modification d'une adresse mail
 
@@ -117,7 +117,7 @@ UPDATE `virtual_users` SET email='[nouveau nom d'utilisateur]@l1-4.ephec-ti.be' 
 ```
 UPDATE `virtual_users` SET maildir='l1-4.ephec-ti.be/[nouveau nom d'utilisateur]' WHERE email='[nouveau nom d'utilisateur]@l1-4.ephec-ti.be';
 ```
-4. Modifier le fichier create_table.sql afin que l'adresse ne soit pas recréé avec l'ancien nom d'utilisateur en cas de recréation de la DB/table
+4. Modifier le fichier create_table.sql afin que l'adresse ne soit pas recréée avec l'ancien nom d'utilisateur en cas de recréation de la DB/table
 5. Modifier etc/postfix/vmailbox et modifier la ligne correspondant à l'employé
 
 ## Procédures pour obtenir un certificat SSL délivré par une autorité de certification(letsencrypt)
@@ -135,28 +135,28 @@ Note : il faut utiliser une adresse mail appartenant au domaine l1-4.ephec-ti.be
 
 # Troubleshooting
 
-## Procédures et collecte d'information
+## Procédures et collecte d'informations
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-- Chemin pour accèder au logs :
+- Chemin pour accéder aux logs :
 > Postfix : var/log/postfix.log
 
 > Dovecot : var/log/dovecot.log var/log/dovecot-debug.log var/log/dovecot-info.log
 
 > Spamassassin : var/log/spamassassin/spamd.log
 
-- Procédure de test 1 : Vérifier le statuts des service 
+- Procédure de test 1 : Vérifier le statut des services 
 `service [nom_du_service] status`
 
-- Procédure de test 2 : Vérifier les record DNS correspondant au service mail 
+- Procédure de test 2 : Vérifier les records DNS correspondant au service mail 
 > `dig MX l1-4.ephec-ti.be` Retour attendu : `l1-4.ephec-ti.be.       0       IN      MX      10 mail.l1-4.ephec-ti.be.`
 
 > `dig mail.l1-4.ephec-ti.be` Retour attendu : `mail.l1-4.ephec-ti.be.  0       IN      A       176.96.231.164`
 
 > `dig smtp.l1-4.ephec-ti.be` Retour attendu : `smtp.l1-4.ephec-ti.be.  0       IN      A       176.96.231.164`
 
-- Procédure de test 3 : Vérifier que les port 25 143 583 et 993 sont bien ouvert et écoute
+- Procédure de test 3 : Vérifier que les ports 25 143 583 et 993 sont bien ouverts et écoutent
 `netstat -nltp`
 
 - Procédure de test 4 : Utiliser mxtoolbox pour tester notre serveur
@@ -177,12 +177,12 @@ EHLO mail.l1-4.ephec-ti.be
 ## Erreurs fréquentes
 
 - Vérifier la bonne syntaxe à utiliser dans les fichiers (ainsi que l'orthographe)
-- Toujours redémarrer le service après avoir fait une modification dans la congifuration d'un service(pour le Dockerfile)
-- Les fichier de Dovecot se mettent à l'emplacement /etc/dovecot/**conf.d**/ et non à l'emplacement etc/dovecot/
-- Il faut modifier les fichier main.cf(postfix) et  10-ssl.conf pour utiliser le bon certificat (letsencrypt et pas openssl)
+- Toujours redémarrer le service après avoir fait une modification dans la configuration d'un service (pour le Dockerfile)
+- Les fichiers de Dovecot se mettent à l'emplacement /etc/dovecot/**conf.d**/ et non à l'emplacement etc/dovecot/
+- Il faut modifier les fichiers main.cf(postfix) et  10-ssl.conf pour utiliser le bon certificat (letsencrypt et pas openssl)
 - Il faut activer spamassassin dans le fichier master.cf (postfix) pour qu'il soit pris en compte.
-- Il faut obtenir un certificat qui n'est pas auto-signé pou pouvoir contacter une adresse extérieure au domaine 
-- Il faut vérifier si l'adresse IP utilisée n'est pas dans une blacklist (par exemple avec MXtoolbox) aussi non les serveur SMTP d'autre domaines rejette automatiquement les email envoyé.
+- Il faut obtenir un certificat qui n'est pas auto-signé pour pouvoir contacter une adresse extérieure au domaine 
+- Il faut vérifier si l'adresse IP utilisée n'est pas dans une blacklist (par exemple avec MXtoolbox), sinon les serveurs SMTP d'autres domaines rejettent automatiquement les emails envoyés.
 
 ## Screenshot des différents logs
 ### Postfix 
