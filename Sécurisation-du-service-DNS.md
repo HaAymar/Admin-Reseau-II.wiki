@@ -1,13 +1,13 @@
 # Identification des risques
 ## Spoofing
 C'est une attaque qui vise à utiliser les failles dans la configuration DNS ou les faiblesse du protocole DNS afin de répondre a un requête DNS avec une autre adresse IP que celle contenue dans le fichier de zone.
-> Conséquence : Les utilisateurs sont redirigé vers un autre site web et ce site web peux récolter des informations tel que les logins et mot de passe de l'utilisateur.
+> Conséquence : Les utilisateurs sont redirigé vers un autre site web et ce site web peux récolter des informations tel que les logins et mot de passe de l'utilisateur mais aussi infecter leur machine en propageant un malware.
 ## Cache poisonning 
 C'est une attaque dont le principe est d'introduire des données corrompues dans la cache des serveurs DNS dans le but de rediriger les visiteurs d'un site web vers un autre site web.
-> Conséquence : Les utilisateurs sont redirigé vers un autre site web et ce site web peux récolter des informations tel que les logins et mot de passe de l'utilisateur.
+> Conséquence : Les utilisateurs sont redirigé vers un autre site web et ce site web peux récolter des informations tel que les logins et mot de passe de l'utilisateur mais aussi infecter leur machine en propageant un malware.
 ## DDos  
 C'est une attaque qui vise à surcharger le serveur DNS avec un nombre de requête trop volumineux pour le serveur.
-> Conséquence : Empêche les utilisateur d'utiliser le service DNS et donc d'accéder au site web ou d'établir un contact avec un serveur 
+> Conséquence : Empêche les utilisateur d'utiliser le service DNS. Il leur sera donc impossible d'accéder au site web ou d'établir un contact avec un serveur, ce qui se traduit part une imposibilité d'utiliser le service voulut ( Mail, VoIP, etc..)
 
 # Contre-mesures contrant les risques identifiés
 - Mettre en place le DNSSEC
