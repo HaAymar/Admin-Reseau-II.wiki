@@ -6,7 +6,6 @@
 3. Utilisation de la méthode "Brute Force" avec le protocole SSH afin de trouver un mot de passe permettant une connexion au VPS
 4. Stockage des mots de passe sur GitHub
 5. Ouverture de port non nécessaire au fonctionnement des services
-6. 
 
 ## Contre-mesures contrant les risques identifiés
 1. Effectuer les mises à jours d'Ubuntu dès qu'elle sont disponible
@@ -15,6 +14,7 @@
 4. Mise en place de Fail2Ban
 5. Suppression des mots de passes de GitHub
 6. Fermer les ports non utilisé ou ne nécessitant pas d'être accessible de l'extérieur du VPS
+7. Configuration d'un firewall
 
 ## Choix des contre-mesures mises en place et justification. 
 ### Utilisation de failles de sécurité du système
@@ -33,11 +33,22 @@ Pour ce faire nous avons modifier le fichier `/etc/ssh/sshd_config`. Dans ce fic
 
 ### Utilisation de la méthode "Brute Force" avec le protocole SSH afin de trouver un mot de passe permettant une connexion au VPS
 1. Nous avons mis en place Fail2Ban afin de limiter le nombre de tentative qu'un attaquant peut faire. 
-Le fonctionnement de Fail2Ban consiste a placer les adresse IP de machine ayant entré trop de fois un mauvais password dans des blacklist appelé des jail. Une adresse IP mise dans la jail pourra retenter de faire une authentification ssh lorsque un délai, définis dans la configuration de Fail2Ban, sera arrivé à son terme.
+Le fonctionnement de Fail2Ban consiste a placer les adresse IP de machine ayant entré trop de fois un mauvais password dans des blacklist appelé des "jail". Une adresse IP mise dans la jail pourra retenter de faire une authentification ssh lorsque un délai, définis dans la configuration de Fail2Ban, sera arrivé à son terme.
+
+![image](https://user-images.githubusercontent.com/56791491/172610253-aa48dcda-7fa9-408d-a9ee-15d4577c12a9.png)
+
+Nous avons décidé de modifier la valeur bantime qui était fixée par défaut a 10 minutes et de la fixer a un jours ce qui limitera les tentative de Brut Force
+
+![image](https://user-images.githubusercontent.com/56791491/172610155-6a3d8657-a41a-4cd3-873b-afdbd53830d6.png)
+
+Nous avons ensuite activer Fail2Ban pour le service sshd et redémarrer le service Fail2ban afin de prendre en compte les modification.
+
+![image](https://user-images.githubusercontent.com/56791491/172611565-cc52fc00-92ec-4676-b8d0-f2c45e427a13.png)
+
 
 2. Nous avons modifier le numéro de port utilisé par défaut pour les connexion SSH 
 La majorité des tentative de connexion venant de bot utilise le port 22 qui est le port par défaut. Nous avons donc modifié le port utilisé par SSH en   
-modifiant la variable `Port` du fichier `/etc/ssh/sshd_config`.
+modifiant la variable `Port` du fichier `/etc/ssh/sshd_config`. Ensuite nous avons redémarré le service afin que les modifications soit prise en compte
 
 ![image](https://user-images.githubusercontent.com/56791491/172589335-f939562a-f5be-45fb-b3c7-1d32fd1abadc.png)
 
@@ -48,9 +59,11 @@ Nous avons supprimé tous les mots de passes présent dans les fichier commité 
 
 ### Ouverture de port non nécessaire au fonctionnement des services
 
-## Identification des risques résiduels (non-couverts par des contre-mesures)
+### Configuration d'un firewall
 
--
+## Identification des risques résiduels (non-couverts par des contre-mesures)
+- Les attaque de Brute Force ne peuvent pas être évitée mais nous en avons grandement réduit le nombre.
+- L'utilisateur root est toujours accessible par une personne étant connecté en ssh au serveur
 
 # Contre-mesures mises en place
 
