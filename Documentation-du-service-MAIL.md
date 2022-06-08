@@ -184,6 +184,30 @@ EHLO mail.l1-4.ephec-ti.be
 - Il faut obtenir un certificat qui n'est pas auto-signé pou pouvoir contacter une adresse extérieure au domaine 
 - Il faut vérifier si l'adresse IP utilisée n'est pas dans une blacklist (par exemple avec MXtoolbox) aussi non les serveur SMTP d'autre domaines rejette automatiquement les email envoyé.
 
+## Screenshot des différents logs
+### Postfix 
+- var/log/postfix.log
+
+![image](https://user-images.githubusercontent.com/56791491/172680847-2ab5f42e-701a-4ac0-8ec7-d3fca54f628a.png)
+
+### Dovecot
+- var/log/dovecot.log
+
+![image](https://user-images.githubusercontent.com/56791491/172681026-8bde34fc-9d15-44c8-ab20-8079a3fba6cd.png)
+
+- var/log/dovecot-info.log
+
+![image](https://user-images.githubusercontent.com/56791491/172681331-2b92ef09-b6d5-433c-9a9c-6d6eb60247c7.png)
+
+### Spamassassin
+- var/log/spamassassin/spamd.log
+
+![image](https://user-images.githubusercontent.com/56791491/172681544-632c2890-214c-47af-a08c-70d3334e92fb.png)
+
+
+
+
+
 
 
 
