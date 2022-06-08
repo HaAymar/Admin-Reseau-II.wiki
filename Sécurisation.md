@@ -68,7 +68,7 @@ modifiant la variable `Port` du fichier `/etc/ssh/sshd_config`. Ensuite nous avo
 
 ### Stockage des mots de passe sur GitHub
 
-Nous avons supprimé tous les mots de passe présents dans les fichiers commités sur GitHub. Ils ont tous été remplacés par la valeur [password]. Il faudra à présent directement demander à l'administrateur du service pour connaitre un mot de passe.
+Nous avons supprimé tous les mots de passe présents dans les fichiers commités sur GitHub. Ils ont tous été remplacés par la valeur [password]. Il faudra à présent directement demander à l'administrateur du service pour connaitre un mot de passe ou alors consulter les fichier sur le serveur.
 
 ### Fermeture de port non nécessaire au fonctionnement des services
 
@@ -81,6 +81,8 @@ Nous avons vérifié grâce à nmap que seuls les ports nécessaires à nos serv
 - Sur 176.96.231.162 il n'y a aucun service
 
 ### Configuration d'un firewall
+
+A faire
 
 ## Identification des risques résiduels (non-couverts par des contre-mesures)
 - Les attaques de Brute Force ne peuvent pas être évitées mais nous en avons grandement réduit le nombre.
