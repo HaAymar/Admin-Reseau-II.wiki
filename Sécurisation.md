@@ -80,6 +80,8 @@ Nous avons vérifié grâce à nmap que seuls les ports nécessaires à nos serv
 - Sur 176.96.231.163 il y a le service web(80) dont l'implémentation n'est pas finie
 - Sur 176.96.231.162 il n'y a aucun service
 
+### Connexion en ssh par clé
+
 ### Configuration d'un firewall
 
 A faire
