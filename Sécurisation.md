@@ -86,8 +86,3 @@ Nous avons vérifier grâce à nmap que seul les port nécessaire a nos services
 - Les attaque de Brute Force ne peuvent pas être évitée mais nous en avons grandement réduit le nombre.
 - L'utilisateur root est toujours accessible par une personne étant connecté en ssh au serveur par un autre utilisateur
 - De nouvelles failles de sécurités peuvent être découverte a tous moment, il faudra donc faire attention à faire régulièrement les mise à jours
-
-# Contre-mesures mises en place
-
-Liste des contre-mesures réellement mises en place sur les VPS et leur configuration (Fail2Ban, Firewall etc.) + état des lieux de leur fonctionnement.  
-
