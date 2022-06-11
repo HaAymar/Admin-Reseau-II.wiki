@@ -84,7 +84,26 @@ Nous avons vérifié grâce à nmap que seuls les ports nécessaires à nos serv
 
 ### Configuration d'un firewall
 
-A faire
+Nous avons choisit de mettre en place le firewall "UFW" afin de limiter les connexion autorisées au ports nécessaires au services implémenté. Par défaut UFW bloque toutes les connexion entrantes n'ayant pas été précisées dans des règles, nous ne devrons donc que lui préciser quelles sont les connexion que nous voulons autoriser.
+
+Nous avons dans un premier temps configurer UFW afin d'autoriser les connexion SSH via le nouveau port configuré (12322)
+
+`sudo ufw allow 12322 comment 'SSH'`
+
+Ensuite nous avons activé UFW sur chaque VPS
+`sudo ufw enable`
+
+Enfin, nous avons ajouté des règles en fonction des services actuellement implémenté sur les différents VPS via la même commande que celle utilisé pour le trafic SSH 
+ - VPS de Vincent : DSN externe et Mail 
+
+![image](https://user-images.githubusercontent.com/56791491/173191125-fc789766-640f-4aa9-bb88-dc4b821b38b2.png)
+ - VPS de Aymar : Web (non terminé)
+
+![image](https://user-images.githubusercontent.com/56791491/173191464-73f02d4d-ed0e-4705-bc6e-c05609019433.png)
+ - VPS de Serge : Aucun 
+
+![image](https://user-images.githubusercontent.com/56791491/173191247-347baa5a-9628-47e0-adb7-95c4454db554.png)
+
 
 ## Identification des risques résiduels (non-couverts par des contre-mesures)
 - Les attaques de Brute Force ne peuvent pas être évitées mais nous en avons grandement réduit le nombre.
