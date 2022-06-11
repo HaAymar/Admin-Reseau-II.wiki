@@ -80,7 +80,6 @@ Nous avons vérifié grâce à nmap que seuls les ports nécessaires à nos serv
 - Sur 176.96.231.163 il y a le service web(80) dont l'implémentation n'est pas finie
 - Sur 176.96.231.162 il n'y a aucun service
 
-### Connexion en ssh par clé
 
 ### Configuration d'un firewall
 
@@ -103,6 +102,12 @@ Enfin, nous avons ajouté des règles en fonction des services actuellement impl
  - VPS de Serge : Aucun 
 
 ![image](https://user-images.githubusercontent.com/56791491/173191247-347baa5a-9628-47e0-adb7-95c4454db554.png)
+
+### Connexion par clé 
+
+Nous avons mis en place la connexion par clé pour l'utilisateur vincent sur les 3 VPS en utilisant PuTTy et PuTTy key generator  
+
+![image](https://user-images.githubusercontent.com/56791491/173196962-8d43feb9-4b3d-4356-8c70-b3a83b4b25a6.png)
 
 
 ## Identification des risques résiduels (non-couverts par des contre-mesures)
