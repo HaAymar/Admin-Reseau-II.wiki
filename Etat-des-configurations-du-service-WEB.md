@@ -14,5 +14,5 @@ Ne fonctionnent pas :
 - Fonctionnalité Site Dynamique: On n'arrive pas à accéder le site B2B 
 
 Sources:
-* [Procédure pour la configuration Web](https://doc.ubuntu-fr.org/apache2) les derniers modifications ont été faite le 18/02/2022, Consulté le 12 /O5/2022
-* [Connecter le site dynamique B2B avec DB PHP](https://www.cloudways.com/blog/connect-mysql-with-php/#databaseconnection)Renouveler le 7/12/2021 consulté le 12/05/2022
+* [Procédure pour la configuration Web](https://doc.ubuntu-fr.org/apache2) les derniers modifications ont été faite le 18/02/2022, consulté le 12/O5/2022
+* [Connecter le site dynamique B2B avec DB PHP](https://www.cloudways.com/blog/connect-mysql-with-php/#databaseconnection) Renouveler le 7/12/2021 consulté le 12/05/2022
