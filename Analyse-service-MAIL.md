@@ -1,20 +1,17 @@
 # Besoins techniques
+ 
+ Le client a besoin d’une implémentation d'un service de courriel (mail) pour sa société Woodytoys. Il voudrait avoir une adresse e-mail pour chacun de ses employés dans le format (prenom.nom@woodytoys.be).
 
-# Traduction du CdC
-- Le serveur SMTP et le serveur Pop/Imap
-- Chaque employé doit avoir une adresse mail de format: "nom.prenom@wootoys.be"
-- L'adresse vers la secrétariat "contact@woodytoys.be
-- L'adresse vers les commerciaux "b2b@woodytoys.be" 
-- Accès aux serveurs depuis le domicile des employés
-# Les besoins technique
+ Il a également besoin d'adresses e-mail génériques comme contact@woodytoys.be qui est redirigé vers le secrétaire et b2b@woodytoys.be redirigé vers les vendeurs. Les employés doivent aussi consulter et envoyer un mail à l’aide d’un client mail classique.
+## Elements techniques
 - Serveur SMTP
 - Serveur Pop/IMAP
-- Adresse de chacun des employés
-Par ex : Le client a besoin de sauvegarder 2000  photos chaque mois => il faut une solution de stockage avec backup, capable de sauvegarder 2000 photos * 5 Mo par mois.  Le client souhaite que sa solution soit valable au moins 4 ans => Il faut prévoir un stockage de minimum 500 Go, soit sur le cloud, soit en local.  
-
+- MX du Serveur mail dans le SOA externe 
+- Configuration du SOA externe 
+- Mise en place de l'adresse mail de chacun des employés ainsi que les adresses mails génériques
 # Identification et comparaison des solutions possibles
-
-Par ex : 
+### Serveur SMTP
+- 
 
 ## Descriptif des solutions possibles
 - A. ...
@@ -23,7 +20,7 @@ Par ex :
 - D. 
 
 ## Comparatif (non finalisé)
-
+|---------------------------------------------------------- |
 | Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
 |---   |---	|---	|---	|---	|
 | A     |   	|   	|   	|   	|
