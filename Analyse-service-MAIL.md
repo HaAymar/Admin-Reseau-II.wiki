@@ -10,24 +10,34 @@
 - Configuration du SOA externe 
 - Mise en place de l'adresse mail de chacun des employés ainsi que les adresses mails génériques
 # Identification et comparaison des solutions possibles
-### Serveur SMTP
-- 
 
-## Descriptif des solutions possibles
-- A. ...
-- B. 
-- C. 
-- D. 
+### Serveur SMTP
+- Exim
+- OpenSMTPD
+- Postfix
+- Qmail
+- Sendmail
+
+### Serveur POP/IMAP
+- Courier Mail Server
+- Cyrus
+- Dovecot
 
 ## Comparatif (non finalisé)
-|---------------------------------------------------------- |
-| Solution |Prix par an  	|Taille	|  Backup 	|   Autre	|
-|---   |---	|---	|---	|---	|
-| A     |   	|   	|   	|   	|
-| B  	|   	|   	|   	|   	|
-| C  	|   	|   	|   	|   	|
-| D  	|   	|   	|   	|   	|
+                                                      
+| Solution: SMTP |Système d'exploitation |IPV6	|  Documentation	|   License	| Prix |
+|---   |---	|---	|---	|---	|--- |
+| Exim  |   	|   Linux, Windows(Via Cygwin, macOS	|  Oui 	|   	|       |
+| OpenSMTPD	|   	|   	|   	|   	|  |
+| Postfix 	|   	|   	|   	|   	|  |
+| Sendmail 	|   	|   	|   	|   	|  |
 
+| Solutions:  POP/IMAP | Système d'exploitation 	|IPV6	|   Documentation	|   License	| Prix |
+|---   |---	|---	|---	|---	|--- |
+| Courier Mail Server  |   	|   	|   	|   	|
+| Cyrus	|   	|   	|   	|   	|
+| Dovecot 	|   	|   	|   	|   	|
+ 
 
 ## Choix, descriptif précis et justification de la solution
 
