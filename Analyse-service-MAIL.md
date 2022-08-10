@@ -12,31 +12,34 @@
 # Identification et comparaison des solutions possibles
 
 ### Serveur SMTP
-- Exim
-- OpenSMTPD
-- Postfix
-- Qmail
-- Sendmail
+- Exim : C’est serveur de messagerie électronique utilisé par le système d’exploitation Linux, il vise à être un logiciel de messagerie général et flexible avec des fonctionnalités étendue pour vérifier les e-mails entrants 
+              Il est aussi sécurisé et facile à l’utilisation [Exim]( https://en.wikipedia.org/wiki/Exim)
+- OpenSMTPD :  Il est open source et ses objectifs de conception comprennent la sécurité, la fiabilité, la configuration facile et le support des cas d'utilisation commune.
+- Postfix : c'est un agent MTA (Mail Transfer Agent) qui a été conçu pour être plus rapide, plus facile à utiliser et sécurisé.
+- Qmail : son architecture est modulaire et comporte un ensemble de commandes simples.
+- Sendmail : Il est open source , il est charger de livraison de courrier , il est fortement critiqué pour être lent, complexe et difficile à maintenir par rapport à d'autres agents de transfert de courrier (MTA) comme Qmail et Postfix.
 
 ### Serveur POP/IMAP
-- Courier Mail Server
-- Cyrus
-- Dovecot
+- Courier Mail Server : Il est surtout reconnu pour son composant serveur IMAP. Un utilisateur n'est jamais directement en contact avec ce serveur mais utilise soit un client mail installé sur son terminal (Computer ou Smartphone), soit une messagerie web.  
 
+- Cyrus :  il a été créé dans l'objectif d'une fiabilité et d'une évolutivité optimales, principalement utilisé pour gérer de très grandes quantités de comptes de courriel.
+
+- Dovecot : il a été conçu avec un objectif de sécurité en premier. Il est open source et il utilise UNIX comme systèmes d’exploitation
+ 
 ## Comparatif (non finalisé)
                                                       
-| Solution: SMTP |Système d'exploitation |IPV6	|  Documentation	|   License	| Prix |
+| Solution: SMTP |Système d'exploitation |IPV6	|  Documentation	|   License	| Active syncrone|
 |---   |---	|---	|---	|---	|--- |
-| Exim  |   	|   Linux, Windows(Via Cygwin, macOS	|  Oui 	|   	|       |
-| OpenSMTPD	|   	|   	|   	|   	|  |
-| Postfix 	|   	|   	|   	|   	|  |
-| Sendmail 	|   	|   	|   	|   	|  |
+| Exim  |   Linux,  Windows(Via Cygwin),  macOS |   Oui | Complet   |   GPLv2+	|   No   |
+| OpenSMTPD	|   Linux, macOS	|   Oui	|   Complet	|   ISC(Internet Système Consortium) gratuit	| No  |
+| Postfix 	|  Linux, macOS 	|   Oui	|  Complet 	|   IBM License public	|  No | 
+| Sendmail 	|  Linux, macOS	|   Oui	|   Complet  |  Sendmail License | No |
 
 | Solutions:  POP/IMAP | Système d'exploitation 	|IPV6	|   Documentation	|   License	| Prix |
 |---   |---	|---	|---	|---	|--- |
-| Courier Mail Server  |   	|   	|   	|   	|
-| Cyrus	|   	|   	|   	|   	|
-| Dovecot 	|   	|   	|   	|   	|
+| Courier Mail Server  |   Linux, macOS	|   Oui	|   	|   Logiciel gratuit	|
+| Cyrus	|    Linux, macOS |   Oui  |   	|   BSD License gratuit	| No   | 
+| Dovecot 	|   Linux, macOS	|   Oui 	|   	|   MIT License gratuit, LGPL License gratuit	| No |
  
 
 ## Choix, descriptif précis et justification de la solution
