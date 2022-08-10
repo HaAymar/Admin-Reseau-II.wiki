@@ -44,16 +44,46 @@
 
 ## Choix, descriptif précis et justification de la solution
 
-Suite à l'analyse, nous préconisons la solution du NAS parce que <argument 1> et <argument 2>.  Le modèle XX avec des disques durs YY paraît particulièrement adapté au client parce que <argument 3> et <argument 4>.  Le NAS possède en plus un serveur web permettant de consulter les photos depuis l'extérieur du réseau domestique du client.  (etc.) 
+Suite à l'analyse, nous préconisons la solution avec SMTP du Postfix parce qu'il Comprend une documentation très détaillée ce qui va nous faciliter l’implémentation du service et de bien lui rendre claire. Aussi, la sécurité était clairement une priorité dans la conception de Postfix ce qui signifie qu’il est orienté sécurité et de plus Postfix ne possède pas de limite d’utilisateurs . 
 
-
+Du côté du serveur POP/IMAP nous avons choix d'utilisé le service Dovecot. Il est sécurisé et offre une très grande haute performance il est l’un des Serveur IMAP plus performants, aussi il est facile à utiliser et sa migration est simple depuis la plupart des serveurs IMAP et POP disponible.
 ## Eléments de configuration
 
 Pour installer la solution, voici les étapes qu'il faudra suivre : 
 
-- [x] Installer les disques durs dans les slots prévus. 
-- [x] Connecter le NAS au réseau local et le démarrer.  Y accéder depuis le navigateur d'un autre poste via l'adresse xx.xx.xx.xx, et suivre la procédure d'installation. 
-- [ ] Sur le PC du client, installer le logiciel ZZZZ pour permettre l'intégration du NAS à l'explorateur de fichiers
-- [ ] ... 
-- [ ] ... 
+- [x] Serveur SMTP Installer Postfix et l'implémenter 
+- [x] Serveur POP/IMAP Installer Dovecot et l'implémenter
+- [x] Installer le SpamAssassin
+- [x] Installer et creation de la Base de Donnée
+- [x] Creation d'adresse mail pour chacun des employé
+- [x] Configurer le serveur de consultation des boites mail
+- [x] Implémenter le service mail pour qu'il fonctionne en IPV6
+- [x] Configuration du FireWall
+
+## Sources:
+
+https://fr.wikipedia.org/wiki/Courrier_électronique
+
+https://fr.wikipedia.org/wiki/Serveur_de_messagerie_électronique#Serveurs_libres_(SMTP_uniquement)
+
+https://fr.wikipedia.org/wiki/Serveur_de_messagerie_électronique
+
+https://www.developpez.net/forums/d117121/systemes/linux/reseau/courier-mail-server/
+
+https://www.plesk.com/wiki/postfix/
+
+https://www.plesk.com/wiki/dovecot/
+
+https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol
+
+https://fr.wikipedia.org/wiki/Cyrus_(logiciel)
+
+https://doc.ubuntu-fr.org/postfix
+
+https://docs.rackspace.com/support/how-to/updating-apache-to-the-latest-version-in-linux/
+
+https://spamassassin.apache.org/
+
+
+
 
