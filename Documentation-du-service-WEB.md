@@ -1,14 +1,65 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service A se trouvent [ici](https://github.com/HaAymar/Admin-Reseau-II/tree/main/Web_Server). 
 
 Ils ont organisés de la manière suivante : 
 
-- Les utilisateurs sont définis dans le fichier xxx.cfg
-- Le service principal est configuré dans le fichier yyy.cfg
-- ... 
-- ... 
+- Le fichier sites-available contient les fichiers de configuration des sites disponible
+- Le fichier sites-enabled contient les liens symbolyques vers les configurations, dans site-available, des sites activés </br>
+Dans le fichier "Sites-available" se trouve 2 fichiers qui représente 2 sites qui sont héberger dans le serveur  
+- www.conf : qui est le serveur virtuel des clients
+- b2b.conf : qui est le serveur B2B
 
+#### b2b.conf
+```
+ <VirtualHost *:80>
+        ServerAdmin aymar@students.ephec.be
+        ServerName b2b.l1-4.ephec-ti.be
+        DocumentRoot /var/www/B2B/
+
+    <Directory />
+        Options FollowSymLinks
+        AllowOverride all
+    </Directory>
+
+    <Directory /var/www/B2B/>
+
+        Options Indexes FollowSymLinks MultiViews
+        AllowOverride all
+        Order allow,deny
+        allow from all
+        AddType application/x-httpd-php .php
+
+    </Directory>
+
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+  </VirtualHost>
+```
+#### www.conf
+```
+<VirtualHost *:80>
+        ServerAdmin aymar@students.ephec.be
+        ServerName www.l1-4.ephec-ti.be
+        DocumentRoot /var/www/html
+
+    <Directory />
+        Options FollowSymLinks
+        AllowOverride all
+    </Directory>
+
+    <Directory /var/www/>
+        Options Indexes FollowSymLinks MultiViews
+        AllowOverride all
+        Order allow,deny
+        allow from all
+    </Directory>
+
+        ErrorLog ${APACHE_LOG_DIR}/error.log
+        CustomLog ${APACHE_LOG_DIR}/access.log combined
+
+</VirtualHost>
+```
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
