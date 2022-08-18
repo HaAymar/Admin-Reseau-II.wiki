@@ -10,7 +10,7 @@ Les fichiers qui se trouvent dans le dossier du SOA-INTERNE:
 - ```resolv.conf```
 On a le fichier ```named.conf``` qui représente le fichier principale de configuration:
 | Commande | Description |
-| -------- | ----------- |
+|----------|-------------|
 |```allow-quey```||
 |```listen-on-v6 { none; };```||
 |```allow-recursion {none;};```||
