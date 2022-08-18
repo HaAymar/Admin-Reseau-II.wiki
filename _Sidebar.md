@@ -18,6 +18,12 @@
 * [[Documentation du service MAIL]]
 * [[Sécurisation du service MAIL]]
 
+# Service Interne
+* [[Analyse service Interne]]
+* [[Etat des configurations du service Interne]]
+* [[Documentation du service Interne]]
+* [[Sécurisation du service Interne]]
+
 # Service VoIp
 * [[Analyse service VoIp]]
 * [[Etat des configurations du service VoIp]]
