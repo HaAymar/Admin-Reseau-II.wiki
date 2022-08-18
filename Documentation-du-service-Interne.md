@@ -61,6 +61,13 @@ Fichiers de configuration dans le dossier du <b>Resolver </b>:
 - resolv.conf
 
 Configuration de zone dans le fichier "named.conf"
+| commandes  | Description  |
+|------------|--------------|
+| allow-recursion {<br>127.0.0.1/32;<br>192.168.0.0/24;<br>192.168.1.0/24;<br>192.168.2.0/24;<br>192.168.3.0/24;<br>192.168.4.0/24;<br>192.168.5.0/24;<br>} ||
+|```listen-on-v6 {none;};```||
+|```allow-transfer {none;};```||
+|```dnssec-enable no  et dnssec-validation no;```||
+
  ```js
 zone "l1-4.ephec-ti.be" IN {
         type forward;
