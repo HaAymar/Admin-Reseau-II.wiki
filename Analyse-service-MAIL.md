@@ -28,18 +28,18 @@
  
 ## Comparatif (non finalisé)
                                                       
-| Solution: SMTP |Système d'exploitation |IPV6	|  Documentation	|   License	| Active syncrone|
+| Solution: SMTP |Système d'exploitation |IPV6	|  Documentation	|   License	| Active synchrone|
 |---   |---	|---	|---	|---	|--- |
-| Exim  |   Linux,  Windows(Via Cygwin),  macOS |   Oui | Complet   |   GPLv2+	|   No   |
-| OpenSMTPD	|   Linux, macOS	|   Oui	|   Complet	|   ISC(Internet Système Consortium) gratuit	| No  |
-| Postfix 	|  Linux, macOS 	|   Oui	|  Complet 	|   IBM License public	|  No | 
-| Sendmail 	|  Linux, macOS	|   Oui	|   Complet  |  Sendmail License | No |
+| Exim  |   Linux,  Windows(Via Cygwin),  macOS |   Oui | Complet   |   GPLv2+/gratuit	|   Non   |
+| OpenSMTPD	|   Linux, macOS	|   Oui	|   Complet	|   ISC(Internet Système Consortium) gratuit	| Non  |
+| Postfix 	|  Linux, macOS 	|   Oui	|  Complet 	|   IBM License public /gratuit	|  Non | 
+| Sendmail 	|  Linux, macOS	|   Oui	|   Complet  |  Sendmail License/ gratuit| Non |
 
-| Solutions:  POP/IMAP | Système d'exploitation 	|IPV6	|   Documentation	|   License	| Prix |
+| Solutions:  POP/IMAP | Système d'exploitation 	|IPV6	|   Documentation	|   License	| Active synchrone |
 |---   |---	|---	|---	|---	|--- |
-| Courier Mail Server  |   Linux, macOS	|   Oui	|   	|   Logiciel gratuit	|
-| Cyrus	|    Linux, macOS |   Oui  |   	|   BSD License gratuit	| No   | 
-| Dovecot 	|   Linux, macOS	|   Oui 	|   	|   MIT License gratuit, LGPL License gratuit	| No |
+| Courier Mail Server  |   Linux, macOS	|   Oui	|  pas énormément 	|   Logiciel gratuit	| Non
+| Cyrus	|    Linux, macOS |   Oui  |  complet	|   BSD License gratuit	| Non   | 
+| Dovecot 	|   Linux, macOS	|   Oui 	|   complet	|   MIT License gratuit, LGPL License gratuit	| Non |
  
 
 ## Choix, descriptif précis et justification de la solution
