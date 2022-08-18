@@ -8,6 +8,13 @@ Les fichiers qui se trouvent dans le dossier du SOA-INTERNE:
 - ```intranet.l1-4.ephec-ti.be```  
 - ```named.conf```  
 - ```resolv.conf```
+On a le fichier ```named.conf``` qui représente le fichier principale de configuration:
+| Commande | Description |
+| -------- | ----------- |
+|```allow-quey```||
+|```listen-on-v6 { none; };```||
+|```allow-recursion {none;};```||
+|```recursion no:```||
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
