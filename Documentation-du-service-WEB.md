@@ -72,7 +72,7 @@ Il se trouve 2 fichiers qui représente 2 sites qui sont héberger dans le serve
 | ```ErrorLog```<br>```customLog``` | Il convient d'avoir des logs séparés pour chaque hôte virtuel, afin de ne pas mélanger toutes les informations.|       
 # Maintenance
 
-## Procédure pour mettre à jour la base de donnée
+## Procédure pour mettre à jour Aoache2
 Mettre en place une base de donnée et l'insertion  des données dans la table
 
 - mysql -u WoodyToy -h localhost -p db_woody
@@ -100,18 +100,21 @@ Il conviendra de copier les fichiers de la nouvelle page dans le répertoire sui
 ## Procédures et collecte d'information
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
+- Il faut faire une vérification dans les logs qui se trouve dans le répertoire ``` cd var/log/apache2``` . <br><br>
+On trouve dans ce repertoire les fichiers:
+ - access.log
+ - error.log
+ - other_vhosts_access.log
 
-- Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+- Procédure de test 1 : Taper la commande ex: ``` docker exec -it web_container /bin/bash``` pour ce connecter sur le container du Web.  Si résultat ```Error response from daemon: Container 01faaa3dc83895bcbc475d47c9f8a1fdcd086390d0f334deb4d5954d6bf61da2 is not running``` : Le problème vient du container qui n'est pas active, sinon, le problème ailleurs.  
+
+- Procédure de test 2 : Taper la commande ```ping www.l1-4.ephec-ti.be``` pour tester si on arrive à joindre la service.  Si résultat ```La requête Ping n’a pas pu trouver l’hôte www.l1-4.ephec-ti.be. Vérifiez le nom et essayez à nouveau.``` s'affiche dans le terminal c'est qu'il n'arrive pas à trouver le nom du hôte : Le problème vient dans les fichiers de configuration, sinon, le problème ailleurs.  
 
 ## Erreurs fréquentes
 
-- Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
-- ... 
 
-
+- Les fichiers de configuration des pages ne sont pas configurés correctement. => La page requise n'apparaît pas.
+- Oublier de préciser le dossier dans lequel sont situés les fichiers HTML d'un site particulier => affiche la page HTML par défaut qui n'est pas celle que vous voulez.
 
 
 
