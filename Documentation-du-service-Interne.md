@@ -2,7 +2,7 @@
 
 Les fichiers de configuration du service Interne se trouvent [ici](https://github.com/HaAymar/Admin-Reseau-II). 
 
-Les fichiers qui se trouvent dans le dossier du SOA-INTERNE:
+Les fichiers qui se trouvent dans le dossier du <b>SOA-INTERNE</b>:
 - ```0.168.192.in-addr.arpa```  
 - ```Dockerfile```  
 - ```intranet.l1-4.ephec-ti.be```  
@@ -19,7 +19,7 @@ On a le fichier ```named.conf``` qui représente le fichier principale de config
 
 configuration dans "named.conf"
 
-```
+```js
 options {
         directory "/var/cache/bind";
 
@@ -54,6 +54,28 @@ zone "0.168.192.in-addr.arpa" IN{
         type master;
         file "/etc/bind/0.168.192.in-addr.arpa";
 };
+```
+Fichiers de configuration dans le dossier du <b>Resolver </b>:
+- Dockerfile  
+- named.conf  
+- resolv.conf
+
+Configuration de zone dans le fichier "named.conf"
+ ```js
+zone "l1-4.ephec-ti.be" IN {
+        type forward;
+        forwarders { 51.68.226.111; };
+        forward only;
+};
+
+
+zone "intranet.l1-4.ephec-ti.be" IN{
+        type forward;
+        forwarders { 192.168.0.3; }; //addresse du soa
+        forward only;
+
+};
+
 ```
 # Maintenance
 
