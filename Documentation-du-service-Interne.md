@@ -1,14 +1,13 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent ici (lien vers le répertoire github correspondant). 
+Les fichiers de configuration du service Interne se trouvent [ici](https://github.com/HaAymar/Admin-Reseau-II). 
 
-Ils ont organisés de la manière suivante : 
-
-- Les utilisateurs sont définis dans le fichier xxx.cfg
-- Le service principal est configuré dans le fichier yyy.cfg
-- ... 
-- ... 
-
+Les fichiers qui se trouvent dans le dossier du SOA-INTERNE:
+- ```0.168.192.in-addr.arpa```  
+- ```Dockerfile```  
+- ```intranet.l1-4.ephec-ti.be```  
+- ```named.conf```  
+- ```resolv.conf```
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
