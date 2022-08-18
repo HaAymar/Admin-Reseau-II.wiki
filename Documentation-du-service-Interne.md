@@ -8,13 +8,53 @@ Les fichiers qui se trouvent dans le dossier du SOA-INTERNE:
 - ```intranet.l1-4.ephec-ti.be```  
 - ```named.conf```  
 - ```resolv.conf```
+
 On a le fichier ```named.conf``` qui représente le fichier principale de configuration:
-| Commande | Description |
-|----------|-------------|
-|```allow-quey```||
-|```listen-on-v6 { none; };```||
-|```allow-recursion {none;};```||
-|```recursion no:```||
+| commandes  | Description  |
+|------------|--------------|
+|```allow-quey```| définit une liste d'adresses IP autorisées pour envoyer des requêtes vers le serveur. |
+|```listen-on-v6 { none; };```|N'autorise pas la lecture des adresses ipv6.|
+|```allow-recursion {none;};```| Il empêche le réorientation des requêtes |
+|```recursion no:```| Il bloque la recursion |
+
+configuration dans "named.conf"
+
+```
+options {
+        directory "/var/cache/bind";
+
+        allow-query {
+                192.168.0.2; //resolver
+        };
+
+        listen-on {
+                127.0.0.1;
+                192.168.0.3;//soa
+
+        };
+        listen-on-v6 { none; };
+
+        pid-file "/var/run/named/named.pid";
+
+        allow-recursion {none;};
+        recursion no;
+        //dnssec-enable no;
+        //dnssec-validation no;
+
+};
+
+//Interne
+zone "intranet.l1-4.ephec-ti.be" {
+        type master;
+        file "/etc/bind/intranet.l1-4.ephec-ti.be";
+};
+
+zone "0.168.192.in-addr.arpa" IN{
+
+        type master;
+        file "/etc/bind/0.168.192.in-addr.arpa";
+};
+```
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
