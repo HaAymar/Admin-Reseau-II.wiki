@@ -50,24 +50,40 @@ Afin d'éviter ce type d'injection qui peut s'avérer critique, il est impérati
 
 Adopter des bonnes pratques de programmation, vérifier le type de chaque données transmises et maintenir son code à jour, permet de limiter ce genre de faille.
 
-Du côté utilisateur ce type d'attaque peut venir de n'importe où depuis un mail un lien contaminé. des outils de protection tels que paldin browser protection peuvent permettre de détecter ce genre de failles.
+Du côté utilisateur ce type d'attaque peut venir de n'importe où depuis un mail un lien contaminé. des outils de protection tels que paladin browser protection peuvent permettre de détecter ce genre de failles.
 
 - ### Injection SQL
 
+Afin d'empêcher la modification ou suppression d'éléments de notre base de données il est nécessaire de préférer non seulement l'utilisation des comptes utilisateurs à accès limité mais aussi de mettre en place une vérification des données avec des expréssions régulières.
+
+Une solution mais qui n'est pas la plus adapté pour les petits sites vitrine est de mettre en place un ORM qui rajoute une couche d'abstraction entre la couche applicative et la base de données.
 
 ### Source
 
 - [DDoS](https://www.ssi.gouv.fr/uploads/2015/03/NP_Guide_DDoS.pdf)
 - [XSS](https://le-guide-du-secops.fr/2022/01/26/failles-xss-theorie-pratique-et-contre-mesures/#IV_Contres-mesures)
+- [SQL](https://www.leblogduhacker.fr/se-proteger-de-l-injection-sql/)
 
 ## Choix des contre-mesures et justification.
 ### Securisation via HTTPS
 
-Le protocole https à été mis en place pour nos différents site [www](www.l1-4.ephec-ti.be) et [b2b](b2b.l1-4.ephec-ti.be) et ceci grâce au module [certbot](https://www.entrustsolutions.be/fr/solutions-de-certificats/certificats-numeriques/?gclid=Cj0KCQjwjIKYBhC6ARIsAGEds-JfJGAdC3d7f25f9dcmRpl5kq8-epxjJVOOsAX28liCwT2mQN3H6gUaAi2XEALw_wcB) qui nous permet de générer automatique des certificats TLS/SSL afin d'activer l'HTTPS et permettre une authentification
+Le protocole https à été mis en place pour nos différents site [www](www.l1-4.ephec-ti.be) et [b2b](b2b.l1-4.ephec-ti.be) et ceci grâce au module [certbot](https://www.entrustsolutions.be/fr/solutions-de-certificats/certificats-numeriques/?gclid=Cj0KCQjwjIKYBhC6ARIsAGEds-JfJGAdC3d7f25f9dcmRpl5kq8-epxjJVOOsAX28liCwT2mQN3H6gUaAi2XEALw_wcB) qui nous permet de générer automatique des certificats TLS/SSL afin d'activer l'HTTPS et permettre une authentification. Avec une mise à jour régulière de ces module SSL, TLS, On évite ainsi les attaque Beast visées sur les protocoles de sécurité. 
 
 ### Activation du PareFeu
 
 Le module UFW Uncomplicated Firewall à été activer sur le conteneur qui contient les différents site web ce qui nous permet de filtrer toutes les connexions à nos différents sites web. Il va nous permettre de bloquer toutes les connexions non désirées et les personnes qui essaie d'exploiter les différentes failles de sécurité sur le site internet.
 
+Le pare-feu nous permet ainsi de contrer les attaques telles que DDoS et XSS
+
 
 ## Identification des risques résiduels (non-couverts par des contre-mesures)
+
+- ### Attaque par Injection SQL
+
+Etant donnée que nos site ne comporte pas de formulaire on a donc aucune entré utilisateur néamoins un attaquants pour soumettre une code malveillant via le lien sur le navigateur il est donc important de prendre en considération cette attaque malgré que le site ne comporte aucune entrée du côté client.
+
+- ### [Falsification de requête inter-sites (CSRF)](https://developer.mozilla.org/fr/docs/Learn/Server-side/First_steps/Website_security#falsification_de_requ%C3%AAte_inter-sites_csrf)
+
+Ces attaques permettent à un utilisateur malveillant d'éxécuter des actions à l'aide des identifiants d'un autre utilisateur sans que cet uilisateur ne soit informé ou consentant.
+
+D'autre attaque comme le clickjacking ou encore le déni de service sont des menaces qui n'ont pas encore été couvert mais qui doivent être pris en considération.
