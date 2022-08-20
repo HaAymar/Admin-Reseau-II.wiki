@@ -18,8 +18,27 @@ Voici les fonctionnalités qui fonctionnent :
 www     IN      A       51.68.226.111
 b2b     IN      A       51.68.226.111
 ```
+- ## Installation d'apache
 
-- ## Configuration des fichiers de config du site dans le dossier /etc/apache2/sites-availables: 
+Lors de la création du conteneur, vérifier si apache et php sont bien installés et les services sont actif
+
+```bash
+sudo apt install apache2 
+sudo apt install php php-mysql libapache2-mod-php
+
+apache2ctl start
+```
+
+- ## Installation de Mysql
+
+```bash
+sudo apt install mariadb
+mysql -u root -p
+```
+
+Pour la mise en place de la base de données on peut se connecter à mysql et éxecuter les lignes de code dans le fichier [db.sql]()
+
+- ## Fichiers de configuration du site dans le dossier /etc/apache2/sites-availables: 
 
 ### www.conf 
 
@@ -80,7 +99,11 @@ RewriteCond %{SERVER_NAME} =b2b.l1-4.ephec-ti.be
 RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 </VirtualHost>
 ```
+- ## Code PHP et HTML du site dans le dossier /var/www/B2B et /var/www/html:
 
+1. /html/index.html
+
+On a placer le code qui constitue le site vitrine www
 
  
 Sources:
