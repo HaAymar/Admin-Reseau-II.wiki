@@ -69,6 +69,24 @@ Une solution mais qui n'est pas la plus adapté pour les petits sites vitrine es
 
 Le protocole https à été mis en place pour nos différents site [www](www.l1-4.ephec-ti.be) et [b2b](b2b.l1-4.ephec-ti.be) et ceci grâce au module [certbot](https://www.entrustsolutions.be/fr/solutions-de-certificats/certificats-numeriques/?gclid=Cj0KCQjwjIKYBhC6ARIsAGEds-JfJGAdC3d7f25f9dcmRpl5kq8-epxjJVOOsAX28liCwT2mQN3H6gUaAi2XEALw_wcB) qui nous permet de générer automatique des certificats TLS/SSL afin d'activer l'HTTPS et permettre une authentification. Avec une mise à jour régulière de ces module SSL, TLS, On évite ainsi les attaque Beast visées sur les protocoles de sécurité. 
 
+* installation de certbot
+```
+sudo apt install certbot python3-certbot-apache
+```
+
+* installation du pare feu
+```
+sudo apt install ufw
+
+ufw allow 'Apache Full'
+ufw delete allow 'Apache'
+```
+
+* Obtention du certificat SSL
+
+```
+certbot --apache
+```
 ### Activation du PareFeu
 
 Le module UFW Uncomplicated Firewall à été activer sur le conteneur qui contient les différents site web ce qui nous permet de filtrer toutes les connexions à nos différents sites web. Il va nous permettre de bloquer toutes les connexions non désirées et les personnes qui essaie d'exploiter les différentes failles de sécurité sur le site internet.
