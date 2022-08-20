@@ -75,6 +75,9 @@ Le module UFW Uncomplicated Firewall à été activer sur le conteneur qui conti
 
 Le pare-feu nous permet ainsi de contrer les attaques telles que DDoS et XSS
 
+### Fail2Ban
+
+Le service Fail2Ban nous permet de bloquer les tentives de connexion répétées sur notre serveur cela permet ainsi de nous protéger au mieux contre les attaque par brute force sur le serveur web. Le service analyse les logs de divers services SSH, Apache en cherchant des correspondances entre motifs définis dans ses filtres et les entrées des logs. Lorsqu'une correspondanse est trouvée et qu'elle correspond à une tentative de connexion répétée, Fail2ban procède à un bannissement en ajoutant une règle au pare-feu iptables ou nftables pour bannir l'adresse ip source
 
 ## Identification des risques résiduels (non-couverts par des contre-mesures)
 
