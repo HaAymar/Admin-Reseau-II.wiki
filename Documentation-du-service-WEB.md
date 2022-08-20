@@ -1,6 +1,6 @@
 # Organisation des configurations 
 
-Les fichiers de configuration du service A se trouvent [ici](https://github.com/HaAymar/Admin-Reseau-II/tree/main/Web_Server). 
+Les fichiers de configuration du service Web se trouvent [ici](https://github.com/HaAymar/Admin-Reseau-II/tree/main/Web_Server). 
 
 Ils ont organisés de la manière suivante : 
 
