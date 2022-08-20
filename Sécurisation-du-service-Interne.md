@@ -34,7 +34,46 @@ C'est une technologie conçue pour lutter contre l'empoisonnement du DNS, et met
 
 * Du côté client
 
-Il s'avère nécessaire de mettre en place un certain niveau de sécurité chez le client tel que une sécurisation via SSL qui permet de crypter de bout en bout les requêtes et les réponses 
+Il s'avère nécessaire de mettre en place un certain niveau de sécurité chez le client tel que une sécurisation via SSL qui permet de crypter de bout en bout les requêtes et les réponses .
+
+Augmenter la valeurs de temps de vie(TTL) du cache DNS afin d'éliminer les entrées malveillantes avant qu'elles n'atteignent les utilisateurs finaux
+
+Vider régulierement le cache DNS fait partir d'une bonne pratique qui permet de lutter contre ce type d'attaque
+
+- ### Out-of-bounds
+
+Les différentes façon de se prémunir de ce type d'attaque sont : 
+1. Faire des mises à jour régulière de votre version de samba et utiliser un version toujours récente
+
+2. Editer le fichiers de configuration principale de samba et enlever les lignes qui font mention du module VFS qui présente cette vulnérabilté. Celà peut en effet poser quelques soucis si vous utilisez des clients Apple
+
+[Source](https://www.it-connect.fr/samba-une-vulnerabilite-permet-dexecuter-du-code-en-tant-que-root/)
+
 # Choix des contre-mesures et justification.
 
+- ### DNSSEC
+
+Afin de sécuriser notre résolveur et notre soa internet nous avons opté pour l'installation du DNSSEC qui est la solution la plus approprié etant donnée l'état de configuration de nos serveurs pour son installation on peut se référer à ce [lien](https://github.com/CardinPatson/SysAdmin/wiki/S%C3%A9curisation-du-service-DNS#mise-en-place)
+
+- ### Out-of-bounds
+
+Comme dit précedemment il nous suffit de supprimer toutes le ligne qui font référence au module ou la vulnérabilté se trouve (VFS) et mettre à jour régulièrement notre service samba.
+
+Toutefois un autre moyen de se prémunir contre ce type d'attaque est d'enlever les droits en écriture pour les utilisateurs qui sont juste invité et qui ne sont donc pas connecté avec un mot de passe.
+
+[Source](https://www.it-connect.fr/samba-une-vulnerabilite-permet-dexecuter-du-code-en-tant-que-root/)
+
 # Identification des risques résiduels (non-couverts par des contre-mesures)
+
+Les attaques tels que 
+
+- DNS Spoofing
+- DDos
+- liés aux fichiers de zone 
+
+font partie des risques résiduels
+## Source
+https://www.it-connect.fr/samba-une-vulnerabilite-permet-dexecuter-du-code-en-tant-que-root/
+https://www.icann.org/resources/pages/dnssec-what-is-it-why-important-2019-03-20-fr#:~:text=Les%20DNSSEC%20renforcent%20l'authentification,par%20le%20propri%C3%A9taire%20des%20donn%C3%A9es.
+https://www.varonis.com/fr/blog/dns-kezako
+https://developer.mozilla.org/fr/docs/Glossary/DOS_attack
