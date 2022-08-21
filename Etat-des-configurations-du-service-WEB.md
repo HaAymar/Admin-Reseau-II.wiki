@@ -104,7 +104,20 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 1. /html/index.html
 
 On a placer le code qui constitue le site vitrine www
-
+```
+<!DOCTYPE html>
+<html lang="fr">
+    <head>
+        <meta charset="UTF-8" />
+        <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+        <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+        <title>WoodyToys</title>
+    </head>
+    <body>
+        <h1>Nous vous souhaitons le bienvenue sur notre site WoodyToys L1-4</h1>
+    </body>
+</html>
+```
  
 Sources:
 * [Procédure pour la configuration Web](https://doc.ubuntu-fr.org/apache2) les derniers modifications ont été faite le 18/02/2022, consulté le 12/O5/2022
