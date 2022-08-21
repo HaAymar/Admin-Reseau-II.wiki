@@ -156,3 +156,4 @@ II. Fichier de configuration Samba ```/etc/samba/smb/conf```
     force directory mode = 2770
     browseable = yes
 ```
+Construction des conteneurs et leur relation à l'aide du fichier [docker-compose]().
