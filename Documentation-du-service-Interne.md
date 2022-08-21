@@ -60,15 +60,18 @@ zone "0.168.192.in-addr.arpa" IN{
 - named.conf  
 - resolv.conf
 
-Configuration de zone dans le fichier "named.conf"
+Le contenu dans le fichier named.conf:
+
 | commandes  | Description  |
 |------------|--------------|
-| allow-recursion {<br>127.0.0.1/32;<br>192.168.0.0/24;<br>192.168.1.0/24;<br>192.168.2.0/24;<br>192.168.3.0/24;<br>192.168.4.0/24;<br>192.168.5.0/24;<br>} ||
-|```listen-on-v6 {none;};```||
-|```allow-transfer {none;};```||
-|```dnssec-enable no  et dnssec-validation no;```||
+| allow-recursion {<br>127.0.0.1/32;<br>192.168.0.0/24;<br>192.168.1.0/24;<br>192.168.2.0/24;<br>192.168.3.0/24;<br>192.168.4.0/24;<br>192.168.5.0/24;<br>} | Permettre a rediriger les requêtes vers les zones |
+|```listen-on-v6 {none;};```| Pour désactiver IPv6 pour l'écoute |
+|```allow-transfer {none;};```| N'autorise pas la transfert des informations de zone depuis le serveur |
+|```dnssec-enable no  et dnssec-validation no;```| Activation de la sécurité DNSsec |
 
  ```js
+Configuration de zone dans le fichier "named.conf"
+
 zone "l1-4.ephec-ti.be" IN {
         type forward;
         forwarders { 51.68.226.111; };
@@ -84,11 +87,77 @@ zone "intranet.l1-4.ephec-ti.be" IN{
 };
 
 ```
-## Fichier de configuration de samba
+## Fichier de configuration de samba:
+- On trouve le fichier de configuration ```smb.conf```
+```bash
+[global]
 
-```
+## Browsing/Identification ###
 
+# Change this to the workgroup/NT-domain name your Samba server will part of
+   workgroup = WORKGROUP
+
+# server string is the equivalent of the NT Description field
+   server string = %h server
+
+#### Networking ####
+
+# The specific set of interfaces / networks to bind to
+# This can be either the interface name or an IP address/netmask;
+# interface names are normally preferred
+   interfaces = 127.0.0.0/8 192.168.0.0/24 enp0s8 eth0 eth1
+
+# Only bind to the named interfaces and/or networks; you must use the
+# 'interfaces' option above to use this.
+# It is recommended that you enable this feature if your Samba machine is
+# not protected by a firewall or is a firewall itself.  However, this
+# option cannot handle dynamic or non-broadcast interfaces correctly.
+   bind interfaces only = yes
+
+
+
+#### Debugging/Accounting ####
+
+# This tells Samba to use a separate log file for each machine
+# that connects
+   log file = /var/log/samba/log.%m
 ```
+- configuration du serveur samba "sambaShare"
+```bash
+[home]
+        #chemin du rep partage %u pour le nom d'utilisateur
+        path = /export/home/%u
+
+        #indique que le partage sera en lecture ecriture
+        read only = no
+
+        #indique si les comptes invites sont autorise a acceder au partage
+        guest ok = no
+
+        #droit donnees au rep et aux nouveau fichier creer sur le partage
+        force create mode = 0660
+
+        #indique les droits donnees respectivement au nouveau fichier sur le partage
+        force directory mode = 2770
+
+        # nom des utilisateurs autorise a acceder au partage
+        valid users = @sambashare direction secretariat atelier commerciaux compta
+        browseable = yes
+        writeable = yes
+[shared]
+        path = /export/shared
+        read only = no
+        guest ok = yes
+
+        #indique les noms des utilisateurs autorise a acceder au partage
+        force user = nobody
+        force group = nogroup
+
+        #indiquent les droits donnees au nouveau fichier et repertoire
+        force create mode = 0660
+        force directory mode = 2770
+        browseable = yes
+``` 
 # Maintenance
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
