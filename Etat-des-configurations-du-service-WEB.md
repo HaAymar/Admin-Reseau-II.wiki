@@ -42,7 +42,7 @@ Pour la mise en place de la base de données on peut se connecter à mysql et é
 
 ### www.conf 
 
-```bash
+```html
 <VirtualHost *:80>
         ServerAdmin aymar@students.ephec.be
         ServerName www.l1-4.ephec-ti.be
@@ -71,7 +71,7 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 
 ### b2b.conf
 
-```bash
+```html
 <VirtualHost *:80>
         #information sur le serveur et le nom de domaine
         ServerAdmin aymar@students.ephec.be
