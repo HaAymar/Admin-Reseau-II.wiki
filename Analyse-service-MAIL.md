@@ -66,34 +66,34 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 - Auteur et date : Inconnue, dernier modification 1 juillet 2022
 - Date de consultation : 5 juillet 2022
 2. https://fr.wikipedia.org/wiki/Serveur_de_messagerie_électronique#Serveurs_libres_(SMTP_uniquement)
-- Auteur et date : 11 mai 2022
+- Auteur et date : Wikipédia ,11 mai 2022
 - Date de consultation: 5 juillet 2022
 3. https://fr.wikipedia.org/wiki/Serveur_de_messagerie_électronique
-- Auteur et date : Inconnue, 11 mai 2022
+- Auteur et date : Wikipédia, 11 mai 2022
 - Date de consultation: 5 Juillet 2022
 4. https://www.developpez.net/forums/d117121/systemes/linux/reseau/courier-mail-server/
-- Auteur et date : Inconnue
+- Auteur et date : 
 - Date de consultation: 5 juillet 2022
 5. https://www.plesk.com/wiki/postfix/
-- Auteur et date : Inconnue
+- Auteur et date : plesk, 2022
 - Date de consultation: 7 juillet 2022
 6. https://www.plesk.com/wiki/dovecot/
-- Auteur et date : Innconue
+- Auteur et date : plesk, 2022
 - Date de consultation: 7 juillet 2022
 7. https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol
-- Auteur et date : 
+- Auteur et date : Wikipédia SMTP
 - Date de consultation: 7 juillet 2022
 8. https://fr.wikipedia.org/wiki/Cyrus_(logiciel)
-- Auteur et date : 
+- Auteur et date : Wikipédia
 - Date de consultation: 7 juillet 2022
 9. https://doc.ubuntu-fr.org/postfix
-- Auteur et date : 
+- Auteur et date : Ubuntu
 - Date de consultation: 7 juillet 2022
 10. https://docs.rackspace.com/support/how-to/updating-apache-to-the-latest-version-in-linux/
-- Auteur et date : 
+- Auteur et date : Jorge Garcia, le 02/12/2021
 - Date de consultation: 7 juillet 2022
 11. https://spamassassin.apache.org/
-- Auteur et date : 
+- Auteur et date : Apache
 - Date de consultation: 7 juillet 2022
 
 
