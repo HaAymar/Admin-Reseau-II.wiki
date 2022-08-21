@@ -156,4 +156,24 @@ II. Fichier de configuration Samba ```/etc/samba/smb/conf```
     force directory mode = 2770
     browseable = yes
 ```
-Construction des conteneurs et leur relation à l'aide du fichier [docker-compose]().
+## Construction des conteneurs et leur relation à l'aide du fichier [docker-compose](https://github.com/HaAymar/Admin-Reseau-II/blob/main/service_interne/docker-compose.yml).
+
+```docker-compose up -d```
+
+Apres la création des conteneurs, tapez la commande d'exécution du conteneur 
+
+```docker exec -it <nom_container> /bin/bash```
+
+## Pour tester l'intranet
+
+```
+wget intranet.l1-4.ephec-ti.be
+
+et 
+
+dig intranet.l1-4.ephec-ti.be
+```
+## Sources sur la configuration:
+- https://docs.docker.com/config/containers/container-networking/
+- https://www.digitalocean.com/community/tutorials/how-to-install-the-apache-web-server-on-ubuntu-20-04-quickstart-fr
+- https://www.zytrax.com/books/dns/ch7/hkpng.html#pid-file
