@@ -81,19 +81,35 @@ Mettre en place une base de donnée et l'insertion  des données dans la table
 <Liste des commandes avec explication de chaque étape>
 
 ## Procédure en cas d'ajout d'un nouvel page du site
-Il conviendra de copier les fichiers de la nouvelle page dans le répertoire suivant : 
+
+- Pour le site www
+
+Rajouter les fichiers de la page dans le dossier /html 
+1. Connecter vous au conteneur docker
+
 ```
-./srv/www/client
+docker exec -it web_container /bin/bash
 ```
-<Liste des commandes avec explication de chaque étape>
 
-## Procédure en cas de départ d'un employé
+2. Déplacer vous dans le dossier /var/www/html et copier les nouveau fichier de la page
+```
+cd /var/www/html
+cp new_file.html
+```
 
-<Liste des commandes avec explication de chaque étape>
+- Pour le site B2B
+Rajouter les fichiers de la page dans le dossier /B2B
+1. Connecter vous au conteneur docker
 
-## Procédure en cas d'ajout d'une nouvelle page web
+```
+docker exec -it web_container /bin/bash
+```
 
-<Liste des commandes avec explication de chaque étape>
+2. Déplacer vous dans le dossier /var/www/html et copier les nouveau fichier de la page
+```
+cd /var/www/B2B
+cp new_file.html
+```
 
 # Troubleshooting
 
