@@ -3,10 +3,10 @@
 Toutes les fonctionnalités ont été configurées [(ici)](https://github.com/HaAymar/Admin-Reseau-II). 
 
 ### Fonctionnalités qui fonctionnent:
-[x] Installation de Bind9
-[x] Implémentation Bind9 en tant que SOA Interne 
-[x] Implémentation Bind9 en tant que résolvaur
-[x] Implémentation du site intranet
+- [x] Installation de Bind9
+- [x] Implémentation Bind9 en tant que SOA Interne 
+- [x] Implémentation Bind9 en tant que résolvaur
+- [x] Implémentation du site intranet
 
 ## Contenu dans le fichier named.conf du SOA INTERNE:
 ### I. Options de configuration:
