@@ -1,13 +1,7 @@
 # Etat de fonctionnement
 
-Toutes les fonctionnalités ont été configurées (cfr [lien vers la liste des tâches de l'analyse]). 
+Toutes les fonctionnalités ont été configurées [(cfr)](https://github.com/HaAymar/Admin-Reseau-II). 
 
-Voici les fonctionnalités qui fonctionnent : 
+## Contenu dans le fichier named.conf du SOA INTERNE:
+I Options de configuration:
 
-- Fonctionnalité 1
-- Fonctionnalité 2
-- ... 
-
-Ne fonctionnent pas : 
-
-- Fonctionnalité X : Accès refusés aux clients internes.  Message de log : <..... >.  Pistes suivies : <........ >
