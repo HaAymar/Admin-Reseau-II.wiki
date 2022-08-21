@@ -111,22 +111,48 @@ options {
 
 };
 ```
-II. Zone interne
+### II. Zone interne
 
 ```js
 zone "intranet.l1-4.ephec-ti.be" IN{
         type forward;
         forwarders { 192.168.0.3; }; //addresse du soa
         forward only;
-
 };
 ```
 
-III. Zone externe
+### III. Zone externe
 ```js
 zone "0.168.192.in-addr.arpa"{
 	type forward;
 	forwarders { 192.168.0.3; };
 	forward only
 };
+```
+## Implémentation de Samba 
+
+I. Installation de la version samba
+```sudo apt-get install samba```
+
+II. Fichier de configuration Samba ```/etc/samba/smb/conf```
+
+```js
+[home]
+    path = /home/%u
+    readonly = no
+    guest only = no
+    guest ok = no
+    force create mode = 0660
+    force directory mode = 2770
+    browseable = no
+
+[shared]
+    path = /export/shared
+    readonly = no
+    guest ok = yes
+    force user = nobody
+    force group = nogroup
+    force create mode = 0660
+    force directory mode = 2770
+    browseable = yes
 ```
