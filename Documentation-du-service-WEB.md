@@ -72,10 +72,25 @@ Il se trouve 2 fichiers qui représente 2 sites qui sont héberger dans le serve
 | ```ErrorLog```<br>```customLog``` | Il convient d'avoir des logs séparés pour chaque hôte virtuel, afin de ne pas mélanger toutes les informations.|       
 # Maintenance
 
-## Procédure pour mettre à jour Aoache2
-Mettre en place une base de donnée et l'insertion  des données dans la table
+## Procédure pour mettre à jour Apache2
 
-- mysql -u WoodyToy -h localhost -p db_woody
+1. Déplacer vous dans le dossier /etc/apache2/ et modifier le fichier apache2.conf
+```
+cd /etc/apache2
+nano apache2.conf
+```
+
+2. Mettre à jour le conteneur et Redemarrer le service apache2
+
+```
+sudo apt update && sudo apt upgrade
+service apache2 restart
+``` 
+
+Mettre en place une base de donnée et l'insertion  des données dans la table
+```
+mysql -u WoodyToy -h localhost -p db_woody
+```
 - procedure pour mettre en place la DB et table
 
 <Liste des commandes avec explication de chaque étape>
