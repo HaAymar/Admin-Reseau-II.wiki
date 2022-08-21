@@ -199,15 +199,13 @@ userdel <nom_utilisateur>
 
 En cas de dysfonctionnement, voici les éléments à observer pour trouver des informations de debug : 
 
-- Logs : Fichiers /X/Y/logs.log
-- Procédure de test 1 : Taper la commande "...." pour tester la joignabilité du service.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
-- Procédure de test 2 : Taper la commande "...." pour tester si le service répond XX à une requête YY.  Si résultat XXX : Le problème vient de <...>, sinon, le problème ailleurs.  
+- Logs : Ils se trouvent dans ````/var/log/samba``` 
+- Procédure de test 2 : Taper la commande ```dig samba.intranet.l1-4.ephec-ti.be``` pour test si "Samba" est joignable et s'il y'a un problème regarder dans le fichier de configuration de "Samba"
 
 ## Erreurs fréquentes
 
 - Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Permissions incorrectes sur le fichier XXX  => La page demandée ne s'affiche pas
-- ... 
+- Oubli de rendre le  
 
 
 
