@@ -43,5 +43,90 @@ zone "intranet.l1-4.ephec-ti.be" {
 ### III. Le fichier de zone ```intranet.l1-4.ephec-ti.be``` de la zone interne
 
 ```js
+$ORIGIN intranet.l1-4.ephec-ti.be.
+$TTL 86400      ; 1 day
+@                       IN SOA  ns.intranet.l1-4.ephec-ti.be. aymar.l1-4.ephec-ti.be. (
+                                1          ; serial
+                                21600      ; refresh (6 hours)
+                                3600       ; retry (1 hour)
+                                604800     ; expire (1 week)
+                                86400      ; minimum (1 day)
+                                )
+;
+@               IN      NS      ns.intranet.l1-4.ephec-ti.be.
+@		IN	A	192.168.0.3
+ns              IN      A       192.168.0.3
+samba           IN      A       192.168.0.4
+resolv		IN	A	192.168.0.2
+```
+### IV Fichier de réserve ```0.168.192.in-addr.arpa```
 
+```js
+$ORIGIN 0.168.192.in-addr.arpa.
+$TTL 86400
+@               IN     SOA      ns.intranet.l1-4.ephec-ti.be.     aymar.l1-4.ephec-ti.be. (
+                                2001062501
+                                21600
+                                3600
+                                604800
+                                86400 
+)
+
+@       IN     NS       ns.intranet.l1-4.ephec-ti.be. ;
+
+2               PTR             resolv.intranet.ephec-ti.be.
+3               PTR             ns.intranet.l1-4.ephec-ti.be.
+4		PTR		samba.intranet.l1-4.ephec-ti.be.
+``` 
+## Contenu dans le fichier named.conf du resolver
+### Les options de configuration ajouté:
+
+```js
+options {
+        directory "/var/cache/bind";
+
+        allow-recursion {
+		127.0.0.1/32;
+                192.168.0.0/24;
+                192.168.1.0/24;
+                192.168.2.0/24;
+                192.168.3.0/24;
+                192.168.4.0/24;  
+                192.168.5.0/24;  
+        };
+
+        listen-on {
+		 any; 
+	};
+        listen-on-v6 { 
+		none; 
+	};
+
+        pid-file "/var/run/named/named.pid";
+        allow-transfer { 
+		none; 
+	};
+        //dnssec-enable no;
+        dnssec-validation no;
+
+};
+```
+II. Zone interne
+
+```js
+zone "intranet.l1-4.ephec-ti.be" IN{
+        type forward;
+        forwarders { 192.168.0.3; }; //addresse du soa
+        forward only;
+
+};
+```
+
+III. Zone externe
+```js
+zone "0.168.192.in-addr.arpa"{
+	type forward;
+	forwarders { 192.168.0.3; };
+	forward only
+};
 ```
