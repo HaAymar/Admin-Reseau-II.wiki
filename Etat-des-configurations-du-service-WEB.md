@@ -104,7 +104,7 @@ RewriteRule ^ https://%{SERVER_NAME}%{REQUEST_URI} [END,NE,R=permanent]
 1. /html/index.html
 
 On a placer le code qui constitue le site vitrine www
-```
+```html
 <!DOCTYPE html>
 <html lang="fr">
     <head>
