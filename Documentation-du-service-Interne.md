@@ -101,7 +101,16 @@ zone "intranet.l1-4.ephec-ti.be" IN{
 
 ## Procédure en cas de départ d'un employé
 
-<Liste des commandes avec explication de chaque étape>
+1. Supprimer l'utilisateur de la base de données samba
+```
+pdbedit -x <nom_utilisateur>
+```
+
+2. Supprimer le compte de l'utilisateur
+
+```
+userdel <nom_utilisateur>
+```
 
 ## Procédure en cas d'ajout d'une nouvelle page web
 
