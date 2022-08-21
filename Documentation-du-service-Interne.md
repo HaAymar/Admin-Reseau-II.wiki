@@ -162,6 +162,10 @@ zone "intranet.l1-4.ephec-ti.be" IN{
 
 ## Procédure pour mettre à jour le(s) logiciel(s) serveur
 
+- La mise à jour s'effectue avec : 
+```
+sudo apt update && sudo apt upgrade
+```
 <Liste des commandes avec explication de chaque étape>
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
