@@ -62,27 +62,28 @@ Pour installer la solution, voici les étapes qu'il faudra suivre :
 
 ## Sources:
 
-https://fr.wikipedia.org/wiki/Courrier_électronique
+1. https://fr.wikipedia.org/wiki/Courrier_électronique
+- Auteur et date :
+- 
+2. https://fr.wikipedia.org/wiki/Serveur_de_messagerie_électronique#Serveurs_libres_(SMTP_uniquement)
 
-https://fr.wikipedia.org/wiki/Serveur_de_messagerie_électronique#Serveurs_libres_(SMTP_uniquement)
+3. https://fr.wikipedia.org/wiki/Serveur_de_messagerie_électronique
 
-https://fr.wikipedia.org/wiki/Serveur_de_messagerie_électronique
+4. https://www.developpez.net/forums/d117121/systemes/linux/reseau/courier-mail-server/
 
-https://www.developpez.net/forums/d117121/systemes/linux/reseau/courier-mail-server/
+5. https://www.plesk.com/wiki/postfix/
 
-https://www.plesk.com/wiki/postfix/
+6. https://www.plesk.com/wiki/dovecot/
 
-https://www.plesk.com/wiki/dovecot/
+7. https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol
 
-https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol
+8. https://fr.wikipedia.org/wiki/Cyrus_(logiciel)
 
-https://fr.wikipedia.org/wiki/Cyrus_(logiciel)
+9. https://doc.ubuntu-fr.org/postfix
 
-https://doc.ubuntu-fr.org/postfix
+10. https://docs.rackspace.com/support/how-to/updating-apache-to-the-latest-version-in-linux/
 
-https://docs.rackspace.com/support/how-to/updating-apache-to-the-latest-version-in-linux/
-
-https://spamassassin.apache.org/
+11. https://spamassassin.apache.org/
 
 
 
