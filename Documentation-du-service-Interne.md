@@ -97,6 +97,14 @@ zone "intranet.l1-4.ephec-ti.be" IN{
 
 ## Procédure en cas d'ajout d'un nouvel utilisateur
 
+1. Ajouter un nouvel utilisateur
+```
+username <nom_utilisateur>
+```
+2. Ajouter un nouvel utilisateur dans la base de donée de Samba
+```
+usermod -aG sambashare <nom_utilisateur>
+```
 <Liste des commandes avec explication de chaque étape>
 
 ## Procédure en cas de départ d'un employé
@@ -111,10 +119,6 @@ pdbedit -x <nom_utilisateur>
 ```
 userdel <nom_utilisateur>
 ```
-
-## Procédure en cas d'ajout d'une nouvelle page web
-
-<Liste des commandes avec explication de chaque étape>
 
 # Troubleshooting
 
