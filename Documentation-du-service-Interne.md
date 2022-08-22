@@ -205,9 +205,7 @@ En cas de dysfonctionnement, voici les éléments à observer pour trouver des i
 ## Erreurs fréquentes
 
 - Oubli de la configuration des ports UDP => le service n'est pas joignable
-- Oubli de rendre le  
-
-
+- Oubli de rendre un nouvel utilisateur dans "SambaShare" pour la partage des fichiers => nouvel utilisateur créé dans "adduser" n'aura pas le partage des fichiers 
 
 
 
