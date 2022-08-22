@@ -4,10 +4,9 @@
   Celui-ci permettra aux utilisateurs d'accéder au site sans avoir à saisir une adresse IP mais son nom de domaine.
   
 Le client souhaite que ses clients soient en mesure d'accéder à son site web http://www.woodytoys.be de sa société woodytoys.<br>
-### Elément technique:<br>
- // à Realiser demain, 
-SOA (Service Oriented Architecture): qui est un service de structure qui fourni les ressources critiques de validation des noms de domaines existant dans le serveur DNS 
-
+### Elément technique:<br> 
+SOA (Start Of Authority) externe: Il va nous permettre à rediriger les requêtes externes vers un service.
+  
 # Identification et comparaison des solutions possibles
 
 ## Descriptif des solutions possibles
