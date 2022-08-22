@@ -27,8 +27,9 @@
 - Cyrus :  il a été créé dans l'objectif d'une fiabilité et d'une évolutivité optimales, principalement utilisé pour gérer de très grandes quantités de comptes de courriel.
 
 - Dovecot : il a été conçu avec un objectif de sécurité en premier. Il est open source et il utilise UNIX comme systèmes d’exploitation
- 
-## Comparatif (non finalisé)
+
+[Source](https://fr.wikipedia.org/wiki/Internet_Message_Access_Protocol#:~:text=Au%20sens%20strict%2C%20Interactive%20Message,sur%20les%20serveurs%20de%20messagerie.)
+## Comparatif 
                                                       
 | Solution: SMTP |Système d'exploitation |IPV6	|  Documentation	|   License	| Active synchrone|
 |---   |---	|---	|---	|---	|--- |
@@ -43,6 +44,8 @@
 | Cyrus	|    Linux, macOS |   Oui  |  complet	|   BSD License gratuit	| Non   | 
 | Dovecot 	|   Linux, macOS	|   Oui 	|   complet	|   MIT License gratuit, LGPL License gratuit	| Non |
  
+[Source](https://en.wikipedia.org/wiki/Comparison_of_mail_servers)
+
 
 ## Choix, descriptif précis et justification de la solution
 
