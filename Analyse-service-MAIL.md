@@ -19,6 +19,8 @@
 - Qmail : son architecture est modulaire et comporte un ensemble de commandes simples.
 - Sendmail : Il est open source , il est charger de livraison de courrier , il est fortement critiqué pour être lent, complexe et difficile à maintenir par rapport à d'autres agents de transfert de courrier (MTA) comme Qmail et Postfix.
 
+[source](https://fr.wikipedia.org/wiki/Simple_Mail_Transfer_Protocol)
+
 ### Serveur POP/IMAP
 - Courier Mail Server : Il est surtout reconnu pour son composant serveur IMAP. Un utilisateur n'est jamais directement en contact avec ce serveur mais utilise soit un client mail installé sur son terminal (Computer ou Smartphone), soit une messagerie web.  
 
