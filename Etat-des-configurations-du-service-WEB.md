@@ -121,7 +121,7 @@ On a placer le code qui constitue le site vitrine www
 2. /B2B/index.php
 
 On a placer le code qui constitue le site statique 
-```html
+```php
 <html>
 
 <head>
