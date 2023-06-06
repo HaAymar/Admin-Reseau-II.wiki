@@ -169,7 +169,10 @@ Pour se connecter dans le conteneur du service, il faut taper cette commande:
 ```
 docker exec -it web_container /bin/bash
 ```
-
+Pour verifier le fonctionnement des 2 sites, il faut utiliser la commande suivante:
+```
+links https://www.mmes-4.ephec-ti.be
+```
 
 | commandes  | Description  |
 |------------|--------------|
