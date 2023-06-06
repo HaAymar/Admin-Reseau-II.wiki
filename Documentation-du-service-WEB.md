@@ -205,9 +205,27 @@ Mettre en place une base de donnée et l'insertion  des données dans la table
 mysql -u woodytoys -h localhost -p db_woody
 ```
 - procedure pour mettre en place la DB et table
+```
+CREATE USER 'woodytoys'@'ipaddress' IDENTIFIED BY 'MESEPHEC';
 
-<Liste des commandes avec explication de chaque étape>
+CREATE DATABASE db_woody;
 
+GRANT ALL PRIVILEGES ON db_woody.* to 'woodyToys'@'ipaddress';
+
+FLUSH PRIVILEGES;
+
+USE db_woody;
+
+create table woody(
+    id INTEGER NOT NULL AUTO_INCREMENT,
+    Name CHAR(50) NOT NULL,
+    Price DECIMAL(8,2) NOT NULL,
+    CONSTRAINT pk_woody PRIMARY KEY(id)
+);
+
+INSERT INTO woody (name,price)
+VALUES ('toy en bois' , 15), ('Robot de l espace' , 16);
+```
 ## Procédure en cas d'ajout d'un nouvel page du site
 
 - Pour le site www
