@@ -1,7 +1,103 @@
-# Organisation des configurations 
+# Mise en place d'un service web
 
-Les fichiers de configuration du service Web se trouvent [ici](https://github.com/HaAymar/Admin-Reseau-II/tree/main/Web_Server). 
+Le contenu de notre service web contient les fichiers principale suivante:
 
+## 1. Docker compose
+-<b>docker-compose.yml</b>
+```
+version: "3.3"
+
+services:
+    server_web:
+        build:
+            context: ./web
+            dockerfile: Dockerfile
+        ports:
+            - "80:80"
+            - "443:443"
+        volumes:
+            - ./web/www/:/var/www/
+            - ./web/Sites-available/:/etc/apache2/sites-available/
+            - ./web/apache2.conf:/etc/apache2/apache2.conf
+        container_name: web_container
+
+    database:
+        build:
+            context: ./DB
+            dockerfile: Dockerfile
+        command: --default-authentication-plugin=mysql_native_password
+        ports:
+            - "5000:3306"
+        volumes:
+            - ./DB/db.sql/:/data/
+        environment:
+            MYSQL_ROOT_PASSWORD: MESEPHEC
+        container_name: db-container
+``` 
+On a utilisé le docker compose Docker pour faciliter le déploiement et la gestion de nos sites sur conteneurs.
+
+## 2. Apache.conf
+
+```
+DefaultRuntimeDir ${APACHE_RUN_DIR}
+PidFile ${APACHE_PID_FILE}
+Timeout 300 
+
+KeepAlive On
+ 
+MaxKeepAliveRequests 100
+
+ 
+KeepAliveTimeout 5
+
+ 
+User ${APACHE_RUN_USER}
+Group ${APACHE_RUN_GROUP}
+ 
+HostnameLookups Off
+
+ErrorLog ${APACHE_LOG_DIR}/error.log
+ 
+LogLevel warn
+
+ 
+IncludeOptional mods-enabled/*.load
+IncludeOptional mods-enabled/*.conf
+
+Include ports.conf
+
+<Directory />
+	Options FollowSymLinks
+	AllowOverride None
+	Require all denied
+</Directory>
+
+<Directory /usr/share>
+	AllowOverride None
+	Require all granted
+</Directory>
+
+<Directory /var/www/>
+	Options Indexes FollowSymLinks
+	AllowOverride None
+	Require all granted
+</Directory>
+AccessFileName .htaccess
+
+<FilesMatch "^\.ht">
+	Require all denied
+</FilesMatch>
+
+LogFormat "%v:%p %h %l %u %t \"%r\" %>s %O \"%{Referer}i\" \"%{User-Agent}i\"" vhost_combined
+LogFormat "%h %l %u %t \"%r\" %>s %O \"%{Referer}i\" \"%{User-Agent}i\"" combined
+LogFormat "%h %l %u %t \"%r\" %>s %O" common
+LogFormat "%{Referer}i -> %U" referer
+LogFormat "%{User-agent}i" agent
+
+ServerSignature Off
+ServerTokens Prod
+ServerName 127.0.0.1
+```
 Ils ont organisés de la manière suivante : 
 
 - Le fichier sites-available contient les fichiers de configuration des sites disponible
