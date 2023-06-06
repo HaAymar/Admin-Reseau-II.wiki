@@ -27,7 +27,7 @@ services:
             dockerfile: Dockerfile
         command: --default-authentication-plugin=mysql_native_password
         ports:
-            - "5000:3306"
+            - "3306:3306"
         volumes:
             - ./DB/db.sql/:/data/
         environment:
@@ -157,10 +157,24 @@ Il se trouve 2 fichiers qui représente 2 sites qui sont héberger dans le serve
 
 </VirtualHost>
 ```
+## Demarrage du conteneur pour le service web
+
+Pour demarrer le service web  il faut applique la commande suivante:
+
+```
+docker compose up -d
+```
+### Se connecter dans le conteneur
+Pour se connecter dans le conteneur du service, il faut taper cette commande:
+```
+docker exec -it web_container /bin/bash
+```
+
+
 | commandes  | Description  |
 |------------|--------------|
 | ```VirtualHost *:80``` | Les connexions sont permises sur n'importe quelle adresse IP serveur (*) sur le port 80. |
-| ```ServerName``` | C'est nom de notre domaine qui est b2b.l1-4.ephec-ti.be et www.mmes-4.ephec-ti.be
+| ```ServerName``` | C'est nom de notre domaine qui est b2b.mmes-4.ephec-ti.be et www.mmes-4.ephec-ti.be
 | ```DocumentRoot``` | C'est la directive d'où se trouve notre site |
 | ```Directory``` | spécification des règles du répertoire |
 | ```AllowOverride all``` | Il est possible d'inclure une configuration personnalisée via un fichier .htaccess. |
